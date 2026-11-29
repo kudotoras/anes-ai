@@ -194,15 +194,40 @@
     "pmid": "43102777",
     "doi": "10.1186/s40635-026-01004-1",
     "title": "Digital twin-based simulation of physiological responses to prone positioning in mechanically ventilated ICU patients.",
-    "title_zh": "",
-    "journal": "Intensive care medicine experimental",
+    "title_zh": "数字孪生模拟机械通气ICU患者俯卧位后的多维生理反应",
+    "journal": "Intensive Care Medicine Experimental",
     "date": "2026-11-27",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉；数字孪生；机械通气；因果推断",
+    "study_type": "单中心回顾性数字孪生与反事实模拟研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43102777/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "PubMed与出版商全文页已核验·每日精选",
     "origin": "PubMed",
-    "ingested_date": "2026-11-28"
+    "ingested_date": "2026-11-28",
+    "description": "AmsterdamUMCdb纳入4935名机械通气患者（469例俯卧位、4466例未记录俯卧位）。循环神经网络编码器和稀疏加权合成对照估计俯卧位的多结局效应：PaO2/FiO2平均增加51.2 mmHg（95%CI 41.6–60.9），获益主要见于基线PF比<200者；机械功增加12.6 J/min，动态顺应性下降26.4 mL/cmH2O，估算心排量无显著总体变化。局限：单中心观察数据、潜在指征/时间依赖混杂，合成对照不能替代随机试验，未证明床旁决策获益。",
+    "verification_scope": "PubMed题录与摘要、Springer出版商正式全文页",
+    "verifiedOn": "2026-11-29",
+    "selected": true,
+    "selection_source": "独立检索精选；当日聊天简报待补对齐",
+    "needs_review": false,
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43102777/"
+      },
+      {
+        "label": "Springer正式全文页",
+        "url": "https://link.springer.com/article/10.1186/s40635-026-01004-1"
+      }
+    ],
+    "brief_dates": [
+      "2026-11-29"
+    ],
+    "selection_dates": [
+      "2026-11-29"
+    ],
+    "brief_date_sources": {
+      "2026-11-29": "独立检索精选；当日聊天简报待补对齐"
+    }
   },
   {
     "id": "pubmed-43099233",
