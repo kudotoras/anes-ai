@@ -2066,15 +2066,40 @@
     "pmid": "43068119",
     "doi": "10.1016/j.lanwpc.2026.102027",
     "title": "Machine learning-based prediction of 30-, 60-, and 90-day postoperative mortality and major complications: an 11-year population-based cohort study in Hong Kong.",
-    "title_zh": "",
-    "journal": "The Lancet regional health. Western Pacific",
+    "title_zh": "香港17家医院围术期机器学习预测30、60和90日死亡及重大并发症",
+    "journal": "The Lancet Regional Health – Western Pacific",
     "date": "2026-11-16",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉；术前风险分层；术后并发症；校准与临床效用",
+    "study_type": "多中心人群回顾性队列与时间外验证研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43068119/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "PubMed与出版商DOI已核验·独立检索精选",
     "origin": "PubMed",
-    "ingested_date": "2026-11-23"
+    "ingested_date": "2026-11-23",
+    "description": "香港17家公立医院2014—2024年共248346例手术：急诊开发43601例、时间验证16143例；择期开发151016例、时间验证37586例。完整围术期模型在后续年份验证中预测30/60/90日死亡的AUROC为急诊0.89/0.89/0.89、择期0.91/0.90/0.90；13变量术前精简模型辨别力较低。局限：仅在同一医疗体系做时间验证，尚无跨地域外部验证或前瞻性影响评估；择期死亡AUPRC仅0.05/0.10/0.13，校准表现不一且需逻辑再校准。",
+    "verification_scope": "PubMed题录与摘要、出版商DOI正式页面",
+    "verifiedOn": "2026-11-30",
+    "selected": true,
+    "selection_source": "独立检索精选；当日简报待生成/待对齐",
+    "needs_review": false,
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43068119/"
+      },
+      {
+        "label": "出版商DOI页",
+        "url": "https://doi.org/10.1016/j.lanwpc.2026.102027"
+      }
+    ],
+    "brief_dates": [
+      "2026-11-30"
+    ],
+    "selection_dates": [
+      "2026-11-30"
+    ],
+    "brief_date_sources": {
+      "2026-11-30": "独立检索精选；当日简报待生成/待对齐"
+    }
   },
   {
     "id": "pubmed-43085079",

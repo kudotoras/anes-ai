@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-11-29",
+  "brief_date": "2026-11-30",
   "overall_status": "partial",
-  "brief_status": "当天聊天简报完整但未完成外部检索；独立检索精选1篇数字孪生/俯卧位研究，少于3篇不凑数；复核4项临近截止机会。",
+  "brief_status": "当日聊天简报尚未生成，已完成独立检索：精选1篇精准围术期风险预测研究，少于3篇不凑数；复核4项临近截止机会。",
   "selected_paper_ids": [
-    "pubmed-43102777"
+    "pubmed-43068119"
   ],
   "referenced_paper_ids": [],
   "competition_ids": [],
@@ -16,15 +16,17 @@
   ],
   "sites": {
     "status": "success",
-    "revision": "fea50be4-2bb8-4de5-a416-bf4dc3b2de48",
-    "verification": "Site数据接口写入并回读：新增论文1、机会更新4；目录为157篇/27项，公开只读权限未改。",
+    "revision": "b12db4e9-3e16-49cc-817d-8d302b9bcf58",
+    "verification": "Site数据接口写入并回读：新增论文1、机会更新4、新增期刊目录1；目录为158篇/27项/80期刊，公开只读权限未改。",
     "pending_items": []
   },
   "github": {
-    "status": "success",
-    "readback_commit": "ae66a0f07d1684f1bcbdda230be61e40fbd15cbb",
-    "verification": "默认分支原子提交后逐文件回读：research 944条、opportunities 38条、当日交接1篇精选/0项比赛/4项会议；人工精读摘要SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
-    "pending_items": []
+    "status": "pending",
+    "readback_commit": null,
+    "verification": "等待原子提交与回读。",
+    "pending_items": [
+      "提交并回读5个数据文件"
+    ]
   },
   "frontend": {
     "status": "partial",
@@ -34,11 +36,14 @@
     ]
   },
   "brief_catchup": {
-    "window_start": "2026-11-23",
-    "window_end": "2026-11-29",
-    "status": "success",
-    "verification": "已依据daily_briefs重建并回读11月23日至29日连续历史索引；当日1篇精选、0项比赛、4项会议。",
-    "pending_items": []
+    "window_start": "2026-11-24",
+    "window_end": "2026-11-30",
+    "status": "pending",
+    "verification": "已依据daily_briefs重建11月24日至30日历史索引，待提交回读；11月30日聊天简报待生成后补对齐。",
+    "pending_items": [
+      "提交并回读history_briefs",
+      "当日聊天简报生成后补对齐"
+    ]
   },
   "counts": {
     "independent_new_bibliography": 0,
@@ -53,9 +58,13 @@
     "github_modified_opportunities": 4,
     "site_new_papers": 1,
     "site_modified_opportunities": 4,
-    "site_new_journals": 0
+    "site_new_journals": 1
   },
   "failures": [
+    {
+      "id": "daily-brief-pending",
+      "reason": "截至本次运行时，2026-11-30聊天简报尚未生成；已保存独立检索精选并标记待对齐。"
+    },
     {
       "id": "daily-selection-threshold",
       "reason": "仅1篇达到严格最新/高价值补看门槛，少于目标3篇；未以无实质更新旧文凑数。"
@@ -465,6 +474,12 @@
     },
     {
       "date": "2026-11-28",
+      "overall_status": "partial",
+      "sites": "success",
+      "github": "success"
+    },
+    {
+      "date": "2026-11-29",
       "overall_status": "partial",
       "sites": "success",
       "github": "success"
