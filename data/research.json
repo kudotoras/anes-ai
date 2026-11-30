@@ -205,6 +205,81 @@
     "ingested_date": "2026-11-29"
   },
   {
+    "id": "pubmed-43107608",
+    "pmid": "43107608",
+    "doi": "10.1007/s11748-026-02444-y",
+    "title": "Evaluation of artificial intelligence-based prediction models for postoperative mortality in cardiac surgery: a scoping review.",
+    "title_zh": "",
+    "journal": "General thoracic and cardiovascular surgery",
+    "date": "2026-11-29",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107608/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
+    "id": "pubmed-43106299",
+    "pmid": "43106299",
+    "doi": "10.1007/s00330-026-13065-7",
+    "title": "AI-based preoperative CT body composition phenotyping and its association with postoperative complications in colorectal cancer patients.",
+    "title_zh": "",
+    "journal": "European radiology",
+    "date": "2026-11-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106299/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
+    "id": "pubmed-43106336",
+    "pmid": "43106336",
+    "doi": "10.1007/s00192-026-06995-9",
+    "title": "Prediction Models for De Novo SUI After POP Reconstructive Surgery: Systematic Review and Narrative Synthesis.",
+    "title_zh": "",
+    "journal": "International urogynecology journal",
+    "date": "2026-11-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106336/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
+    "id": "pubmed-43106311",
+    "pmid": "43106311",
+    "doi": "10.1007/s00405-026-10854-0",
+    "title": "Performance of large language models in reporting pre- and postoperative concerns of cochlear implant patients and their relatives: a comparative study.",
+    "title_zh": "",
+    "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+    "date": "2026-11-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106311/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
+    "id": "pubmed-43106290",
+    "pmid": "43106290",
+    "doi": "10.1007/s11306-026-02567-6",
+    "title": "Longitudinal plasma metabolomics identifies metabolic signatures of early recurrence and platinum resistance in advanced ovarian cancer.",
+    "title_zh": "",
+    "journal": "Metabolomics : Official journal of the Metabolomic Society",
+    "date": "2026-11-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106290/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
     "id": "pubmed-43102777",
     "pmid": "43102777",
     "doi": "10.1186/s40635-026-01004-1",
@@ -335,6 +410,21 @@
     "ingested_date": "2026-11-29"
   },
   {
+    "id": "pubmed-43106816",
+    "pmid": "43106816",
+    "doi": "10.1038/s42256-026-01329-2",
+    "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion.",
+    "title_zh": "",
+    "journal": "Nature machine intelligence",
+    "date": "2026-11-27",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106816/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
     "id": "pubmed-43098584",
     "pmid": "43098584",
     "doi": "10.1136/bmjopen-2026-128986",
@@ -408,6 +498,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-27"
+  },
+  {
+    "id": "pubmed-43106859",
+    "pmid": "43106859",
+    "doi": "10.1038/s42256-026-01334-5",
+    "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning.",
+    "title_zh": "",
+    "journal": "Nature machine intelligence",
+    "date": "2026-11-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106859/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
+    "id": "pubmed-43106790",
+    "pmid": "43106790",
+    "doi": "10.1038/s42256-026-01332-7",
+    "title": "A measurement noise scaling law for cellular representation learning.",
+    "title_zh": "",
+    "journal": "Nature machine intelligence",
+    "date": "2026-11-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106790/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
   },
   {
     "id": "pubmed-43085747",
@@ -823,6 +943,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-23"
+  },
+  {
+    "id": "pubmed-43106892",
+    "pmid": "43106892",
+    "doi": "10.1016/j.isci.2026.118304",
+    "title": "Multimodal deep learning for risk stratification of imaging subtypes in pneumonia-associated sepsis.",
+    "title_zh": "",
+    "journal": "iScience",
+    "date": "2026-11-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106892/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
   },
   {
     "id": "doi-10.1038-s41746-026-03382-y",
@@ -3706,6 +3841,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-25"
+  },
+  {
+    "id": "pubmed-43106873",
+    "pmid": "43106873",
+    "doi": "10.1038/s42256-026-01328-3",
+    "title": "Multimodal cell foundation models require synergistic integration beyond alignment.",
+    "title_zh": "",
+    "journal": "Nature machine intelligence",
+    "date": "2026-11-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106873/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
   },
   {
     "id": "pubmed-43000650",
@@ -7961,6 +8111,21 @@
     "ingested_date": "2026-11-27"
   },
   {
+    "id": "pubmed-43106795",
+    "pmid": "43106795",
+    "doi": "10.1016/j.jceh.2026.103691",
+    "title": "Artificial Intelligence in Liver Transplantation: The Next Frontier in Clinical Decision-making.",
+    "title_zh": "",
+    "journal": "Journal of clinical and experimental hepatology",
+    "date": "2026-10-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106795/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
     "id": "pubmed-42907983",
     "pmid": "42907983",
     "doi": "10.1186/s12911-026-03580-4",
@@ -11726,6 +11891,21 @@
     "ingested_date": "2026-11-09"
   },
   {
+    "id": "pubmed-43107339",
+    "pmid": "43107339",
+    "doi": "10.1016/j.imj.2026.100296",
+    "title": "Stacking ensemble of deep learning and conventional machine learning models for early detection of meningitis in the ICU.",
+    "title_zh": "",
+    "journal": "Infectious medicine",
+    "date": "2026-10-10",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107339/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
+  },
+  {
     "id": "legacy-1",
     "title": "Early prediction of prolonged ICU stay in sepsis patients using an explainable hybrid deep learning model",
     "title_zh": "脓毒症 ICU 住院延长预测：混合深度学习与外部验证",
@@ -14615,6 +14795,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-25"
+  },
+  {
+    "id": "pubmed-43107167",
+    "pmid": "43107167",
+    "doi": "10.5812/aapm-175260",
+    "title": "Machine Learning-Based Prediction Models for Post-anesthesia Induction Hypotension: A Systematic Review and Meta-Analysis.",
+    "title_zh": "",
+    "journal": "Anesthesiology and pain medicine",
+    "date": "2026-08-31",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107167/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-30"
   },
   {
     "id": "pubmed-42691628",
