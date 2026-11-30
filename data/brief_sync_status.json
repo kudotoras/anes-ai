@@ -21,12 +21,10 @@
     "pending_items": []
   },
   "github": {
-    "status": "pending",
-    "readback_commit": null,
-    "verification": "等待原子提交与回读。",
-    "pending_items": [
-      "提交并回读5个数据文件"
-    ]
+    "status": "success",
+    "readback_commit": "1701f79f5433551490478d3d5433c58e87a596c1",
+    "verification": "默认分支原子提交后逐文件回读：research 959条、opportunities 38条、当日交接1篇精选/0项比赛/4项会议；人工精读摘要SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
+    "pending_items": []
   },
   "frontend": {
     "status": "partial",
@@ -38,10 +36,9 @@
   "brief_catchup": {
     "window_start": "2026-11-24",
     "window_end": "2026-11-30",
-    "status": "pending",
-    "verification": "已依据daily_briefs重建11月24日至30日历史索引，待提交回读；11月30日聊天简报待生成后补对齐。",
+    "status": "success",
+    "verification": "已依据daily_briefs重建并回读11月24日至30日连续历史索引；11月30日独立检索1篇精选、0项比赛、4项会议已保存，当日聊天简报待生成后补对齐。",
     "pending_items": [
-      "提交并回读history_briefs",
       "当日聊天简报生成后补对齐"
     ]
   },
