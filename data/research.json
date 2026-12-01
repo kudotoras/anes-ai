@@ -100,6 +100,51 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43083744",
+    "pmid": "43083744",
+    "doi": "10.1097/CCE.0000000000001506",
+    "title": "Developing and Externally Validating Machine Learning Models to Forecast Short-Term Risk of Ventilator-Associated Pneumonia.",
+    "title_zh": "机器学习提前预测呼吸机相关性肺炎：前瞻队列开发与外部验证",
+    "journal": "Critical Care Explorations",
+    "date": "2026-12-01",
+    "topic": "重症；机械通气；呼吸机相关性肺炎；外部验证；模型可迁移性",
+    "study_type": "前瞻性观察队列建模、时间验证与双外部队列评价",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43083744/",
+    "status": "PubMed、PMC全文与出版商DOI已核验·独立检索精选",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-26",
+    "epub_date": "2026-11-24",
+    "description": "SCRIPT前瞻队列507例（261例VAP、246例非VAP），用36项日级EHR特征预测诊断前3/5/7日风险；内部7日AUROC最高0.866，MIMIC-IV 2681例外部验证5日AUROC 0.817。AMIKINHAL仅有9/36项特征，3日预测AUROC约0.607，显示特征缺失会显著削弱迁移。局限包括单中心开发、BAL选择偏倚、MIMIC启发式标签与尚无实时临床效益验证。",
+    "verification_scope": "PubMed正式题录与摘要、PMC全文及出版信息",
+    "verifiedOn": "2026-12-01",
+    "selected": true,
+    "selection_source": "独立检索精选；当日简报待生成/待对齐",
+    "needs_review": false,
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43083744/"
+      },
+      {
+        "label": "开放全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808709/"
+      },
+      {
+        "label": "出版商DOI",
+        "url": "https://doi.org/10.1097/CCE.0000000000001506"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-01"
+    ],
+    "brief_date_sources": {
+      "2026-12-01": "独立检索精选；当日简报待生成/待对齐"
+    },
+    "selection_dates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "id": "pubmed-42969324",
     "pmid": "42969324",
     "doi": "10.1002/rcs.70247",
@@ -205,6 +250,126 @@
     "ingested_date": "2026-11-29"
   },
   {
+    "id": "pubmed-43108824",
+    "pmid": "43108824",
+    "doi": "10.1002/mbo3.70458",
+    "title": "High Accuracy, Low Readiness: A Critical Appraisal of Machine Learning Models for Infection Prediction.",
+    "title_zh": "",
+    "journal": "MicrobiologyOpen",
+    "date": "2026-12",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108824/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43113748",
+    "pmid": "43113748",
+    "doi": "10.1038/s41591-026-04773-0",
+    "title": "New technologies for One Health surveillance.",
+    "title_zh": "",
+    "journal": "Nature medicine",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43113748/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43112971",
+    "pmid": "43112971",
+    "doi": "10.1016/j.rmed.2026.109328",
+    "title": "Dynamic inflammatory phenotyping in acute respiratory distress syndrome: implications for precision critical care.",
+    "title_zh": "",
+    "journal": "Respiratory medicine",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43112971/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43111465",
+    "pmid": "43111465",
+    "doi": "10.1007/s11701-026-04277-6",
+    "title": "Three-dimensional navigation in robotic pancreaticoduodenectomy and the role of artificial intelligence.",
+    "title_zh": "",
+    "journal": "Journal of robotic surgery",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111465/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43111722",
+    "pmid": "43111722",
+    "doi": "10.1007/s11255-026-05500-x",
+    "title": "Mechanism-informed machine learning for early prediction of sepsis-associated acute kidney injury: a critical review of prediction targets, information leakage, and clinical readiness.",
+    "title_zh": "",
+    "journal": "International urology and nephrology",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111722/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43111670",
+    "pmid": "43111670",
+    "doi": "10.1007/s10916-026-02492-0",
+    "title": "Inconsistent and Divergent Large Language Model Safety Guidance During Intraoperative Crises: A Guideline-Based Benchmark.",
+    "title_zh": "",
+    "journal": "Journal of medical systems",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111670/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43113853",
+    "pmid": "43113853",
+    "doi": "10.1007/s43390-026-01596-4",
+    "title": "Pedicle screw identification on spine radiographs using deep learning.",
+    "title_zh": "",
+    "journal": "Spine deformity",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43113853/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43113511",
+    "pmid": "43113511",
+    "doi": "10.1002/arj.70914",
+    "title": "Editorial Commentary: Quantitative Orthopaedics Reaches the Shoulder: Artificial Intelligence-Based Volumetry Turns Rotator Cuff Muscle Fatty Infiltration Grades Into Numbers.",
+    "title_zh": "",
+    "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43113511/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
     "id": "pubmed-43107608",
     "pmid": "43107608",
     "doi": "10.1007/s11748-026-02444-y",
@@ -218,6 +383,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-30"
+  },
+  {
+    "id": "pubmed-43108594",
+    "pmid": "43108594",
+    "doi": "10.1002/wjs.70704",
+    "title": "Assessing Artificial Intelligence-Generated Responses for Patient Education on Hyperparathyroidism and Parathyroid Surgery: Which Chatbot Provides the Best Advice?",
+    "title_zh": "",
+    "journal": "World journal of surgery",
+    "date": "2026-11-29",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108594/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-43106299",
@@ -278,6 +458,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-30"
+  },
+  {
+    "id": "pubmed-43111062",
+    "pmid": "43111062",
+    "doi": "10.1016/j.puhe.2026.106573",
+    "title": "Global prediction of hospital stay in traumatic brain injury using transfer learning: A multinational, multicenter study.",
+    "title_zh": "",
+    "journal": "Public health",
+    "date": "2026-11-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111062/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-43102777",
@@ -530,6 +725,21 @@
     "ingested_date": "2026-11-30"
   },
   {
+    "id": "pubmed-43111142",
+    "pmid": "43111142",
+    "doi": "10.1016/j.media.2026.104401",
+    "title": "The SAGES Critical View of Safety challenge: A global benchmark for AI-assisted surgical quality assessment.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-11-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111142/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
     "id": "pubmed-43085747",
     "pmid": "43085747",
     "doi": "10.1055/a-3009-2757",
@@ -660,51 +870,6 @@
     "ingested_date": "2026-11-26"
   },
   {
-    "id": "pubmed-43083744",
-    "pmid": "43083744",
-    "doi": "10.1097/CCE.0000000000001506",
-    "title": "Developing and Externally Validating Machine Learning Models to Forecast Short-Term Risk of Ventilator-Associated Pneumonia.",
-    "title_zh": "机器学习提前预测呼吸机相关性肺炎：前瞻队列开发与外部验证",
-    "journal": "Critical Care Explorations",
-    "date": "2026-12-01",
-    "topic": "重症；机械通气；呼吸机相关性肺炎；外部验证；模型可迁移性",
-    "study_type": "前瞻性观察队列建模、时间验证与双外部队列评价",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43083744/",
-    "status": "PubMed、PMC全文与出版商DOI已核验·独立检索精选",
-    "origin": "PubMed",
-    "ingested_date": "2026-11-26",
-    "epub_date": "2026-11-24",
-    "description": "SCRIPT前瞻队列507例（261例VAP、246例非VAP），用36项日级EHR特征预测诊断前3/5/7日风险；内部7日AUROC最高0.866，MIMIC-IV 2681例外部验证5日AUROC 0.817。AMIKINHAL仅有9/36项特征，3日预测AUROC约0.607，显示特征缺失会显著削弱迁移。局限包括单中心开发、BAL选择偏倚、MIMIC启发式标签与尚无实时临床效益验证。",
-    "verification_scope": "PubMed正式题录与摘要、PMC全文及出版信息",
-    "verifiedOn": "2026-12-01",
-    "selected": true,
-    "selection_source": "独立检索精选；当日简报待生成/待对齐",
-    "needs_review": false,
-    "sources": [
-      {
-        "label": "PubMed原始题录",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43083744/"
-      },
-      {
-        "label": "开放全文",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808709/"
-      },
-      {
-        "label": "出版商DOI",
-        "url": "https://doi.org/10.1097/CCE.0000000000001506"
-      }
-    ],
-    "brief_dates": [
-      "2026-12-01"
-    ],
-    "brief_date_sources": {
-      "2026-12-01": "独立检索精选；当日简报待生成/待对齐"
-    },
-    "selection_dates": [
-      "2026-12-01"
-    ]
-  },
-  {
     "id": "pubmed-43097999",
     "pmid": "43097999",
     "doi": "10.1016/j.media.2026.104396",
@@ -733,6 +898,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-29"
+  },
+  {
+    "id": "pubmed-43111411",
+    "pmid": "43111411",
+    "doi": "10.1097/PRS.0000000000013641",
+    "title": "Machine Learning for Complication Prediction in Implant-Based and Autologous Breast Reconstruction.",
+    "title_zh": "",
+    "journal": "Plastic and reconstructive surgery",
+    "date": "2026-11-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111411/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43110944",
+    "pmid": "43110944",
+    "doi": "10.1016/j.compbiolchem.2026.109605",
+    "title": "Integrating transcriptomics, Mendelian randomization, machine learning, and experimental validation to identify feature genes in sepsis with thyroid dysfunction.",
+    "title_zh": "",
+    "journal": "Computational biology and chemistry",
+    "date": "2026-11-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43110944/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-43071126",
@@ -885,6 +1080,21 @@
     "ingested_date": "2026-11-25"
   },
   {
+    "id": "pubmed-43110708",
+    "pmid": "43110708",
+    "doi": "10.1016/j.artmed.2026.103582",
+    "title": "MorphoGeneST: Morphology-guided spatial transcriptomics inference via mixture-of-experts and distance-aware graph transformers.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-11-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43110708/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
     "id": "pubmed-43068408",
     "pmid": "43068408",
     "doi": "10.1007/s11136-026-04437-z",
@@ -898,6 +1108,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-23"
+  },
+  {
+    "id": "pubmed-43110709",
+    "pmid": "43110709",
+    "doi": "10.1016/j.artmed.2026.103583",
+    "title": "Integrating computer vision as a new tool into neurosurgical education.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-11-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43110709/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-43066843",
@@ -2310,6 +2535,51 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-27"
+  },
+  {
+    "id": "pubmed-43115683",
+    "pmid": "43115683",
+    "doi": "10.3389/fnut.2026.1955726",
+    "title": "Association of the C-reactive protein-to-prognostic nutritional index ratio with 28-day mortality in enterally fed critically ill patients with ischemic stroke: a retrospective study with internal validation.",
+    "title_zh": "",
+    "journal": "Frontiers in nutrition",
+    "date": "2026-11-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43115683/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43115588",
+    "pmid": "43115588",
+    "doi": "10.3389/fped.2026.1933247",
+    "title": "Artificial intelligence in pediatric orthopedics: a narrative review of current applications, clinical outcomes, and future directions.",
+    "title_zh": "",
+    "journal": "Frontiers in pediatrics",
+    "date": "2026-11-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43115588/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43115486",
+    "pmid": "43115486",
+    "doi": "10.3389/fmed.2026.1992789",
+    "title": "Prediction of acute kidney injury at the end of cardiac surgery using routine perioperative variables: a pre-specified benchmark of 210 machine learning combinations.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-11-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43115486/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-43034949",
@@ -5046,6 +5316,21 @@
     "ingested_date": "2026-11-23"
   },
   {
+    "id": "pubmed-43110893",
+    "pmid": "43110893",
+    "doi": "10.1016/j.burns.2026.108266",
+    "title": "Burns inhalational injury and acute respiratory distress syndrome.",
+    "title_zh": "",
+    "journal": "Burns : journal of the International Society for Burn Injuries",
+    "date": "2026-11-03",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43110893/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
     "id": "pubmed-42970569",
     "title": "Machine learning for predicting mortality in patients with sepsis and its associated complications: A systematic review and meta-analysis.",
     "pmid": "42970569",
@@ -5525,6 +5810,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-27"
+  },
+  {
+    "id": "pubmed-43111824",
+    "pmid": "43111824",
+    "doi": "10.1001/jamanetworkopen.2026.47599",
+    "title": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults.",
+    "title_zh": "",
+    "journal": "JAMA network open",
+    "date": "2026-11-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111824/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43109767",
+    "pmid": "43109767",
+    "doi": "10.1053/j.jvca.2026.10.048",
+    "title": "Endoscopic Cardiac Anesthesia: Current Practice, Challenges, and Future Directions.",
+    "title_zh": "",
+    "journal": "Journal of cardiothoracic and vascular anesthesia",
+    "date": "2026-11-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43109767/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-42966909",
@@ -6869,6 +7184,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-15"
+  },
+  {
+    "id": "pubmed-43109055",
+    "pmid": "43109055",
+    "doi": "10.7759/cureus.118811",
+    "title": "Artificial Intelligence-Based Segmentation of Local Anesthetic Spread During Ultrasound-Guided Rectus Sheath Block: An Exploratory Observational Study.",
+    "title_zh": "",
+    "journal": "Cureus",
+    "date": "2026-10-29",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43109055/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-42949674",
@@ -12925,6 +13255,21 @@
     "ingested_date": "2026-10-26"
   },
   {
+    "id": "pubmed-43111285",
+    "pmid": "43111285",
+    "doi": "10.1093/bmb/ldag049",
+    "title": "Ablation therapy for primary hyperthyroidism: evolving strategies and current clinical landscape.",
+    "title_zh": "",
+    "journal": "British medical bulletin",
+    "date": "2026-10-05",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111285/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
     "id": "pubmed-43034676",
     "pmid": "43034676",
     "doi": "10.1016/j.xrrt.2026.100892",
@@ -14481,6 +14826,61 @@
     "ingested_date": "2026-11-21"
   },
   {
+    "id": "medrxiv-26357375v2",
+    "doi": "10.64898/2026.07.06.26357375",
+    "title": "The Causal Artificial Intelligence Clinician for early hemodynamic management of septic shock in ICU",
+    "title_zh": "因果AI临床医生用于脓毒性休克早期血流动力学管理",
+    "journal": "medRxiv",
+    "date": "2026-09-14",
+    "dateKind": "v2修订预印本发布日期；非同行评议正式论文",
+    "topic": "精准麻醉；因果AI；脓毒性休克；血流动力学管理",
+    "study_type": "跨数据库因果推断模型开发与外部验证研究",
+    "source_url": "https://www.medrxiv.org/content/10.64898/2026.07.06.26357375v2",
+    "status": "medRxiv v2原文已核验·预印本·方法可迁移补漏",
+    "description": "纳入MIMIC-IV 1706例开发和eICU 1450例外部验证，共3156例脓毒性休克患者，估计ICU最初6小时液体与去甲肾上腺素剂量的异质性治疗效应。偏离血管活性药推荐与未获临床改善相关（中位OR 1.26，95%CI 1.21–1.32），但死亡关联在12种敏感性配置中的5种不明确。临床知识驱动因果图、跨数据库验证与推荐偏离分析可迁移至双药麻醉智能体；关联不能证明遵循建议改善结局。",
+    "verification_scope": "medRxiv v2原始摘要、发布日期、方法、样本量、效应量、代码链接与局限；未同行评议。",
+    "verifiedOn": "2026-12-01",
+    "selected": true,
+    "selection_source": "麻醉AI科研简报·方法可迁移补漏",
+    "needs_review": true,
+    "origin": "麻醉AI科研简报",
+    "ingested_date": "2026-12-01",
+    "sources": [
+      {
+        "label": "medRxiv预印本原文",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.07.06.26357375v2"
+      },
+      {
+        "label": "开放代码",
+        "url": "https://github.com/IDSIA/causal-ai-clinician"
+      }
+    ],
+    "brief_dates": [
+      "2026-11-30"
+    ],
+    "selection_dates": [
+      "2026-11-30"
+    ],
+    "brief_date_sources": {
+      "2026-11-30": "麻醉AI科研简报"
+    }
+  },
+  {
+    "id": "pubmed-43113684",
+    "pmid": "43113684",
+    "doi": "10.1038/s41746-026-03204-1",
+    "title": "Training and validation of a 12-lead ECG-based deep-learning model for myocardial infarction subtypes.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43113684/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
     "id": "paper_7f7fb68a993f",
     "title": "Artificial intelligence and the future of the clinical workforce",
     "title_zh": "",
@@ -14591,6 +14991,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-26"
+  },
+  {
+    "id": "pubmed-43114150",
+    "pmid": "43114150",
+    "doi": "10.1186/s12876-026-05331-1",
+    "title": "Interpretable machine learning-based prediction of intraoperative hypothermia in endoscopic resection of gastric submucosal tumors.",
+    "title_zh": "",
+    "journal": "BMC gastroenterology",
+    "date": "2026-09-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43114150/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43107919",
+    "pmid": "43107919",
+    "doi": "10.1186/s12877-026-08259-z",
+    "title": "Oral microbiome and metabolome profiling for perioperative cardiovascular risk stratification in high-risk older patients undergoing non-cardiac surgery: protocol for the prospective multicenter MEPCOM cohort study.",
+    "title_zh": "",
+    "journal": "BMC geriatrics",
+    "date": "2026-09-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107919/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-42700560",
@@ -15318,6 +15748,21 @@
     "ingested_date": "2026-11-24"
   },
   {
+    "id": "pubmed-43113703",
+    "pmid": "43113703",
+    "doi": "10.1038/s41746-026-03114-2",
+    "title": "Exploring a dynamic digital biomarker of illness severity in older ICU patients via interpretable time-series deep learning modeling.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43113703/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
     "id": "pubmed-42932710",
     "pmid": "42932710",
     "doi": "10.1056/AIcs2600199",
@@ -15346,6 +15791,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-10"
+  },
+  {
+    "id": "pubmed-43113746",
+    "pmid": "43113746",
+    "doi": "10.1038/s41746-026-03075-6",
+    "title": "PhysSFI-Net: physics-informed geometric learning of skeletal and facial interactions for orthognathic surgical outcome prediction.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-19",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43113746/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-42673898",
@@ -15396,6 +15856,21 @@
       "2026-11-12": "麻醉AI科研简报·方法学参考",
       "2026-11-30": "麻醉AI科研简报"
     }
+  },
+  {
+    "id": "pubmed-43108220",
+    "pmid": "43108220",
+    "doi": "10.1038/s41746-026-03032-3",
+    "title": "Interpretable deep learning for three-stage focal liver lesion diagnosis on non-contrast MRI: a multicenter, prospective study.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108220/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "icm-rl-randomization-perspective-2026",
@@ -15510,6 +15985,51 @@
     ]
   },
   {
+    "id": "pubmed-43108184",
+    "pmid": "43108184",
+    "doi": "10.1038/s41746-026-02962-2",
+    "title": "MultiMed-RAG: leveraging multi-source knowledge and agent collaboration for medical tasks.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108184/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43108276",
+    "pmid": "43108276",
+    "doi": "10.1038/s41746-026-03150-y",
+    "title": "Lightweight non-contrast CT-based multimodal artificial intelligence for subtype classification of hepatic cystic echinococcosis in resource-limited clinical settings.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108276/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43108163",
+    "pmid": "43108163",
+    "doi": "10.1038/s41746-026-03140-0",
+    "title": "TabPFN-SHAP metabolic networks reveal chronic liver disease progression and identify a hepatocellular carcinoma screening panel.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108163/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
+  },
+  {
     "id": "pubmed-43009795",
     "pmid": "43009795",
     "doi": "10.1186/s12872-026-06471-8",
@@ -15553,6 +16073,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-28"
+  },
+  {
+    "id": "pubmed-43108302",
+    "pmid": "43108302",
+    "doi": "10.1038/s41746-026-03118-y",
+    "title": "Uncertainty-inspired open-set model for identifying infantile fundus abnormalities.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108302/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-01"
   },
   {
     "id": "pubmed-43009790",
@@ -19185,45 +19720,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "medrxiv-26357375v2",
-    "doi": "10.64898/2026.07.06.26357375",
-    "title": "The Causal Artificial Intelligence Clinician for early hemodynamic management of septic shock in ICU",
-    "title_zh": "因果AI临床医生用于脓毒性休克早期血流动力学管理",
-    "journal": "medRxiv",
-    "date": "2026-09-14",
-    "dateKind": "v2修订预印本发布日期；非同行评议正式论文",
-    "topic": "精准麻醉；因果AI；脓毒性休克；血流动力学管理",
-    "study_type": "跨数据库因果推断模型开发与外部验证研究",
-    "source_url": "https://www.medrxiv.org/content/10.64898/2026.07.06.26357375v2",
-    "status": "medRxiv v2原文已核验·预印本·方法可迁移补漏",
-    "description": "纳入MIMIC-IV 1706例开发和eICU 1450例外部验证，共3156例脓毒性休克患者，估计ICU最初6小时液体与去甲肾上腺素剂量的异质性治疗效应。偏离血管活性药推荐与未获临床改善相关（中位OR 1.26，95%CI 1.21–1.32），但死亡关联在12种敏感性配置中的5种不明确。临床知识驱动因果图、跨数据库验证与推荐偏离分析可迁移至双药麻醉智能体；关联不能证明遵循建议改善结局。",
-    "verification_scope": "medRxiv v2原始摘要、发布日期、方法、样本量、效应量、代码链接与局限；未同行评议。",
-    "verifiedOn": "2026-12-01",
-    "selected": true,
-    "selection_source": "麻醉AI科研简报·方法可迁移补漏",
-    "needs_review": true,
-    "origin": "麻醉AI科研简报",
-    "ingested_date": "2026-12-01",
-    "sources": [
-      {
-        "label": "medRxiv预印本原文",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.07.06.26357375v2"
-      },
-      {
-        "label": "开放代码",
-        "url": "https://github.com/IDSIA/causal-ai-clinician"
-      }
-    ],
-    "brief_dates": [
-      "2026-11-30"
-    ],
-    "selection_dates": [
-      "2026-11-30"
-    ],
-    "brief_date_sources": {
-      "2026-11-30": "麻醉AI科研简报"
-    }
   }
 ]

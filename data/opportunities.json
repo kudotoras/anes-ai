@@ -353,6 +353,51 @@
     "verification_scope": "ESICM官方项目背书征集页"
   },
   {
+    "id": "competition-vicc2026",
+    "title": "2026全球虚拟诊疗挑战赛（ViCC 2026）",
+    "category": "competition",
+    "organizer": "紫荆智康；HICOOL一站式创业生态平台协办",
+    "date": "2026-11-27",
+    "deadline": "2026-12-15T14:00:00+08:00",
+    "deadlineLabel": "2026-12-15 14:00（北京时间）",
+    "deadlineInstant": "2026-12-15T06:00:00Z",
+    "deadline_timezone": "Asia/Shanghai",
+    "topic": "医学AI / 虚拟患者 / 临床智能体 / 医学教育",
+    "description": "赛事于12月1日启动，面向全球医生和医学生，依托紫荆AI医院与虚拟患者智能体进行问诊、诊断和处置；初赛线上多轮挑战，国内前15名和海外前5名进入拟于12月19日举行的决赛。总奖金池超过70万元，单项最高10万元。主要考察临床诊疗能力，不是提交自研算法或麻醉项目的创新创业赛。",
+    "source_url": "https://vicc.tairex.cn/",
+    "status": "open",
+    "announcement_date": "2026-11-27",
+    "region": "中国·线上",
+    "format": "AI虚拟患者诊疗挑战；医生与医学生参赛",
+    "sources": [
+      {
+        "label": "北京国际科技创新中心官方报道",
+        "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202611/t20261127_266226.html"
+      },
+      {
+        "label": "赛事报名平台",
+        "url": "https://vicc.tairex.cn/"
+      }
+    ],
+    "verifiedOn": "2026-12-01",
+    "verification_attempted_on": "2026-12-01",
+    "verification_failure": null,
+    "verificationNote": "2026-12-01核验北京市科技创新官方平台报道与赛事入口；官方报道确认12月1—15日初赛、12月19日决赛及奖金信息。",
+    "verification_scope": "官方科技创新平台报道；赛事入口可访问性由搜索未能完整解析",
+    "needs_review": false,
+    "brief_dates": [
+      "2026-11-30",
+      "2026-12-01"
+    ],
+    "brief_date_sources": {
+      "2026-11-30": "麻醉AI科研简报",
+      "2026-12-01": "独立检索复核并补同步"
+    },
+    "provenance": [
+      "麻醉AI科研简报"
+    ]
+  },
+  {
     "id": "competition_80c6f85a8d",
     "title": "首届“AI+医疗”技术创新大赛",
     "organizer": "中国生产力促进中心协会",
@@ -1644,50 +1689,5 @@
     "meeting_end": "2026-10-24",
     "verifiedOn": "2026-11-01",
     "verification_scope": "官方CCF新闻检索索引核验会期；非征稿规则"
-  },
-  {
-    "id": "competition-vicc2026",
-    "title": "2026全球虚拟诊疗挑战赛（ViCC 2026）",
-    "category": "competition",
-    "organizer": "紫荆智康；HICOOL一站式创业生态平台协办",
-    "date": "2026-11-27",
-    "deadline": "2026-12-15T14:00:00+08:00",
-    "deadlineLabel": "2026-12-15 14:00（北京时间）",
-    "deadlineInstant": "2026-12-15T06:00:00Z",
-    "deadline_timezone": "Asia/Shanghai",
-    "topic": "医学AI / 虚拟患者 / 临床智能体 / 医学教育",
-    "description": "赛事于12月1日启动，面向全球医生和医学生，依托紫荆AI医院与虚拟患者智能体进行问诊、诊断和处置；初赛线上多轮挑战，国内前15名和海外前5名进入拟于12月19日举行的决赛。总奖金池超过70万元，单项最高10万元。主要考察临床诊疗能力，不是提交自研算法或麻醉项目的创新创业赛。",
-    "source_url": "https://vicc.tairex.cn/",
-    "status": "open",
-    "announcement_date": "2026-11-27",
-    "region": "中国·线上",
-    "format": "AI虚拟患者诊疗挑战；医生与医学生参赛",
-    "sources": [
-      {
-        "label": "北京国际科技创新中心官方报道",
-        "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202611/t20261127_266226.html"
-      },
-      {
-        "label": "赛事报名平台",
-        "url": "https://vicc.tairex.cn/"
-      }
-    ],
-    "verifiedOn": "2026-12-01",
-    "verification_attempted_on": "2026-12-01",
-    "verification_failure": null,
-    "verificationNote": "2026-12-01核验北京市科技创新官方平台报道与赛事入口；官方报道确认12月1—15日初赛、12月19日决赛及奖金信息。",
-    "verification_scope": "官方科技创新平台报道；赛事入口可访问性由搜索未能完整解析",
-    "needs_review": false,
-    "brief_dates": [
-      "2026-11-30",
-      "2026-12-01"
-    ],
-    "brief_date_sources": {
-      "2026-11-30": "麻醉AI科研简报",
-      "2026-12-01": "独立检索复核并补同步"
-    },
-    "provenance": [
-      "麻醉AI科研简报"
-    ]
   }
 ]
