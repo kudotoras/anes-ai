@@ -35,9 +35,124 @@
           "url": "https://doi.org/10.1016/j.lanwpc.2026.102027"
         }
       ]
+    },
+    {
+      "id": "pubmed-42673898",
+      "pmid": "42673898",
+      "doi": "10.1016/j.artmed.2026.103515",
+      "title": "A perspective on foundation models in intensive care medicine.",
+      "title_zh": "重症医学基础模型：部署与验证框架",
+      "journal": "Artificial Intelligence in Medicine",
+      "date": "2026-08-18",
+      "dateKind": "首次电子发表日期；正式刊期另记",
+      "topic": "精准麻醉、围术期数据与模型评价",
+      "study_type": "观点与方法框架；无新增患者验证",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42673898/",
+      "status": "PubMed原始摘要已复核·高价值补看",
+      "description": "提出在异质性ICU数据上预训练，以及从被动监测到医生辅助和有边界闭环的分阶段路径；强调不确定性、前瞻与部署后评估。不是模型疗效验证，11月刊期，8月首次上线。",
+      "verifiedOn": "2026-12-01",
+      "verification_scope": "PubMed题录、结构化摘要、首次电子发表日期与2026年11月正式卷期；观点与方法框架，非患者队列或临床试验。",
+      "needs_review": false,
+      "brief_dates": [
+        "2026-11-12",
+        "2026-11-30"
+      ],
+      "selection_dates": [
+        "2026-11-03",
+        "2026-11-30"
+      ],
+      "sources": [
+        {
+          "label": "PubMed原始摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42673898/"
+        },
+        {
+          "label": "出版商DOI",
+          "url": "https://doi.org/10.1016/j.artmed.2026.103515"
+        }
+      ]
+    },
+    {
+      "id": "medrxiv-26357375v2",
+      "doi": "10.64898/2026.07.06.26357375",
+      "title": "The Causal Artificial Intelligence Clinician for early hemodynamic management of septic shock in ICU",
+      "title_zh": "因果AI临床医生用于脓毒性休克早期血流动力学管理",
+      "journal": "medRxiv",
+      "date": "2026-09-14",
+      "dateKind": "v2修订预印本发布日期；非同行评议正式论文",
+      "topic": "精准麻醉；因果AI；脓毒性休克；血流动力学管理",
+      "study_type": "跨数据库因果推断模型开发与外部验证研究",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.07.06.26357375v2",
+      "status": "medRxiv v2原文已核验·预印本·方法可迁移补漏",
+      "description": "纳入MIMIC-IV 1706例开发和eICU 1450例外部验证，共3156例脓毒性休克患者，估计ICU最初6小时液体与去甲肾上腺素剂量的异质性治疗效应。偏离血管活性药推荐与未获临床改善相关（中位OR 1.26，95%CI 1.21–1.32），但死亡关联在12种敏感性配置中的5种不明确。临床知识驱动因果图、跨数据库验证与推荐偏离分析可迁移至双药麻醉智能体；关联不能证明遵循建议改善结局。",
+      "verifiedOn": "2026-12-01",
+      "verification_scope": "medRxiv v2原始摘要、发布日期、方法、样本量、效应量、代码链接与局限；未同行评议。",
+      "needs_review": true,
+      "brief_dates": [
+        "2026-11-30"
+      ],
+      "selection_dates": [
+        "2026-11-30"
+      ],
+      "sources": [
+        {
+          "label": "medRxiv预印本原文",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.07.06.26357375v2"
+        },
+        {
+          "label": "开放代码",
+          "url": "https://github.com/IDSIA/causal-ai-clinician"
+        }
+      ]
     }
   ],
-  "competitions": [],
+  "competitions": [
+    {
+      "id": "competition-vicc2026",
+      "title": "2026全球虚拟诊疗挑战赛（ViCC 2026）",
+      "category": "competition",
+      "organizer": "紫荆智康；HICOOL一站式创业生态平台协办",
+      "date": "2026-11-27",
+      "deadline": "2026-12-15T14:00:00+08:00",
+      "deadlineLabel": "2026-12-15 14:00（北京时间）",
+      "deadlineInstant": "2026-12-15T06:00:00Z",
+      "deadline_timezone": "Asia/Shanghai",
+      "topic": "医学AI / 虚拟患者 / 临床智能体 / 医学教育",
+      "description": "赛事于12月1日启动，面向全球医生和医学生，依托紫荆AI医院与虚拟患者智能体进行问诊、诊断和处置；初赛线上多轮挑战，国内前15名和海外前5名进入拟于12月19日举行的决赛。总奖金池超过70万元，单项最高10万元。主要考察临床诊疗能力，不是提交自研算法或麻醉项目的创新创业赛。",
+      "source_url": "https://vicc.tairex.cn/",
+      "status": "open",
+      "announcement_date": "2026-11-27",
+      "region": "中国·线上",
+      "format": "AI虚拟患者诊疗挑战；医生与医学生参赛",
+      "sources": [
+        {
+          "label": "北京国际科技创新中心官方报道",
+          "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202611/t20261127_266226.html"
+        },
+        {
+          "label": "赛事报名平台",
+          "url": "https://vicc.tairex.cn/"
+        }
+      ],
+      "verifiedOn": "2026-12-01",
+      "verification_attempted_on": "2026-12-01",
+      "verification_failure": null,
+      "verificationNote": "2026-12-01核验北京市科技创新官方平台报道与赛事入口；官方报道确认12月1—15日初赛、12月19日决赛及奖金信息。",
+      "verification_scope": "官方科技创新平台报道；赛事入口可访问性由搜索未能完整解析",
+      "needs_review": false,
+      "brief_dates": [
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "brief_date_sources": {
+        "2026-11-30": "麻醉AI科研简报",
+        "2026-12-01": "独立检索复核并补同步"
+      },
+      "provenance": [
+        "麻醉AI科研简报"
+      ]
+    }
+  ],
   "conferences": [
     {
       "id": "esicm-project-endorsement2026-call2",
@@ -354,11 +469,10 @@
       "verification_scope": "ESAIC官方摘要页与2027摘要指南"
     }
   ],
-  "verification_scope": "当日聊天简报尚未生成；独立检索覆盖PubMed近14日重叠窗口、麻醉/精准麻醉/围术期/重症AI主题、目标期刊与4项学会官方机会来源。",
+  "verification_scope": "11月30日聊天简报全文可取并于12月1日补同步；与当日独立检索合并后共3篇精选、1项比赛、4项会议/成果征集。",
   "needs_review": [
-    "当日聊天简报待生成/待对齐",
-    "Publisher ToC coverage incomplete",
-    "仅1篇达到精选门槛，少于目标3篇但不以旧文凑数"
+    "medRxiv因果AI研究为未同行评议预印本",
+    "Publisher ToC coverage incomplete"
   ],
-  "merge_note": "当日简报待生成；独立检索精选1篇围术期风险预测研究，官方复核4项临近截止机会；无比赛变化。"
+  "merge_note": "11月30日聊天简报补入2篇研究与ViCC比赛；保留当日独立检索1篇精准围术期风险研究及4项已核验征集。"
 }

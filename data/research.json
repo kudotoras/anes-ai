@@ -664,15 +664,45 @@
     "pmid": "43083744",
     "doi": "10.1097/CCE.0000000000001506",
     "title": "Developing and Externally Validating Machine Learning Models to Forecast Short-Term Risk of Ventilator-Associated Pneumonia.",
-    "title_zh": "",
-    "journal": "Critical care explorations",
-    "date": "2026-11-24",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "title_zh": "机器学习提前预测呼吸机相关性肺炎：前瞻队列开发与外部验证",
+    "journal": "Critical Care Explorations",
+    "date": "2026-12-01",
+    "topic": "重症；机械通气；呼吸机相关性肺炎；外部验证；模型可迁移性",
+    "study_type": "前瞻性观察队列建模、时间验证与双外部队列评价",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43083744/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "PubMed、PMC全文与出版商DOI已核验·独立检索精选",
     "origin": "PubMed",
-    "ingested_date": "2026-11-26"
+    "ingested_date": "2026-11-26",
+    "epub_date": "2026-11-24",
+    "description": "SCRIPT前瞻队列507例（261例VAP、246例非VAP），用36项日级EHR特征预测诊断前3/5/7日风险；内部7日AUROC最高0.866，MIMIC-IV 2681例外部验证5日AUROC 0.817。AMIKINHAL仅有9/36项特征，3日预测AUROC约0.607，显示特征缺失会显著削弱迁移。局限包括单中心开发、BAL选择偏倚、MIMIC启发式标签与尚无实时临床效益验证。",
+    "verification_scope": "PubMed正式题录与摘要、PMC全文及出版信息",
+    "verifiedOn": "2026-12-01",
+    "selected": true,
+    "selection_source": "独立检索精选；当日简报待生成/待对齐",
+    "needs_review": false,
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43083744/"
+      },
+      {
+        "label": "开放全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808709/"
+      },
+      {
+        "label": "出版商DOI",
+        "url": "https://doi.org/10.1097/CCE.0000000000001506"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-01"
+    ],
+    "brief_date_sources": {
+      "2026-12-01": "独立检索精选；当日简报待生成/待对齐"
+    },
+    "selection_dates": [
+      "2026-12-01"
+    ]
   },
   {
     "id": "pubmed-43097999",
@@ -15329,15 +15359,15 @@
     "study_type": "观点与方法框架；无新增患者验证",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/42673898/",
     "description": "提出在异质性ICU数据上预训练，以及从被动监测到医生辅助和有边界闭环的分阶段路径；强调不确定性、前瞻与部署后评估。不是模型疗效验证，11月刊期，8月首次上线。",
-    "status": "已核验原始摘要·未人工全文精读",
+    "status": "PubMed原始摘要已复核·高价值补看",
     "origin": "网站独立PubMed检索",
     "ingested_date": "2026-11-01",
     "metadata_checked_on": "2026-11-01",
-    "verifiedOn": "2026-11-03",
+    "verifiedOn": "2026-12-01",
     "needs_review": false,
     "title_zh": "重症医学基础模型：部署与验证框架",
     "epub_date": "2026-08-18",
-    "verification_scope": "2026-11-03 PubMed原始EFetch结构化摘要、日期及研究类型，未声称全文精读。",
+    "verification_scope": "PubMed题录、结构化摘要、首次电子发表日期与2026年11月正式卷期；观点与方法框架，非患者队列或临床试验。",
     "sources": [
       {
         "label": "PubMed原始摘要",
@@ -15350,7 +15380,8 @@
     ],
     "site_catalog_id": "pubmed-42673898",
     "selection_dates": [
-      "2026-11-03"
+      "2026-11-03",
+      "2026-11-30"
     ],
     "selection_source": "独立检索精选",
     "tags": [
@@ -15358,10 +15389,12 @@
     ],
     "issue_date": "2026-11",
     "brief_dates": [
-      "2026-11-12"
+      "2026-11-12",
+      "2026-11-30"
     ],
     "brief_date_sources": {
-      "2026-11-12": "麻醉AI科研简报·方法学参考"
+      "2026-11-12": "麻醉AI科研简报·方法学参考",
+      "2026-11-30": "麻醉AI科研简报"
     }
   },
   {
@@ -19152,5 +19185,45 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "medrxiv-26357375v2",
+    "doi": "10.64898/2026.07.06.26357375",
+    "title": "The Causal Artificial Intelligence Clinician for early hemodynamic management of septic shock in ICU",
+    "title_zh": "因果AI临床医生用于脓毒性休克早期血流动力学管理",
+    "journal": "medRxiv",
+    "date": "2026-09-14",
+    "dateKind": "v2修订预印本发布日期；非同行评议正式论文",
+    "topic": "精准麻醉；因果AI；脓毒性休克；血流动力学管理",
+    "study_type": "跨数据库因果推断模型开发与外部验证研究",
+    "source_url": "https://www.medrxiv.org/content/10.64898/2026.07.06.26357375v2",
+    "status": "medRxiv v2原文已核验·预印本·方法可迁移补漏",
+    "description": "纳入MIMIC-IV 1706例开发和eICU 1450例外部验证，共3156例脓毒性休克患者，估计ICU最初6小时液体与去甲肾上腺素剂量的异质性治疗效应。偏离血管活性药推荐与未获临床改善相关（中位OR 1.26，95%CI 1.21–1.32），但死亡关联在12种敏感性配置中的5种不明确。临床知识驱动因果图、跨数据库验证与推荐偏离分析可迁移至双药麻醉智能体；关联不能证明遵循建议改善结局。",
+    "verification_scope": "medRxiv v2原始摘要、发布日期、方法、样本量、效应量、代码链接与局限；未同行评议。",
+    "verifiedOn": "2026-12-01",
+    "selected": true,
+    "selection_source": "麻醉AI科研简报·方法可迁移补漏",
+    "needs_review": true,
+    "origin": "麻醉AI科研简报",
+    "ingested_date": "2026-12-01",
+    "sources": [
+      {
+        "label": "medRxiv预印本原文",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.07.06.26357375v2"
+      },
+      {
+        "label": "开放代码",
+        "url": "https://github.com/IDSIA/causal-ai-clinician"
+      }
+    ],
+    "brief_dates": [
+      "2026-11-30"
+    ],
+    "selection_dates": [
+      "2026-11-30"
+    ],
+    "brief_date_sources": {
+      "2026-11-30": "麻醉AI科研简报"
+    }
   }
 ]
