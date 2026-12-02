@@ -145,6 +145,81 @@
     ]
   },
   {
+    "id": "pubmed-43117075",
+    "pmid": "43117075",
+    "doi": "10.1021/acs.accounts.6c00511",
+    "title": "Evolution of Aggregation-Induced Emission Materials in Cancer Diagnosis and Therapy: Toward Clinical Translation.",
+    "title_zh": "",
+    "journal": "Accounts of chemical research",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117075/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02"
+  },
+  {
+    "id": "pubmed-43118180",
+    "pmid": "43118180",
+    "doi": "10.4037/ccn2026596",
+    "title": "Shadow Artificial Intelligence in Critical Care Nursing: The Unknown Consultant at the Bedside.",
+    "title_zh": "",
+    "journal": "Critical care nurse",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43118180/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02"
+  },
+  {
+    "id": "pubmed-43117144",
+    "pmid": "43117144",
+    "doi": "10.1111/tme.70152",
+    "title": "Delivery of perioperative iron deficiency anaemia educational cases using National Guidelines and large language models.",
+    "title_zh": "",
+    "journal": "Transfusion medicine (Oxford, England)",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117144/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02"
+  },
+  {
+    "id": "pubmed-43118171",
+    "pmid": "43118171",
+    "doi": "10.1371/journal.pdig.0001847",
+    "title": "An explainable machine learning model for predicting in-hospital mortality in critically ill patients with urinary tract infection: A multicenter cohort study.",
+    "title_zh": "",
+    "journal": "PLOS digital health",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43118171/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02"
+  },
+  {
+    "id": "pubmed-43117435",
+    "pmid": "43117435",
+    "doi": "10.1007/s00234-026-04290-4",
+    "title": "Machine learning-based risk stratification of early postoperative outcomes and complications after treatment of middle cerebral artery aneurysms: A multicentric study.",
+    "title_zh": "",
+    "journal": "Neuroradiology",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117435/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02"
+  },
+  {
     "id": "pubmed-42969324",
     "pmid": "42969324",
     "doi": "10.1002/rcs.70247",
@@ -395,6 +470,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43116769",
+    "pmid": "43116769",
+    "doi": "10.2196/105436",
+    "title": "Adoption and Acceptability of a Machine Learning-Based Risk Assessment Algorithm (CARES-ML) Among Perioperative Health Care Professionals: Qualitative Study.",
+    "title_zh": "",
+    "journal": "JMIR perioperative medicine",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43116769/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02"
   },
   {
     "id": "pubmed-43107608",
@@ -2607,6 +2697,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43115771",
+    "pmid": "43115771",
+    "doi": "10.3389/fdgth.2026.1968621",
+    "title": "Voice-first generative artificial intelligence in healthcare requires end-to-end patient-safety validation.",
+    "title_zh": "",
+    "journal": "Frontiers in digital health",
+    "date": "2026-11-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43115771/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02"
   },
   {
     "id": "pubmed-43034949",
@@ -18305,6 +18410,48 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-42083391",
+    "pmid": "42083391",
+    "doi": "10.1097/EJA.0000000000002418",
+    "title": "Comparative performance of GPT-4 models and expert anaesthesiologists in peri-operative antithrombotic management: A cross-sectional evaluation.",
+    "title_zh": "GPT-4模型与麻醉专家在围术期抗栓管理中的比较表现",
+    "journal": "European Journal of Anaesthesiology",
+    "date": "2026-05-04",
+    "dateKind": "Online First日期；正式卷期2026-12-01",
+    "issue_date": "2026-12-01",
+    "topic": "大语言模型；抗凝/抗血小板管理；临床决策支持；指南一致性",
+    "study_type": "多中心模拟场景横断面对照研究",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42083391/",
+    "status": "已核验·每日精选",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02",
+    "description": "25个围术期抗凝或抗血小板模拟情境中，领域专用模型的完整性评分为4.52±0.39，高于5名麻醉医师的3.72±0.43和通用模型的4.25±0.48（P<0.001）；准确性组间差异不显著（P=0.107），领域模型有1.3%回答被判不准确。 领域适配可能提升回答完整性，但不等于临床更安全或更有效。局限包括仅25个假想病例、5名医生、模拟环境、模型版本依赖及缺乏真实工作流和患者结局验证。",
+    "verifiedOn": "2026-12-02",
+    "verification_scope": "2026-12-02核验PubMed正式卷期题录与摘要、出版商全文摘要和DOI；Online First为2026-05-04，正式卷期为2026-12-01。",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐",
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42083391/"
+      },
+      {
+        "label": "期刊出版商原文",
+        "url": "https://doi.org/10.1097/EJA.0000000000002418"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-02"
+    ],
+    "selection_dates": [
+      "2026-12-02"
+    ],
+    "brief_date_sources": {
+      "2026-12-02": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐"
+    }
+  },
+  {
     "id": "legacy-22",
     "title": "Reinforcement learning based automated anesthesia system for gastrointestinal endoscopy with a multicenter randomized trial",
     "title_zh": "强化学习自动麻醉：多中心内镜临床随机试验",
@@ -19778,47 +19925,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-42083391",
-    "pmid": "42083391",
-    "doi": "10.1097/EJA.0000000000002418",
-    "title": "Comparative performance of GPT-4 models and expert anaesthesiologists in peri-operative antithrombotic management: A cross-sectional evaluation.",
-    "title_zh": "GPT-4模型与麻醉专家在围术期抗栓管理中的比较表现",
-    "journal": "European Journal of Anaesthesiology",
-    "date": "2026-05-04",
-    "dateKind": "Online First日期；正式卷期2026-12-01",
-    "issue_date": "2026-12-01",
-    "topic": "大语言模型；抗凝/抗血小板管理；临床决策支持；指南一致性",
-    "study_type": "多中心模拟场景横断面对照研究",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42083391/",
-    "status": "已核验·每日精选",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-02",
-    "description": "25个围术期抗凝或抗血小板模拟情境中，领域专用模型的完整性评分为4.52±0.39，高于5名麻醉医师的3.72±0.43和通用模型的4.25±0.48（P<0.001）；准确性组间差异不显著（P=0.107），领域模型有1.3%回答被判不准确。 领域适配可能提升回答完整性，但不等于临床更安全或更有效。局限包括仅25个假想病例、5名医生、模拟环境、模型版本依赖及缺乏真实工作流和患者结局验证。",
-    "verifiedOn": "2026-12-02",
-    "verification_scope": "2026-12-02核验PubMed正式卷期题录与摘要、出版商全文摘要和DOI；Online First为2026-05-04，正式卷期为2026-12-01。",
-    "needs_review": false,
-    "selected": true,
-    "selection_source": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐",
-    "sources": [
-      {
-        "label": "PubMed原始题录",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42083391/"
-      },
-      {
-        "label": "期刊出版商原文",
-        "url": "https://doi.org/10.1097/EJA.0000000000002418"
-      }
-    ],
-    "brief_dates": [
-      "2026-12-02"
-    ],
-    "selection_dates": [
-      "2026-12-02"
-    ],
-    "brief_date_sources": {
-      "2026-12-02": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐"
-    }
   }
 ]
