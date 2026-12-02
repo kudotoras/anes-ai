@@ -1,85 +1,81 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-01",
+  "brief_date": "2026-12-02",
   "overall_status": "partial",
-  "brief_status": "11月30日完整简报已补齐两端；12月1日聊天简报尚未生成，独立检索精选1篇VAP外部验证研究，少于3篇不凑数。",
+  "brief_status": "12月2日聊天简报已完成且全文可取，但明确未完成实时核验并无结构化新增；本轮独立检索补齐3篇同组精选、1项比赛和3项会议/墙报/成果征集。",
   "selected_paper_ids": [
-    "pubmed-43083744"
+    "pubmed-43111670",
+    "pubmed-42083391",
+    "pubmed-43105107"
   ],
   "referenced_paper_ids": [],
   "competition_ids": [
     "competition-vicc2026"
   ],
   "conference_ids": [
-    "esicm-project-endorsement2026-call2",
     "conference_95688579fb",
     "conference_ce9a2f54c2",
     "conference_95a23edf4a"
   ],
   "sites": {
     "status": "success",
-    "revision": "652e0f79-3f2e-4268-b387-95ca4bca76c0",
-    "verification": "Site数据接口写入并回读：新增论文2、修改论文1、新增比赛1、更新会议/成果征集4、新增期刊目录1；目录为160篇/28项/81期刊，公开只读权限未改。",
+    "revision": "776d4381-2c02-4295-af9d-ac788da82160",
+    "verification": "Site数据接口POST后GET回读：新增论文3、更新机会4、新增BJA Education期刊入口1；目录为163篇/28项/82期刊，lastRun与runId一致，公开只读权限未改。",
     "pending_items": []
   },
   "github": {
-    "status": "success",
-    "readback_commit": "9cad50679efd20ee2111d5270109b2c11d70a64c",
-    "verification": "默认分支原子提交后逐文件回读：research 973条、opportunities 39条；11月30日交接3篇/1项比赛/4项会议，12月1日交接1篇/1项比赛/4项会议；人工精读摘要SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
-    "pending_items": []
-  },
-  "frontend": {
-    "status": "partial",
-    "verification": "已完成Site数据API回读；浏览器级公开前端未在本次运行中确认。",
+    "status": "pending",
+    "readback_commit": null,
+    "verification": "等待原子提交与逐文件回读。",
     "pending_items": [
-      "后续运行重试公开前端回读"
+      "提交并回读研究、机会、交接、历史和台账文件"
     ]
   },
+  "frontend": {
+    "status": "not_checked",
+    "verification": "本轮只更新已部署数据接口和GitHub数据JSON，不修改源码或重新部署。",
+    "pending_items": []
+  },
   "brief_catchup": {
-    "window_start": "2026-11-25",
-    "window_end": "2026-12-01",
-    "status": "success",
-    "verification": "已合并11月30日完整简报并回读11月25日至12月1日连续历史索引；12月1日独立检索1篇精选、1项比赛、4项会议/成果征集已保存，当日聊天简报待生成后补对齐。",
+    "window_start": "2026-11-26",
+    "window_end": "2026-12-02",
+    "status": "pending",
+    "verification": "已读取最近7日daily_briefs并重建对应history_briefs；12月1日已完成简报的零新增状态已回查，独立检索内容保持不变；12月2日交接待GitHub提交回读。",
     "pending_items": [
-      "12月1日聊天简报生成后补对齐"
+      "提交并回读history_briefs与两日交接"
     ]
   },
   "counts": {
-    "independent_new_bibliography": 0,
-    "independent_modified_papers": 1,
-    "brief_new_papers": 1,
-    "brief_modified_papers": 1,
-    "brief_merged_papers": 2,
-    "daily_selected": 1,
+    "independent_new_bibliography": 1,
+    "independent_modified_papers": 2,
+    "brief_new_papers": 0,
+    "brief_merged_papers": 0,
+    "daily_selected": 3,
     "verified_competitions": 1,
-    "verified_conferences": 4,
+    "verified_conferences": 3,
     "github_history_backfilled": 7,
     "github_new_papers": 1,
     "github_modified_papers": 2,
-    "github_new_opportunities": 1,
+    "github_new_opportunities": 0,
     "github_modified_opportunities": 4,
-    "site_new_papers": 2,
-    "site_modified_papers": 1,
-    "site_new_opportunities": 1,
+    "site_new_papers": 3,
+    "site_modified_papers": 0,
+    "site_new_opportunities": 0,
     "site_modified_opportunities": 4,
     "site_new_journals": 1
   },
   "failures": [
     {
-      "id": "daily-brief-pending",
-      "reason": "截至本次运行时，2026-12-01聊天简报尚未生成；已保存独立检索精选并标记待对齐。"
+      "id": "daily-brief-quality",
+      "reason": "2026-12-02聊天简报虽完成且全文可取，但自报未完成实时文献、赛事及两端同步；本轮用独立核验结果补齐，未把简报零条目伪装成已同步。"
     },
     {
-      "id": "daily-selection-threshold",
-      "reason": "仅1篇达到严格最新/高价值补看门槛，少于目标3篇；未以无实质更新旧文凑数。"
+      "id": "bjae-fulltext-detail",
+      "reason": "BJA Education综述已核验题录、文章类型、PMCID和日期，全文细节未逐段核验，已标needs_review。"
     },
     {
       "id": "publisher-coverage",
-      "reason": "完成PubMed重叠检索与重点出版商定向复查，未穷尽全部目标期刊逐刊Online First/ToC。"
-    },
-    {
-      "id": "frontend-readback",
-      "reason": "已完成两端数据层回读流程；浏览器级公开前端仍待后续重试。"
+      "reason": "完成PubMed重叠检索、3篇原始题录/出版信息与重点学会定向复查，未穷尽全部目标期刊逐刊Online First/ToC。"
     }
   ],
   "previous_syncs": [
@@ -490,6 +486,12 @@
     },
     {
       "date": "2026-11-30",
+      "overall_status": "partial",
+      "sites": "success",
+      "github": "success"
+    },
+    {
+      "date": "2026-12-01",
       "overall_status": "partial",
       "sites": "success",
       "github": "success"

@@ -46,7 +46,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-01",
+    "verifiedOn": "2026-12-02",
     "sources": [
       {
         "label": "ESAIC官方摘要页",
@@ -96,15 +96,16 @@
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "site_catalog_id": "ea2027",
     "provenance": [
       "麻醉AI科研简报"
     ],
     "openingVerifiedOn": "2026-11-01",
-    "verificationNote": "2026-12-01回读ESAIC官方摘要页：仍于2026-12-10 23:59 CET截止；录用摘要发表于EJA电子增刊，并设Innovation Showcase。",
-    "verification_attempted_on": "2026-12-01",
+    "verificationNote": "2026-12-02回读ESAIC官方摘要指南：2026-12-10 23:59 CET截止（北京时间12月11日06:59）；录用摘要发表于EJA电子增刊并现场ePoster展示。",
+    "verification_attempted_on": "2026-12-02",
     "verification_failure": null,
     "brief_date_sources": {
       "2026-10-27": "麻醉AI科研简报",
@@ -139,7 +140,8 @@
       "2026-11-28": "独立检索（官方来源复核）",
       "2026-11-29": "麻醉AI科研简报 ∪ 独立检索（官方来源复核）",
       "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
-      "2026-12-01": "独立检索（官方来源复核）"
+      "2026-12-01": "独立检索（官方来源复核）",
+      "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）"
     },
     "needs_review": false,
     "deadline_timezone": "Europe/Copenhagen",
@@ -161,7 +163,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-01",
+    "verifiedOn": "2026-12-02",
     "sources": [
       {
         "label": "IARS官方摘要征集",
@@ -201,9 +203,10 @@
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
-    "verificationNote": "2026-12-01回读IARS官方摘要页：仍于2026-12-06 23:59 PST截止；录用科学摘要在线发表于Anesthesia & Analgesia。",
+    "verificationNote": "2026-12-02回读IARS官方摘要页：2026-12-06 23:59 PST截止（北京时间12月7日15:59）；科学摘要在线发表于Anesthesia & Analgesia。",
     "site_catalog_id": "iars2027",
     "provenance": [
       "麻醉AI科研简报"
@@ -232,9 +235,10 @@
       "2026-11-28": "独立检索（官方来源复核）",
       "2026-11-29": "麻醉AI科研简报 ∪ 独立检索（官方来源复核）",
       "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
-      "2026-12-01": "独立检索（官方来源复核）"
+      "2026-12-01": "独立检索（官方来源复核）",
+      "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）"
     },
-    "verification_attempted_on": "2026-12-01",
+    "verification_attempted_on": "2026-12-02",
     "verification_failure": null,
     "deadline_timezone": "America/Los_Angeles",
     "verification_scope": "IARS官方摘要页与完整摘要指南"
@@ -255,7 +259,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-01",
+    "verifiedOn": "2026-12-02",
     "sources": [
       {
         "label": "SCA官方会议页",
@@ -281,15 +285,16 @@
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "site_catalog_id": "conference_95688579fb",
     "provenance": [
       "麻醉AI科研简报"
     ],
-    "verificationNote": "2026-12-01回读SCA官方会议页：科学摘要仍于2026-12-01 23:59 EST截止（北京时间12月2日12:59）。",
+    "verificationNote": "2026-12-02回读SCA官方会议页：科学摘要仍于2026-12-01 23:59 EST截止，即北京时间2026-12-02 12:59；本次核验时仍在截止前。",
     "needs_review": false,
-    "verification_attempted_on": "2026-12-01",
+    "verification_attempted_on": "2026-12-02",
     "brief_date_sources": {
       "2026-10-31": "麻醉AI科研简报",
       "2026-11-17": "麻醉AI科研简报",
@@ -300,7 +305,8 @@
       "2026-11-28": "独立检索（官方来源复核）",
       "2026-11-29": "麻醉AI科研简报 ∪ 独立检索（官方来源复核）",
       "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
-      "2026-12-01": "独立检索（官方来源复核）"
+      "2026-12-01": "独立检索（官方来源复核）",
+      "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）"
     },
     "verification_failure": null,
     "deadline_timezone": "America/New_York",
@@ -357,41 +363,43 @@
     "title": "2026全球虚拟诊疗挑战赛（ViCC 2026）",
     "category": "competition",
     "organizer": "紫荆智康；HICOOL一站式创业生态平台协办",
-    "date": "2026-11-27",
+    "date": "2026-11-24",
     "deadline": "2026-12-15T14:00:00+08:00",
     "deadlineLabel": "2026-12-15 14:00（北京时间）",
     "deadlineInstant": "2026-12-15T06:00:00Z",
     "deadline_timezone": "Asia/Shanghai",
     "topic": "医学AI / 虚拟患者 / 临床智能体 / 医学教育",
-    "description": "赛事于12月1日启动，面向全球医生和医学生，依托紫荆AI医院与虚拟患者智能体进行问诊、诊断和处置；初赛线上多轮挑战，国内前15名和海外前5名进入拟于12月19日举行的决赛。总奖金池超过70万元，单项最高10万元。主要考察临床诊疗能力，不是提交自研算法或麻醉项目的创新创业赛。",
+    "description": "主办方2026-11-24开赛公告确认：面向全球医生和医学生，报名及初赛为11月23日至12月15日14:00（北京时间），线上接诊AI患者，国内前15名和海外前5名进入拟于12月19日举行的决赛；个人一等奖10万元，并设机构奖励。",
     "source_url": "https://vicc.tairex.cn/",
     "status": "open",
-    "announcement_date": "2026-11-27",
+    "announcement_date": "2026-11-24",
     "region": "中国·线上",
     "format": "AI虚拟患者诊疗挑战；医生与医学生参赛",
     "sources": [
       {
-        "label": "北京国际科技创新中心官方报道",
-        "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202611/t20261127_266226.html"
+        "label": "赛事主办方开赛公告",
+        "url": "https://www.tairex.cn/articles/2026-%E5%B9%B4%E5%85%A8%E7%90%83%E8%99%9A%E6%8B%9F%E8%AF%8A%E7%96%97%E6%8C%91%E6%88%98%E8%B5%9B-vicc-2026-%E5%BC%80%E8%B5%9B%E5%85%AC%E5%91%8A"
       },
       {
         "label": "赛事报名平台",
         "url": "https://vicc.tairex.cn/"
       }
     ],
-    "verifiedOn": "2026-12-01",
-    "verification_attempted_on": "2026-12-01",
+    "verifiedOn": "2026-12-02",
+    "verification_attempted_on": "2026-12-02",
     "verification_failure": null,
-    "verificationNote": "2026-12-01核验北京市科技创新官方平台报道与赛事入口；官方报道确认12月1—15日初赛、12月19日决赛及奖金信息。",
-    "verification_scope": "官方科技创新平台报道；赛事入口可访问性由搜索未能完整解析",
+    "verificationNote": "2026-12-02核验赛事主办方开赛公告与报名入口：报名/初赛至2026-12-15 14:00（北京时间），决赛拟于12月19日。",
+    "verification_scope": "赛事主办方开赛公告与报名入口",
     "needs_review": false,
     "brief_dates": [
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "brief_date_sources": {
       "2026-11-30": "麻醉AI科研简报",
-      "2026-12-01": "独立检索复核并补同步"
+      "2026-12-01": "独立检索复核并补同步",
+      "2026-12-02": "独立检索（主办方公告复核）"
     },
     "provenance": [
       "麻醉AI科研简报"

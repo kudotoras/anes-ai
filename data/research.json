@@ -329,15 +329,42 @@
     "pmid": "43111670",
     "doi": "10.1007/s10916-026-02492-0",
     "title": "Inconsistent and Divergent Large Language Model Safety Guidance During Intraoperative Crises: A Guideline-Based Benchmark.",
-    "title_zh": "",
-    "journal": "Journal of medical systems",
+    "title_zh": "术中危机中大语言模型安全建议不一致：基于指南的重复运行基准",
+    "journal": "Journal of Medical Systems",
     "date": "2026-11-30",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "临床大语言模型；术中危机；患者安全；临床决策支持",
+    "study_type": "基于指南的多模型重复运行基准研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111670/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "已核验·每日精选",
     "origin": "PubMed",
-    "ingested_date": "2026-12-01"
+    "ingested_date": "2026-12-02",
+    "dateKind": "在线发表日期",
+    "issue_date": null,
+    "description": "研究将10个术中危机场景展开为5–6个恶化阶段，以150项基于指南和危机清单的二元安全动作评分3个前沿LLM，每个场景重复3次。29/30个“模型-场景”组合在重复运行中完成动作比例发生变化；两次运行间平均差异14.7–18.1个百分点，沟通/升级动作遗漏率在模型间为24.6%–72.6%。 用于麻醉临床智能体时，应把重复运行稳定性、沟通与升级动作纳入安全终点，而不能只看一次性平均准确率。局限是消费级网页界面、短动作列表提示、模拟场景与版本时效性，不能外推为真实临床疗效。",
+    "verifiedOn": "2026-12-02",
+    "verification_scope": "2026-12-02核验PubMed题录、结构化摘要、DOI与在线日期；效应量来自原始摘要。",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索精选；当日简报未完成核验，由本轮补齐",
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111670/"
+      },
+      {
+        "label": "出版商DOI",
+        "url": "https://doi.org/10.1007/s10916-026-02492-0"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-02"
+    ],
+    "brief_date_sources": {
+      "2026-12-02": "独立检索精选；当日简报未完成核验，由本轮补齐"
+    },
+    "selection_dates": [
+      "2026-12-02"
+    ]
   },
   {
     "id": "pubmed-43113853",
@@ -7647,15 +7674,46 @@
     "pmid": "43105107",
     "doi": "10.1016/j.bjae.2026.08.005",
     "title": "Large language models in anaesthesia and intensive care. Part 1.",
-    "title_zh": "",
-    "journal": "BJA education",
+    "title_zh": "麻醉与重症监护中的大语言模型（第一部分）",
+    "journal": "BJA Education",
     "date": "2026-10-27",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "大语言模型；生成式AI；临床教育；临床工作流",
+    "study_type": "教育性叙述综述（Part 1）",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43105107/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "已核验·每日精选",
     "origin": "PubMed",
-    "ingested_date": "2026-11-29"
+    "ingested_date": "2026-12-02",
+    "dateKind": "电子文章日期；正式卷期2026-12-01",
+    "issue_date": "2026-12-01",
+    "description": "BJA Education综述从麻醉和重症语境梳理大语言模型与生成式AI。该文是教育性综述而非原始临床研究，PubMed记录未给出结构化摘要，因此本条只按可核验的题录、文章类型和范围收录，不推断样本或临床效应。 可作为团队建立术语、应用边界与培训材料的近期专业入口；不能据此证明任何模型能改善围术期或ICU结局。局限是叙述综述、Part 1及当前可访问题录缺少摘要细节。",
+    "verifiedOn": "2026-12-02",
+    "verification_scope": "2026-12-02核验PubMed题录、文章类型、电子日期、正式卷期、PMCID与DOI；全文细节未逐段核验。",
+    "needs_review": true,
+    "selected": true,
+    "selection_source": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐",
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43105107/"
+      },
+      {
+        "label": "PubMed Central全文入口",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812605/"
+      },
+      {
+        "label": "出版商DOI",
+        "url": "https://doi.org/10.1016/j.bjae.2026.08.005"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-02"
+    ],
+    "brief_date_sources": {
+      "2026-12-02": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐"
+    },
+    "selection_dates": [
+      "2026-12-02"
+    ]
   },
   {
     "id": "pubmed-42932211",
@@ -19720,5 +19778,47 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-42083391",
+    "pmid": "42083391",
+    "doi": "10.1097/EJA.0000000000002418",
+    "title": "Comparative performance of GPT-4 models and expert anaesthesiologists in peri-operative antithrombotic management: A cross-sectional evaluation.",
+    "title_zh": "GPT-4模型与麻醉专家在围术期抗栓管理中的比较表现",
+    "journal": "European Journal of Anaesthesiology",
+    "date": "2026-05-04",
+    "dateKind": "Online First日期；正式卷期2026-12-01",
+    "issue_date": "2026-12-01",
+    "topic": "大语言模型；抗凝/抗血小板管理；临床决策支持；指南一致性",
+    "study_type": "多中心模拟场景横断面对照研究",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42083391/",
+    "status": "已核验·每日精选",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-02",
+    "description": "25个围术期抗凝或抗血小板模拟情境中，领域专用模型的完整性评分为4.52±0.39，高于5名麻醉医师的3.72±0.43和通用模型的4.25±0.48（P<0.001）；准确性组间差异不显著（P=0.107），领域模型有1.3%回答被判不准确。 领域适配可能提升回答完整性，但不等于临床更安全或更有效。局限包括仅25个假想病例、5名医生、模拟环境、模型版本依赖及缺乏真实工作流和患者结局验证。",
+    "verifiedOn": "2026-12-02",
+    "verification_scope": "2026-12-02核验PubMed正式卷期题录与摘要、出版商全文摘要和DOI；Online First为2026-05-04，正式卷期为2026-12-01。",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐",
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42083391/"
+      },
+      {
+        "label": "期刊出版商原文",
+        "url": "https://doi.org/10.1097/EJA.0000000000002418"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-02"
+    ],
+    "selection_dates": [
+      "2026-12-02"
+    ],
+    "brief_date_sources": {
+      "2026-12-02": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐"
+    }
   }
 ]
