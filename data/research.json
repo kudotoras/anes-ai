@@ -115,6 +115,36 @@
     "ingested_date": "2026-12-04"
   },
   {
+    "id": "pubmed-43132691",
+    "pmid": "43132691",
+    "doi": "10.1016/j.bja.2026.11.006",
+    "title": "Dysfunctional resting state network connectivity predicts postoperative delirium after major surgery: considerations in interpreting classification accuracy. Comment on Br J Anaesth 2026; 136: 1509-17.",
+    "title_zh": "",
+    "journal": "British journal of anaesthesia",
+    "date": "2026-12-03",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132691/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43131790",
+    "pmid": "43131790",
+    "doi": "10.1016/j.intimp.2026.117743",
+    "title": "Candidate six-gene metabolic-inflammatory signature for sepsis and modulation of the metabolic-inflammatory phenotype by magnolol in LPS-activated macrophages.",
+    "title_zh": "",
+    "journal": "International immunopharmacology",
+    "date": "2026-12-03",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131790/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
     "id": "pubmed-43125966",
     "pmid": "43125966",
     "doi": "10.1016/j.jocn.2026.112451",
@@ -200,6 +230,21 @@
     "topic": "自动题录",
     "study_type": "未人工精读",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123579/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43133196",
+    "pmid": "43133196",
+    "doi": "10.1186/s12245-026-01432-6",
+    "title": "Multi-organ POCUS as an early predictor of outcomes in ICU patients with chronic liver disease: a prospective cohort study employing regression and explainable machine learning models.",
+    "title_zh": "",
+    "journal": "International journal of emergency medicine",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43133196/",
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-04"
@@ -637,6 +682,21 @@
     "ingested_date": "2026-12-01"
   },
   {
+    "id": "pubmed-43132555",
+    "pmid": "43132555",
+    "doi": "10.21873/anticanres.18505",
+    "title": "Safety of EUREKAα During Minimally Invasive Colorectal Cancer Surgery: A Prospective Phase I Study.",
+    "title_zh": "",
+    "journal": "Anticancer research",
+    "date": "2026-12",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132555/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
     "id": "pubmed-43113748",
     "pmid": "43113748",
     "doi": "10.1038/s41591-026-04773-0",
@@ -835,6 +895,36 @@
     "topic": "自动题录",
     "study_type": "未人工精读",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125951/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43131633",
+    "pmid": "43131633",
+    "doi": "10.1016/j.ijmedinf.2026.106832",
+    "title": "Early risk stratification for ICU death or kidney function nonrecovery in acute kidney injury: Multidatabase validation and benchmarking.",
+    "title_zh": "",
+    "journal": "International journal of medical informatics",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131633/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43131873",
+    "pmid": "43131873",
+    "doi": "10.1016/j.artmed.2026.103586",
+    "title": "Predictive modeling and explainability in post-PCI outcomes: A systematic review.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131873/",
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-04"
@@ -1115,6 +1205,21 @@
     "topic": "自动题录",
     "study_type": "未人工精读",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130213/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43131735",
+    "pmid": "43131735",
+    "doi": "10.1016/j.ajem.2026.11.035",
+    "title": "Prediction model for neurological outcome in pediatric out-of-hospital cardiac arrest before ICU admission.",
+    "title_zh": "",
+    "journal": "The American journal of emergency medicine",
+    "date": "2026-11-27",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131735/",
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-04"
@@ -1998,6 +2103,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-29"
+  },
+  {
+    "id": "pubmed-43131603",
+    "pmid": "43131603",
+    "doi": "10.1016/j.media.2026.104397",
+    "title": "ECDM: Efficient Collaborative Diffusion Model for Self-supervised Diffusion MRI Denoising.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-11-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131603/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "pubmed-43056268",
@@ -15650,6 +15770,21 @@
     "ingested_date": "2026-11-21"
   },
   {
+    "id": "pubmed-43133324",
+    "pmid": "43133324",
+    "doi": "10.1186/s12893-026-04197-0",
+    "title": "Expert evaluation of large language models for patient counseling during recovery after gynecologic and obstetric surgery: a blinded comparative cross-sectional study.",
+    "title_zh": "",
+    "journal": "BMC surgery",
+    "date": "2026-09-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43133324/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
     "id": "medrxiv-26357375v2",
     "doi": "10.64898/2026.07.06.26357375",
     "title": "The Causal Artificial Intelligence Clinician for early hemodynamic management of septic shock in ICU",
@@ -15935,6 +16070,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-03"
+  },
+  {
+    "id": "pubmed-43133207",
+    "pmid": "43133207",
+    "doi": "10.1186/s12877-026-08174-3",
+    "title": "Machine learning prediction of SIRS after percutaneous nephrolithotomy in older adults: role of frailty, malnutrition, and sarcopenia.",
+    "title_zh": "",
+    "journal": "BMC geriatrics",
+    "date": "2026-09-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43133207/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43133211",
+    "pmid": "43133211",
+    "doi": "10.1186/s12877-026-08197-w",
+    "title": "Development and validation of an explainable machine learning model for predicting postoperative delirium in older adults undergoing joint replacement surgery: a prospective cohort study.",
+    "title_zh": "",
+    "journal": "BMC geriatrics",
+    "date": "2026-09-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43133211/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "pubmed-43104296",
@@ -16561,6 +16726,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-29"
+  },
+  {
+    "id": "pubmed-43132833",
+    "pmid": "43132833",
+    "doi": "10.1038/s41746-026-03165-5",
+    "title": "Delays between CE mark and FDA regulatory approval of AI-enabled software for radiology.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132833/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "pubmed-43120050",
