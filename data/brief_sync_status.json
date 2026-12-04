@@ -25,8 +25,8 @@
   },
   "github": {
     "status": "success",
-    "readback_commit": "2d1cec949f1b65e38279b39c1bd6d312bf87471d",
-    "verification": "默认分支原子提交后逐文件回读：research 1043条（新增3条已核验精选）、opportunities 39条；12月3日交接保持3篇/1项比赛/3项会议并完成简报零新增回查，12月4日交接3篇/1项比赛/3项会议；history_briefs含11月28日至12月4日连续7日；article_summaries Git blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
+    "readback_commit": "ec9274be6be784d5f98d47eba9c206930ea94326",
+    "verification": "默认分支写入后逐文件回读：自动PubMed任务在并行刷新后将research扩展到1063条，3条本次已核验精选均保留；opportunities 39条；12月3日交接保持3篇/1项比赛/3项会议并完成简报零新增回查，12月4日交接3篇/1项比赛/3项会议；并发覆盖的history_briefs已基于最新主分支恢复，含11月28日至12月4日连续7日；article_summaries Git blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
     "pending_items": []
   },
   "frontend": {
