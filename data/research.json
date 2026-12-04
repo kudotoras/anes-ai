@@ -100,6 +100,111 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43130582",
+    "pmid": "43130582",
+    "doi": "10.1002/advs.79063",
+    "title": "MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.",
+    "title_zh": "",
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "date": "2026-12-03",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130582/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43125966",
+    "pmid": "43125966",
+    "doi": "10.1016/j.jocn.2026.112451",
+    "title": "Accuracy and reliability of ChatGPT in patient education for awake craniotomy: a multi‑neurosurgeon, multi‑institutional evaluation.",
+    "title_zh": "",
+    "journal": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125966/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43125635",
+    "pmid": "43125635",
+    "doi": "10.2196/100203",
+    "title": "Exploring the Clinical Utility of MarginView3D in the Management of Head and Neck Cancer: Qualitative Focus Group Study.",
+    "title_zh": "",
+    "journal": "JMIR formative research",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125635/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43123364",
+    "pmid": "43123364",
+    "doi": "10.1007/s00431-026-07698-5",
+    "title": "Automated versus enhanced manual control of oxygen in mechanically ventilated preterm neonates in a lower-middle-income country: an open-label, randomized, crossover trial.",
+    "title_zh": "",
+    "journal": "European journal of pediatrics",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123364/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43125760",
+    "pmid": "43125760",
+    "doi": "10.1016/j.jcms.2026.109975",
+    "title": "The use of artificial intelligence in the planning of orthognathic surgery: Prospective 'Man versus Machine' validation of a prototype for automated surgical planning.",
+    "title_zh": "",
+    "journal": "Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125760/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43125639",
+    "pmid": "43125639",
+    "doi": "10.2196/93240",
+    "title": "Inference of Visual Acuity and Postoperative Outcomes From Routine Biometry Images Using Pretrained Embedding Architectures and Machine Learning Techniques: Feasibility Study.",
+    "title_zh": "",
+    "journal": "JMIR AI",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125639/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43123579",
+    "pmid": "43123579",
+    "doi": "10.1002/jhrm.70042",
+    "title": "Digital transformation in intensive care: A risk-management framework for AI-enabled safety-critical infrastructure.",
+    "title_zh": "",
+    "journal": "Journal of healthcare risk management : the journal of the American Society for Healthcare Risk Management",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123579/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
     "id": "pubmed-43083744",
     "pmid": "43083744",
     "doi": "10.1097/CCE.0000000000001506",
@@ -349,6 +454,67 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-03"
+  },
+  {
+    "id": "pubmed-42685180",
+    "pmid": "42685180",
+    "doi": "10.1109/TPAMI.2026.3730310",
+    "title": "Lingshu: Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning.",
+    "title_zh": "Lingshu：统一多模态医学理解与推理的通用基础模型",
+    "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "date": "2026-12-01",
+    "dateKind": "正式卷期日期；原始在线日未从IEEE页面独立取得",
+    "issue_date": null,
+    "topic": "医学基础模型；多模态大模型；可验证奖励强化学习；基准评估；报告生成",
+    "study_type": "医学多模态基础模型与统一基准开发研究",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42685180/",
+    "status": "已核验·每日精选",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04",
+    "description": "研究构建Lingshu-Med与MedEvalKit，覆盖多模态问答、文本问答和放射报告生成，并以可验证奖励强化学习强化医学推理。论文报告在多数基准上优于既有多模态基线，并提供5个临床案例。 可借鉴统一评测框架和可验证奖励设计，为麻醉智能体同时评价事实性、推理与报告生成。局限是核心证据以基准性能和少量案例为主，不能据此证明真实临床安全、工作流收益或患者结局改善。",
+    "verifiedOn": "2026-12-04",
+    "verification_scope": "2026-12-04核验PubMed正式卷期题录、DOI、摘要及项目官方模型/评测说明；未将项目方基准声明视为临床有效性。",
+    "needs_review": true,
+    "selected": true,
+    "selection_source": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42685180/"
+      },
+      {
+        "label": "项目官方页",
+        "url": "https://alibaba-damo-academy.github.io/lingshu/"
+      },
+      {
+        "label": "出版商DOI",
+        "url": "https://doi.org/10.1109/TPAMI.2026.3730310"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-04"
+    ],
+    "selection_dates": [
+      "2026-12-04"
+    ],
+    "brief_date_sources": {
+      "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐"
+    }
+  },
+  {
+    "id": "pubmed-43128935",
+    "pmid": "43128935",
+    "doi": "10.1002/mco2.71164",
+    "title": "Gastric Cancer: Epidemiology, Risk Factors, Molecular Pathogenesis, Therapeutic Progress, and Future Perspective.",
+    "title_zh": "",
+    "journal": "MedComm",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43128935/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "pubmed-42969324",
@@ -644,6 +810,36 @@
     ]
   },
   {
+    "id": "pubmed-43125676",
+    "pmid": "43125676",
+    "doi": "10.1016/j.artmed.2026.103585",
+    "title": "Censoring-aware deep learning for patient-level causal survival analysis in medical data.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125676/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43125951",
+    "pmid": "43125951",
+    "doi": "10.1016/j.media.2026.104406",
+    "title": "CAHAL: Clinically Applicable resolution enHAncement for Low-resolution MRI scans.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-11-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125951/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
     "id": "pubmed-43107608",
     "pmid": "43107608",
     "doi": "10.1007/s11748-026-02444-y",
@@ -747,6 +943,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43129249",
+    "pmid": "43129249",
+    "doi": "10.2147/IJN.S647492",
+    "title": "Culture-Independent Bloodstream Infection Screening in Febrile Pediatric Patients Using Machine Learning-Assisted Au-ZnO Nanorod SERS.",
+    "title_zh": "",
+    "journal": "International journal of nanomedicine",
+    "date": "2026-11-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43129249/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "pubmed-43102777",
@@ -894,6 +1105,21 @@
     "ingested_date": "2026-11-30"
   },
   {
+    "id": "pubmed-43130213",
+    "pmid": "43130213",
+    "doi": "10.36660/abc.20260177",
+    "title": "Postoperative Blood Pressure Variability and Acute Kidney Injury after CABG: A MIMIC-IV Study.",
+    "title_zh": "",
+    "journal": "Arquivos brasileiros de cardiologia",
+    "date": "2026-11-27",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130213/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
     "id": "pubmed-43098584",
     "pmid": "43098584",
     "doi": "10.1136/bmjopen-2026-128986",
@@ -1012,6 +1238,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43128618",
+    "pmid": "43128618",
+    "doi": "10.2147/IJN.S656387",
+    "title": "Engineering Precision Immunometabolic Rewiring: Programmable Nanoplatforms for Restoring Homeostasis in Sepsis.",
+    "title_zh": "",
+    "journal": "International journal of nanomedicine",
+    "date": "2026-11-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43128618/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43125677",
+    "pmid": "43125677",
+    "doi": "10.1016/j.artmed.2026.103568",
+    "title": "Multiple instance learning advances tele photo dermatology screening.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-11-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125677/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "pubmed-43085747",
@@ -1487,6 +1743,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-30"
+  },
+  {
+    "id": "pubmed-43129613",
+    "pmid": "43129613",
+    "doi": "10.1016/j.bas.2026.107741",
+    "title": "Response to letter to the editor regarding \"Development and validation of a machine learning model utilizing the ACS-NSQIP database for predicting early postoperative Re-operation in lumbar microdiscectomy\".",
+    "title_zh": "",
+    "journal": "Brain & spine",
+    "date": "2026-11-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43129613/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "doi-10.1038-s41746-026-03382-y",
@@ -2295,6 +2566,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-28"
+  },
+  {
+    "id": "pubmed-43129006",
+    "pmid": "43129006",
+    "doi": "10.3389/fdgth.2026.1960268",
+    "title": "Beyond AUROC: linking predictions to clinical workflows in deployed decision support systems.",
+    "title_zh": "",
+    "journal": "Frontiers in digital health",
+    "date": "2026-11-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43129006/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43128389",
+    "pmid": "43128389",
+    "doi": "10.3389/fonc.2026.1999806",
+    "title": "Multimodal fusion of DCE-MRI habitat-peritumoral radiomics and mammographic deep learning features for early recurrence prediction and risk stratification in invasive breast cancer.",
+    "title_zh": "",
+    "journal": "Frontiers in oncology",
+    "date": "2026-11-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43128389/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "pubmed-43033141",
@@ -6575,6 +6876,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-28"
+  },
+  {
+    "id": "pubmed-43123758",
+    "pmid": "43123758",
+    "doi": "",
+    "title": "Artificial Intelligence in Interventional Pain Management: A Review of Practical Implications.",
+    "title_zh": "",
+    "journal": "Pain physician",
+    "date": "2026-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123758/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "pubmed-42966757",
@@ -12583,6 +12899,21 @@
     "ingested_date": "2026-10-28"
   },
   {
+    "id": "pubmed-43127634",
+    "pmid": "43127634",
+    "doi": "10.1186/s13014-026-02941-7",
+    "title": "A spatio-temporal dual-view deep learning model for early prediction of grade ≥ 2 radiation dermatitis.",
+    "title_zh": "",
+    "journal": "Radiation oncology (London, England)",
+    "date": "2026-10-12",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43127634/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
+  },
+  {
     "id": "pubmed-43017191",
     "pmid": "43017191",
     "doi": "10.7759/cureus.117785",
@@ -15111,6 +15442,48 @@
     "ingested_date": "2026-11-18"
   },
   {
+    "id": "pubmed-42746878",
+    "pmid": "42746878",
+    "doi": "10.1111/anae.70381",
+    "title": "Evaluating the ability of large language models to assess obstetric anaesthetic care using simulated medical records.",
+    "title_zh": "大语言模型能否从模拟病历评估产科麻醉照护质量",
+    "journal": "Anaesthesia",
+    "date": "2026-09-16",
+    "dateKind": "Online First日期；正式卷期2026-12",
+    "issue_date": "2026-12",
+    "topic": "大语言模型；产科麻醉；病历评估；提示词敏感性；患者安全",
+    "study_type": "模拟病历多模型重复评价研究（短篇原始研究）",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42746878/",
+    "status": "已核验·每日精选",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04",
+    "description": "三种模型对3份模拟剖宫产病历在两种提示下生成18份回答：10份适当、5份部分适当、3份不适当。提示措辞的影响大于病历内容；模型可能把合规照护误判为投诉点，也可能漏识别T8阻滞这一真实不足，且均未引用OAA的T5标准。 LLM评价临床照护必须绑定指南、固定提示并测试反事实提示敏感性。局限是仅3个模拟病例、18次回答、单一产科麻醉情境和特定模型版本，不能外推到真实医疗投诉或病历审查。",
+    "verifiedOn": "2026-12-04",
+    "verification_scope": "2026-12-04核验PubMed题录、Anaesthesia出版商全文、Online First日期、模型/病例数与逐项结果。",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42746878/"
+      },
+      {
+        "label": "Anaesthesia原文",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/anae.70381"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-04"
+    ],
+    "selection_dates": [
+      "2026-12-04"
+    ],
+    "brief_date_sources": {
+      "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐"
+    }
+  },
+  {
     "id": "legacy-10",
     "title": "Artificial intelligence in predicting anesthetic complications: current techniques, clinical applications, and limitations",
     "title_zh": "麻醉并发症预测的 AI 全景：技术、应用与局限",
@@ -16203,6 +16576,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-03"
+  },
+  {
+    "id": "pubmed-43126974",
+    "pmid": "43126974",
+    "doi": "10.1038/s41746-026-03123-1",
+    "title": "Integrative metabolic and inflammatory phenotyping identifies cancer cachexia independent of weight history.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126974/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04"
   },
   {
     "id": "legacy-12",
@@ -17353,6 +17741,52 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-21"
+  },
+  {
+    "id": "pubmed-42549798",
+    "pmid": "42549798",
+    "doi": "10.1097/ALN.0000000000006294",
+    "title": "Development and External Validation of a Multimodal Artificial Intelligence Mortality Prediction Model of Critically Ill Patients Using Multicenter Data.",
+    "title_zh": "多中心多模态人工智能预测重症患者院内死亡：开发与外部验证",
+    "journal": "Anesthesiology",
+    "date": "2026-08-04",
+    "dateKind": "Online First日期；正式卷期2026-12-01",
+    "issue_date": "2026-12-01",
+    "topic": "多模态AI；ICU死亡风险；时间序列；临床文本；胸部X线；外部验证",
+    "study_type": "多数据库多模态深度学习开发、时间验证与多机构外部验证研究",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42549798/",
+    "status": "已核验·每日精选",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-04",
+    "description": "研究纳入2001—2022年超过200家医院的203434次ICU入院。结构化数据模型AUROC为0.92，eICU八家机构外部验证AUROC为0.84–0.92；在同时有文本和影像的患者中加入临床笔记与胸片后，AUROC由0.87升至0.89。 对麻醉数字孪生的启示是把时序生理、文本和影像分层验证，并同时报告AUROC、AUPRC与Brier分数。局限是回顾性数据库研究、24小时单一预测时点、模态缺失造成选择性子样本，尚未证明能改善临床决策或结局。",
+    "verifiedOn": "2026-12-04",
+    "verification_scope": "2026-12-04核验PubMed题录、Anesthesiology正式卷期与PMC全文；样本、效应量及外部验证来自原始摘要/全文。",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
+    "sources": [
+      {
+        "label": "PubMed原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42549798/"
+      },
+      {
+        "label": "PMC开放全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742351/"
+      },
+      {
+        "label": "出版商DOI",
+        "url": "https://doi.org/10.1097/ALN.0000000000006294"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-04"
+    ],
+    "selection_dates": [
+      "2026-12-04"
+    ],
+    "brief_date_sources": {
+      "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐"
+    }
   },
   {
     "id": "pubmed-42982853",
@@ -20393,139 +20827,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-42549798",
-    "pmid": "42549798",
-    "doi": "10.1097/ALN.0000000000006294",
-    "title": "Development and External Validation of a Multimodal Artificial Intelligence Mortality Prediction Model of Critically Ill Patients Using Multicenter Data.",
-    "title_zh": "多中心多模态人工智能预测重症患者院内死亡：开发与外部验证",
-    "journal": "Anesthesiology",
-    "date": "2026-08-04",
-    "dateKind": "Online First日期；正式卷期2026-12-01",
-    "issue_date": "2026-12-01",
-    "topic": "多模态AI；ICU死亡风险；时间序列；临床文本；胸部X线；外部验证",
-    "study_type": "多数据库多模态深度学习开发、时间验证与多机构外部验证研究",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42549798/",
-    "status": "已核验·每日精选",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-04",
-    "description": "研究纳入2001—2022年超过200家医院的203434次ICU入院。结构化数据模型AUROC为0.92，eICU八家机构外部验证AUROC为0.84–0.92；在同时有文本和影像的患者中加入临床笔记与胸片后，AUROC由0.87升至0.89。 对麻醉数字孪生的启示是把时序生理、文本和影像分层验证，并同时报告AUROC、AUPRC与Brier分数。局限是回顾性数据库研究、24小时单一预测时点、模态缺失造成选择性子样本，尚未证明能改善临床决策或结局。",
-    "verifiedOn": "2026-12-04",
-    "verification_scope": "2026-12-04核验PubMed题录、Anesthesiology正式卷期与PMC全文；样本、效应量及外部验证来自原始摘要/全文。",
-    "needs_review": false,
-    "selected": true,
-    "selection_source": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
-    "sources": [
-      {
-        "label": "PubMed原始题录",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42549798/"
-      },
-      {
-        "label": "PMC开放全文",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742351/"
-      },
-      {
-        "label": "出版商DOI",
-        "url": "https://doi.org/10.1097/ALN.0000000000006294"
-      }
-    ],
-    "brief_dates": [
-      "2026-12-04"
-    ],
-    "selection_dates": [
-      "2026-12-04"
-    ],
-    "brief_date_sources": {
-      "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐"
-    }
-  },
-  {
-    "id": "pubmed-42746878",
-    "pmid": "42746878",
-    "doi": "10.1111/anae.70381",
-    "title": "Evaluating the ability of large language models to assess obstetric anaesthetic care using simulated medical records.",
-    "title_zh": "大语言模型能否从模拟病历评估产科麻醉照护质量",
-    "journal": "Anaesthesia",
-    "date": "2026-09-16",
-    "dateKind": "Online First日期；正式卷期2026-12",
-    "issue_date": "2026-12",
-    "topic": "大语言模型；产科麻醉；病历评估；提示词敏感性；患者安全",
-    "study_type": "模拟病历多模型重复评价研究（短篇原始研究）",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42746878/",
-    "status": "已核验·每日精选",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-04",
-    "description": "三种模型对3份模拟剖宫产病历在两种提示下生成18份回答：10份适当、5份部分适当、3份不适当。提示措辞的影响大于病历内容；模型可能把合规照护误判为投诉点，也可能漏识别T8阻滞这一真实不足，且均未引用OAA的T5标准。 LLM评价临床照护必须绑定指南、固定提示并测试反事实提示敏感性。局限是仅3个模拟病例、18次回答、单一产科麻醉情境和特定模型版本，不能外推到真实医疗投诉或病历审查。",
-    "verifiedOn": "2026-12-04",
-    "verification_scope": "2026-12-04核验PubMed题录、Anaesthesia出版商全文、Online First日期、模型/病例数与逐项结果。",
-    "needs_review": false,
-    "selected": true,
-    "selection_source": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
-    "sources": [
-      {
-        "label": "PubMed原始题录",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42746878/"
-      },
-      {
-        "label": "Anaesthesia原文",
-        "url": "https://onlinelibrary.wiley.com/doi/10.1111/anae.70381"
-      }
-    ],
-    "brief_dates": [
-      "2026-12-04"
-    ],
-    "selection_dates": [
-      "2026-12-04"
-    ],
-    "brief_date_sources": {
-      "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐"
-    }
-  },
-  {
-    "id": "pubmed-42685180",
-    "pmid": "42685180",
-    "doi": "10.1109/TPAMI.2026.3730310",
-    "title": "Lingshu: Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning.",
-    "title_zh": "Lingshu：统一多模态医学理解与推理的通用基础模型",
-    "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-    "date": "2026-12-01",
-    "dateKind": "正式卷期日期；原始在线日未从IEEE页面独立取得",
-    "issue_date": null,
-    "topic": "医学基础模型；多模态大模型；可验证奖励强化学习；基准评估；报告生成",
-    "study_type": "医学多模态基础模型与统一基准开发研究",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42685180/",
-    "status": "已核验·每日精选",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-04",
-    "description": "研究构建Lingshu-Med与MedEvalKit，覆盖多模态问答、文本问答和放射报告生成，并以可验证奖励强化学习强化医学推理。论文报告在多数基准上优于既有多模态基线，并提供5个临床案例。 可借鉴统一评测框架和可验证奖励设计，为麻醉智能体同时评价事实性、推理与报告生成。局限是核心证据以基准性能和少量案例为主，不能据此证明真实临床安全、工作流收益或患者结局改善。",
-    "verifiedOn": "2026-12-04",
-    "verification_scope": "2026-12-04核验PubMed正式卷期题录、DOI、摘要及项目官方模型/评测说明；未将项目方基准声明视为临床有效性。",
-    "needs_review": true,
-    "selected": true,
-    "selection_source": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
-    "sources": [
-      {
-        "label": "PubMed原始题录",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42685180/"
-      },
-      {
-        "label": "项目官方页",
-        "url": "https://alibaba-damo-academy.github.io/lingshu/"
-      },
-      {
-        "label": "出版商DOI",
-        "url": "https://doi.org/10.1109/TPAMI.2026.3730310"
-      }
-    ],
-    "brief_dates": [
-      "2026-12-04"
-    ],
-    "selection_dates": [
-      "2026-12-04"
-    ],
-    "brief_date_sources": {
-      "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐"
-    }
   }
 ]
