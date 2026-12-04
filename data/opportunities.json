@@ -46,7 +46,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-03",
+    "verifiedOn": "2026-12-04",
     "sources": [
       {
         "label": "ESAIC官方摘要页",
@@ -98,15 +98,16 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "site_catalog_id": "ea2027",
     "provenance": [
       "麻醉AI科研简报"
     ],
     "openingVerifiedOn": "2026-11-01",
-    "verificationNote": "2026-12-03回读ESAIC官方摘要指南：2026-12-10 23:59 CET截止（北京时间12月11日06:59）；录用摘要进入EJA电子增刊及ePoster，Innovation Showcase成果展示仍按同一官方材料核验。",
-    "verification_attempted_on": "2026-12-03",
+    "verificationNote": "2026-12-04回读ESAIC官方指南与摘要页：2026-12-10 23:59 CET截止（北京时间12月11日06:59）；录用摘要进入EJA电子增刊及ePoster，Innovation Showcase需在同一摘要平台自愿勾选。",
+    "verification_attempted_on": "2026-12-04",
     "verification_failure": null,
     "brief_date_sources": {
       "2026-10-27": "麻醉AI科研简报",
@@ -143,7 +144,8 @@
       "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
       "2026-12-01": "独立检索（官方来源复核）",
       "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
-      "2026-12-03": "独立检索（官方来源复核）；当日简报待生成/待对齐"
+      "2026-12-03": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
+      "2026-12-04": "独立检索（官方来源复核）；当日简报待生成/待对齐"
     },
     "needs_review": false,
     "deadline_timezone": "Europe/Copenhagen",
@@ -165,7 +167,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-03",
+    "verifiedOn": "2026-12-04",
     "sources": [
       {
         "label": "IARS官方摘要征集",
@@ -207,9 +209,10 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
-    "verificationNote": "2026-12-03回读IARS/SOCCA官方摘要页：2026-12-06 23:59 PST截止（北京时间12月7日15:59）；录用科学摘要以墙报展示并在线发表于Anesthesia & Analgesia。",
+    "verificationNote": "2026-12-04回读IARS/SOCCA官方摘要页：2026-12-06 23:59 PST截止（北京时间12月7日15:59）；科学摘要可作现场墙报并在线发表于Anesthesia & Analgesia。",
     "site_catalog_id": "iars2027",
     "provenance": [
       "麻醉AI科研简报"
@@ -240,9 +243,10 @@
       "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
       "2026-12-01": "独立检索（官方来源复核）",
       "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
-      "2026-12-03": "独立检索（官方来源复核）；当日简报待生成/待对齐"
+      "2026-12-03": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
+      "2026-12-04": "独立检索（官方来源复核）；当日简报待生成/待对齐"
     },
-    "verification_attempted_on": "2026-12-03",
+    "verification_attempted_on": "2026-12-04",
     "verification_failure": null,
     "deadline_timezone": "America/Los_Angeles",
     "verification_scope": "IARS官方摘要页与完整摘要指南"
@@ -263,7 +267,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-03",
+    "verifiedOn": "2026-12-04",
     "sources": [
       {
         "label": "SCA官方会议页",
@@ -291,15 +295,16 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "site_catalog_id": "conference_95688579fb",
     "provenance": [
       "麻醉AI科研简报"
     ],
-    "verificationNote": "2026-12-03回读SCA官方会议页：科学摘要已于2026-12-01 23:59 EST（北京时间12月2日12:59）截止，现转为已截止。",
+    "verificationNote": "2026-12-04回读SCA官方会议页：页面明确显示Abstract Submissions Are Closed；摘要评审期为2026-12-04至2027-01-04。",
     "needs_review": false,
-    "verification_attempted_on": "2026-12-03",
+    "verification_attempted_on": "2026-12-04",
     "brief_date_sources": {
       "2026-10-31": "麻醉AI科研简报",
       "2026-11-17": "麻醉AI科研简报",
@@ -312,7 +317,8 @@
       "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
       "2026-12-01": "独立检索（官方来源复核）",
       "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
-      "2026-12-03": "独立检索（官方来源复核）；当日简报待生成/待对齐"
+      "2026-12-03": "独立检索（官方来源复核）；当日简报待生成/待对齐",
+      "2026-12-04": "独立检索（官方来源复核）；当日简报待生成/待对齐"
     },
     "verification_failure": null,
     "deadline_timezone": "America/New_York",
@@ -391,23 +397,25 @@
         "url": "https://vicc.tairex.cn/"
       }
     ],
-    "verifiedOn": "2026-12-03",
-    "verification_attempted_on": "2026-12-03",
+    "verifiedOn": "2026-12-04",
+    "verification_attempted_on": "2026-12-04",
     "verification_failure": null,
-    "verificationNote": "2026-12-03核验主办方2026-11-24开赛公告：报名/初赛至2026-12-15 14:00（北京时间），决赛拟于12月19日。",
+    "verificationNote": "2026-12-04核验主办方2026-11-24开赛公告：报名与初赛均至2026-12-15 14:00（北京时间），决赛拟于12月19日。",
     "verification_scope": "赛事主办方开赛公告与报名入口",
     "needs_review": false,
     "brief_dates": [
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "brief_date_sources": {
       "2026-11-30": "麻醉AI科研简报",
       "2026-12-01": "独立检索复核并补同步",
       "2026-12-02": "独立检索（主办方公告复核）",
-      "2026-12-03": "独立检索（官方来源复核）；当日简报待生成/待对齐"
+      "2026-12-03": "独立检索（官方来源复核）；当日简报待生成/待对齐",
+      "2026-12-04": "独立检索（官方来源复核）；当日简报待生成/待对齐"
     },
     "provenance": [
       "麻醉AI科研简报"

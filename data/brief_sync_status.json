@@ -1,16 +1,14 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-03",
+  "brief_date": "2026-12-04",
   "overall_status": "partial",
-  "brief_status": "截至北京时间08:00，当日聊天简报尚未生成；已完成独立检索并保存3篇精选、1项比赛和3项会议/墙报/成果征集，简报待后续对齐。",
+  "brief_status": "12月3日简报全文回查完成且无可新增已核验条目；截至12月4日08:01，当日简报尚未生成。独立检索保存3篇精选、1项比赛和3项会议/墙报/成果征集。",
   "selected_paper_ids": [
-    "pubmed-43120043",
-    "pubmed-43121295",
-    "pubmed-43116769"
+    "pubmed-42549798",
+    "pubmed-42746878",
+    "pubmed-42685180"
   ],
-  "referenced_paper_ids": [
-    "pubmed-43119835"
-  ],
+  "referenced_paper_ids": [],
   "competition_ids": [
     "competition-vicc2026"
   ],
@@ -21,41 +19,44 @@
   ],
   "sites": {
     "status": "success",
-    "revision": "594a6b24-b10e-4c71-b392-9d1ef39bf4ab",
-    "verification": "Site数据接口POST后GET回读：新增论文3、更新机会4、新增Frontiers in Medicine期刊入口1；目录为166篇/28项/83期刊，lastRun与runId一致，公开只读权限未改。",
+    "revision": "ef95c8e4-7a26-472b-ab7c-3b76801cb2ff",
+    "verification": "Site POST后GET回读：新增论文3、更新机会4、新增IEEE TPAMI期刊入口1；目录为169篇/28项/84期刊，lastRun一致，公开只读权限未改。",
     "pending_items": []
   },
   "github": {
-    "status": "success",
-    "readback_commit": "bbfeacf2f9d4f548746197cc38e5a80c41ef5bc4",
-    "verification": "默认分支原子提交后逐文件回读：research 1040条（3条自动题录升级为已核验精选）、opportunities 39条；12月3日交接3篇/1项比赛/3项会议，history_briefs含11月27日至12月3日连续7日；article_summaries Git blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
-    "pending_items": []
+    "status": "pending",
+    "readback_commit": null,
+    "verification": "等待原子提交与逐文件回读。",
+    "pending_items": [
+      "提交并回读数据文件"
+    ]
   },
   "frontend": {
     "status": "not_checked",
-    "verification": "本轮只更新已部署数据接口和GitHub数据JSON，不修改源码或重新部署。",
+    "verification": "只更新数据接口和GitHub数据JSON，不修改源码或重新部署。",
     "pending_items": []
   },
   "brief_catchup": {
-    "window_start": "2026-11-27",
-    "window_end": "2026-12-03",
-    "status": "partial",
-    "verification": "已回读11月27日至12月3日连续daily_briefs与history_briefs；12月3日独立检索已保存，当日聊天简报尚未生成，待后续补对齐。",
+    "window_start": "2026-11-28",
+    "window_end": "2026-12-04",
+    "status": "pending",
+    "verification": "已读取最近7日daily_briefs并重建history；12月3日零新增回查完成，12月4日简报待生成。",
     "pending_items": [
-      "当日聊天简报生成后补对齐"
+      "提交回读",
+      "12月4日简报生成后补对齐"
     ]
   },
   "counts": {
-    "independent_new_bibliography": 0,
-    "independent_modified_papers": 3,
+    "independent_new_bibliography": 3,
+    "independent_modified_papers": 0,
     "brief_new_papers": 0,
     "brief_merged_papers": 0,
     "daily_selected": 3,
     "verified_competitions": 1,
     "verified_conferences": 3,
     "github_history_backfilled": 7,
-    "github_new_papers": 0,
-    "github_modified_papers": 3,
+    "github_new_papers": 3,
+    "github_modified_papers": 0,
     "github_new_opportunities": 0,
     "github_modified_opportunities": 4,
     "site_new_papers": 3,
@@ -67,11 +68,11 @@
   "failures": [
     {
       "id": "daily-brief-pending",
-      "reason": "截至北京时间2026-12-03 08:00，当日麻醉AI科研简报尚未生成；未使用12月2日简报冒充今天，已记录待对齐。"
+      "reason": "截至北京时间2026-12-04 08:01，当日麻醉AI科研简报尚未生成；未以12月3日简报冒充今天。"
     },
     {
-      "id": "bja-commentary-detail",
-      "reason": "BJA评论“Transparent and reproducible models can lack physiological understanding”已由PubMed自动收录并核验题录/DOI，但当前可访问原始摘要不足，未列入每日精选或宣称全文核验。"
+      "id": "lingshu-early-access-date",
+      "reason": "Lingshu正式卷期与DOI已核验；原始Early Access精确日未从IEEE页面独立取得，记录采用PubMed正式卷期日期并明确标注。"
     },
     {
       "id": "publisher-coverage",
@@ -498,6 +499,12 @@
     },
     {
       "date": "2026-12-02",
+      "overall_status": "partial",
+      "sites": "success",
+      "github": "success"
+    },
+    {
+      "date": "2026-12-03",
       "overall_status": "partial",
       "sites": "success",
       "github": "success"

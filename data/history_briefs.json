@@ -1141,7 +1141,7 @@
   },
   {
     "date": "2026-12-03",
-    "record_status": "independent_search_aligned_brief_pending",
+    "record_status": "completed_brief_checked_independent_content_preserved",
     "paper_ids": [
       "pubmed-43120043",
       "pubmed-43121295",
@@ -1166,5 +1166,33 @@
     "competition_count": 1,
     "conference_count": 3,
     "source_url": "data/daily_briefs/2026-12-03.json"
+  },
+  {
+    "date": "2026-12-04",
+    "record_status": "independent_search_aligned_brief_pending",
+    "paper_ids": [
+      "pubmed-42549798",
+      "pubmed-42746878",
+      "pubmed-42685180"
+    ],
+    "selected_paper_ids": [
+      "pubmed-42549798",
+      "pubmed-42746878",
+      "pubmed-42685180"
+    ],
+    "selected_paper_count": 3,
+    "paper_count": 3,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition-vicc2026"
+    ],
+    "conference_ids": [
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-04.json"
   }
 ]
