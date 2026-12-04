@@ -24,12 +24,10 @@
     "pending_items": []
   },
   "github": {
-    "status": "pending",
-    "readback_commit": null,
-    "verification": "等待原子提交与逐文件回读。",
-    "pending_items": [
-      "提交并回读数据文件"
-    ]
+    "status": "success",
+    "readback_commit": "2d1cec949f1b65e38279b39c1bd6d312bf87471d",
+    "verification": "默认分支原子提交后逐文件回读：research 1043条（新增3条已核验精选）、opportunities 39条；12月3日交接保持3篇/1项比赛/3项会议并完成简报零新增回查，12月4日交接3篇/1项比赛/3项会议；history_briefs含11月28日至12月4日连续7日；article_summaries Git blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
+    "pending_items": []
   },
   "frontend": {
     "status": "not_checked",
@@ -39,10 +37,9 @@
   "brief_catchup": {
     "window_start": "2026-11-28",
     "window_end": "2026-12-04",
-    "status": "pending",
-    "verification": "已读取最近7日daily_briefs并重建history；12月3日零新增回查完成，12月4日简报待生成。",
+    "status": "partial",
+    "verification": "最近7日交接与history已回读；12月3日简报全文回查完成且零结构化新增，12月4日简报待生成。",
     "pending_items": [
-      "提交回读",
       "12月4日简报生成后补对齐"
     ]
   },
