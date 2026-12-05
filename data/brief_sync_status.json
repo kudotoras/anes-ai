@@ -21,12 +21,10 @@
     "pending_items": []
   },
   "github": {
-    "status": "pending",
-    "readback_commit": null,
-    "verification": "等待原子提交并逐文件回读。",
-    "pending_items": [
-      "提交并回读"
-    ]
+    "status": "success",
+    "readback_commit": "d2208d3f43563409e9fd8d83a77f86fb388792ea",
+    "verification": "默认分支原子提交后逐文件回读：research 1076条（新增ORacle 1条已核验精选）、opportunities 39条；12月5日交接1篇/1项比赛/2项会议，history_briefs已恢复并含11月29日至12月5日连续7日；article_summaries Git blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
+    "pending_items": []
   },
   "frontend": {
     "status": "not_checked",
@@ -37,10 +35,9 @@
     "window_start": "2026-11-29",
     "window_end": "2026-12-05",
     "status": "partial",
-    "verification": "已读取11月29日至12月4日交接；12月5日交接待提交。GitHub自动工作流把history_briefs回写到旧快照，本轮将基于现有daily_briefs恢复。",
+    "verification": "11月29日至12月5日交接及history已回读；12月5日完整简报已对齐，12月4日全文仍无法从当前peek结果回取。",
     "pending_items": [
-      "12月4日简报全文仍待可用来源补回查",
-      "提交并回读history_briefs"
+      "12月4日简报全文可用后补回查"
     ]
   },
   "counts": {
