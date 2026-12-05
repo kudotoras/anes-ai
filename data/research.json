@@ -21007,5 +21007,51 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "doi-10-1038-s41551-026-01847-9",
+    "doi": "10.1038/s41551-026-01847-9",
+    "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care",
+    "title_zh": "面向主动、个体化与反事实引导术中管理的生理基础模型",
+    "journal": "Nature Biomedical Engineering",
+    "date": "2026-12-02",
+    "dateKind": "Nature Biomedical Engineering在线发表日期",
+    "topic": "生理基础模型；术中生理预测；反事实药物模拟；低血压；AKI；精准麻醉；数字孪生",
+    "categories": [
+      "精准麻醉",
+      "基础模型",
+      "强化学习与数字孪生",
+      "围术期决策支持"
+    ],
+    "study_type": "大规模术中生理基础模型开发、独立医院外部验证与回顾性反事实模拟研究",
+    "source_url": "https://www.nature.com/articles/s41551-026-01847-9",
+    "status": "已核验·每日精选",
+    "origin": "Nature Biomedical Engineering",
+    "ingested_date": "2026-12-05",
+    "description": "ORacle以超过16.8万例手术、2900万分钟连续术中生理与用药数据训练，在内部和独立医院外部验证中预测多项生命体征（Pearson r 0.70–0.87），低血压预测AUROC 0.90、AUPRC 0.46。模型将患者内在状态与药物作用分开建模，并进行血管活性药物反事实模拟；20.1%的高风险患者在模型模拟中转入较低AKI风险层。该结果属于回顾性模型模拟，不能解释为真实AKI下降，仍需前瞻性随机试验验证。",
+    "verifiedOn": "2026-12-05",
+    "verification_scope": "2026-12-05核验Nature Biomedical Engineering开放原文页面、在线发表日期、摘要、数据规模、主要预测指标和反事实模拟结论；未完成逐图与补充材料精读。",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "麻醉AI科研简报 ∪ 独立检索（Nature出版商原文核验）",
+    "sources": [
+      {
+        "label": "Nature Biomedical Engineering原文",
+        "url": "https://www.nature.com/articles/s41551-026-01847-9"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s41551-026-01847-9"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-05"
+    ],
+    "selection_dates": [
+      "2026-12-05"
+    ],
+    "brief_date_sources": {
+      "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（Nature出版商原文核验）"
+    }
   }
 ]
