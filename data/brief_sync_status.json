@@ -27,9 +27,11 @@
     "pending_items": []
   },
   "frontend": {
-    "status": "not_checked",
-    "verification": "日常任务不修改源码、不重新部署；仅维护数据接口与GitHub数据JSON。",
-    "pending_items": []
+    "status": "failed",
+    "verification": "GitHub仓库数据已回读成功；但公开GitHub Pages数据URL的搜索工具不可访问，浏览器连接器返回Unknown tool，无法把前端静态入口标为成功。未修改源码或触发部署。",
+    "pending_items": [
+      "后续运行重试公开GitHub Pages数据入口回读"
+    ]
   },
   "brief_catchup": {
     "window_start": "2026-11-29",
@@ -71,6 +73,10 @@
     {
       "id": "publisher-coverage",
       "reason": "完成重点PubMed、Nature Biomedical Engineering及相关麻醉期刊/学会官网复核，未穷尽全部目标期刊逐刊Online First/ToC。"
+    },
+    {
+      "id": "public-frontend-readback",
+      "reason": "公开GitHub Pages数据URL无法通过当前搜索/浏览器工具访问；仅确认GitHub默认分支数据文件，未宣称公开前端已刷新。"
     }
   ],
   "previous_syncs": [
