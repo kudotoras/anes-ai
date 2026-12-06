@@ -21363,5 +21363,38 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "doi-10-1016-j-pcorm-2026-100758",
+    "doi": "10.1016/j.pcorm.2026.100758",
+    "title": "Perioperative predictive analytics and artificial intelligence in anesthesiology: a systematic review of clinical applications and outcomes",
+    "title_zh": "围术期预测分析与麻醉AI：临床应用及证据综述",
+    "journal": "Perioperative Care and Operating Room Management",
+    "date": "2026-12",
+    "dateKind": "正式卷期月份",
+    "topic": "围术期预测与麻醉AI",
+    "study_type": "系统综述",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S2405603026001500",
+    "status": "已核验·独立检索精选",
+    "description": "综述覆盖围术期低血压、急性肾损伤、谵妄预测及术中信号监测等应用。涵盖方法学与观察性研究；预测性能不能直接说明临床干预获益。",
+    "verifiedOn": "2026-12-07",
+    "verification_scope": "出版商题录、摘要及公开节选",
+    "needs_review": false,
+    "sources": [
+      {
+        "label": "Elsevier",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2405603026001500"
+      }
+    ],
+    "selected": true,
+    "selection_dates": [
+      "2026-12-07"
+    ],
+    "brief_dates": [
+      "2026-12-07"
+    ],
+    "brief_date_sources": {
+      "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐"
+    }
   }
 ]

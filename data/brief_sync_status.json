@@ -1,15 +1,11 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-06",
+  "brief_date": "2026-12-07",
   "overall_status": "partial",
-  "brief_status": "2026-12-06聊天简报尚未生成；已完成4篇独立检索精选并写入交接，待简报产出后合并对齐。",
+  "brief_status": "独立检索精选；12月7日简报待生成/待对齐",
   "selected_paper_ids": [
-    "pubmed-43137771",
-    "pubmed-43138610",
-    "pubmed-43135386",
-    "pubmed-43135295"
+    "doi-10-1016-j-pcorm-2026-100758"
   ],
-  "referenced_paper_ids": [],
   "competition_ids": [
     "competition_df92d1669e"
   ],
@@ -19,68 +15,30 @@
   ],
   "sites": {
     "status": "success",
-    "revision": "3a50d534-099b-4b21-95bf-1e04a3282a64",
-    "verification": "Site POST后GET回读：新增4篇、更新机会3项；目录174篇/28项，lastRun=anes-ai-daily-2026-12-06。",
-    "pending_items": [
-      "当日聊天简报产出后补合并"
-    ]
+    "revision": "db10fece-9609-43c6-981d-148498c0d087",
+    "verification": "写入并回读1篇综述及3项机会。"
   },
   "github": {
-    "status": "success",
-    "readback_commit": "47ee3e6f25da954ba23aea24436ec67c66755b6c",
-    "verification": "默认分支原子提交后逐文件回读：research 1089条（保留自动PubMed新增并将4条升级为已核验精选）、opportunities 39条；12月6日交接4篇/1项比赛/2项会议，history_briefs恢复为55日记录并含最近7日；article_summaries blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
-    "pending_items": []
-  },
-  "frontend": {
-    "status": "not_checked",
-    "verification": "本轮仅维护已部署数据接口与GitHub数据目录，未修改源码或重新部署。",
+    "status": "partial",
     "pending_items": [
-      "后续核验公开GitHub Pages数据入口"
+      "提交后回读"
     ]
   },
   "brief_catchup": {
-    "window_start": "2026-11-30",
-    "window_end": "2026-12-06",
+    "window_start": "2026-12-01",
+    "window_end": "2026-12-07",
     "status": "partial",
-    "verification": "11月30日至12月5日交接文件均存在；12月6日独立检索交接已生成，聊天简报待产出。",
     "pending_items": [
-      "12月4日简报全文仍待回取",
-      "12月6日简报产出后合并"
+      "12月4日简报全文未取得",
+      "12月7日简报待对齐"
+    ],
+    "completed_dates": [
+      "2026-12-06"
     ]
   },
-  "counts": {
-    "independent_new_bibliography": 4,
-    "independent_modified_papers": 4,
-    "brief_new_papers": 0,
-    "brief_merged_papers": 0,
-    "daily_selected": 4,
-    "verified_competitions": 1,
-    "verified_conferences": 2,
-    "github_history_backfilled": 7,
-    "github_new_papers": 0,
-    "github_modified_papers": 4,
-    "github_new_opportunities": 0,
-    "github_modified_opportunities": 3,
-    "site_new_papers": 4,
-    "site_modified_papers": 0,
-    "site_new_opportunities": 0,
-    "site_modified_opportunities": 3,
-    "site_new_journals": 2
+  "frontend": {
+    "status": "not_checked"
   },
-  "failures": [
-    {
-      "id": "brief-2026-12-06",
-      "reason": "automations.peek显示最新完整输出仍为2026-12-05；12月6日简报尚未生成，已保留待对齐。"
-    },
-    {
-      "id": "brief-2026-12-04",
-      "reason": "当前peek无法回取12月4日完整简报，继续保留待补。"
-    },
-    {
-      "id": "publisher-coverage",
-      "reason": "完成重点PubMed、相关出版商及学会/主办方官网核验；未穷尽全部目录期刊逐刊Online First/ToC。"
-    }
-  ],
   "previous_syncs": [
     {
       "0": {
@@ -522,6 +480,98 @@
       "overall_status": "partial",
       "sites": "success",
       "github": "success"
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-06",
+      "overall_status": "partial",
+      "brief_status": "2026-12-06聊天简报尚未生成；已完成4篇独立检索精选并写入交接，待简报产出后合并对齐。",
+      "selected_paper_ids": [
+        "pubmed-43137771",
+        "pubmed-43138610",
+        "pubmed-43135386",
+        "pubmed-43135295"
+      ],
+      "referenced_paper_ids": [],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "conference_ce9a2f54c2",
+        "conference_95a23edf4a"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "3a50d534-099b-4b21-95bf-1e04a3282a64",
+        "verification": "Site POST后GET回读：新增4篇、更新机会3项；目录174篇/28项，lastRun=anes-ai-daily-2026-12-06。",
+        "pending_items": [
+          "当日聊天简报产出后补合并"
+        ]
+      },
+      "github": {
+        "status": "success",
+        "readback_commit": "47ee3e6f25da954ba23aea24436ec67c66755b6c",
+        "verification": "默认分支原子提交后逐文件回读：research 1089条（保留自动PubMed新增并将4条升级为已核验精选）、opportunities 39条；12月6日交接4篇/1项比赛/2项会议，history_briefs恢复为55日记录并含最近7日；article_summaries blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
+        "pending_items": []
+      },
+      "frontend": {
+        "status": "not_checked",
+        "verification": "本轮仅维护已部署数据接口与GitHub数据目录，未修改源码或重新部署。",
+        "pending_items": [
+          "后续核验公开GitHub Pages数据入口"
+        ]
+      },
+      "brief_catchup": {
+        "window_start": "2026-11-30",
+        "window_end": "2026-12-06",
+        "status": "partial",
+        "verification": "11月30日至12月5日交接文件均存在；12月6日独立检索交接已生成，聊天简报待产出。",
+        "pending_items": [
+          "12月4日简报全文仍待回取",
+          "12月6日简报产出后合并"
+        ]
+      },
+      "counts": {
+        "independent_new_bibliography": 4,
+        "independent_modified_papers": 4,
+        "brief_new_papers": 0,
+        "brief_merged_papers": 0,
+        "daily_selected": 4,
+        "verified_competitions": 1,
+        "verified_conferences": 2,
+        "github_history_backfilled": 7,
+        "github_new_papers": 0,
+        "github_modified_papers": 4,
+        "github_new_opportunities": 0,
+        "github_modified_opportunities": 3,
+        "site_new_papers": 4,
+        "site_modified_papers": 0,
+        "site_new_opportunities": 0,
+        "site_modified_opportunities": 3,
+        "site_new_journals": 2
+      },
+      "failures": [
+        {
+          "id": "brief-2026-12-06",
+          "reason": "automations.peek显示最新完整输出仍为2026-12-05；12月6日简报尚未生成，已保留待对齐。"
+        },
+        {
+          "id": "brief-2026-12-04",
+          "reason": "当前peek无法回取12月4日完整简报，继续保留待补。"
+        },
+        {
+          "id": "publisher-coverage",
+          "reason": "完成重点PubMed、相关出版商及学会/主办方官网核验；未穷尽全部目录期刊逐刊Online First/ToC。"
+        }
+      ]
     }
+  ],
+  "counts": {
+    "independent_new_bibliography": 1,
+    "brief_new_papers": 0,
+    "brief_merged_opportunities": 3
+  },
+  "failures": [
+    "未完成全部期刊逐刊检索；综述核验至出版商公开摘要及节选。"
   ]
 }
