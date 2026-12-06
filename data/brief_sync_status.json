@@ -19,10 +19,9 @@
     "verification": "写入并回读1篇综述及3项机会。"
   },
   "github": {
-    "status": "partial",
-    "pending_items": [
-      "提交后回读"
-    ]
+    "status": "success",
+    "readback_commit": "1c2f7032b6cb46596f93e92e15575ab6551b8888",
+    "verification": "逐文件回读；旧文献ID、12月6日独立精选及人工精读摘要保留。"
   },
   "brief_catchup": {
     "window_start": "2026-12-01",
