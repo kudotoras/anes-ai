@@ -16181,6 +16181,21 @@
     "ingested_date": "2026-12-01"
   },
   {
+    "id": "pubmed-43140161",
+    "pmid": "43140161",
+    "doi": "10.1186/s13049-026-01701-6",
+    "title": "Triple innovations in acute critical illness management: integrating AI early warning, precision biomarkers, and telemedicine.",
+    "title_zh": "",
+    "journal": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+    "date": "2026-09-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43140161/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-06"
+  },
+  {
     "id": "paper_7f7fb68a993f",
     "title": "Artificial intelligence and the future of the clinical workforce",
     "title_zh": "",
