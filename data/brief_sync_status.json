@@ -26,12 +26,10 @@
     ]
   },
   "github": {
-    "status": "partial",
-    "readback_commit": null,
-    "verification": "原子数据提交准备中；需提交后逐文件回读。",
-    "pending_items": [
-      "提交后回读"
-    ]
+    "status": "success",
+    "readback_commit": "47ee3e6f25da954ba23aea24436ec67c66755b6c",
+    "verification": "默认分支原子提交后逐文件回读：research 1089条（保留自动PubMed新增并将4条升级为已核验精选）、opportunities 39条；12月6日交接4篇/1项比赛/2项会议，history_briefs恢复为55日记录并含最近7日；article_summaries blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
+    "pending_items": []
   },
   "frontend": {
     "status": "not_checked",
