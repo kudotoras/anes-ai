@@ -149,15 +149,40 @@
     "pmid": "43137771",
     "doi": "10.1007/s00540-026-03956-w",
     "title": "Effects of ROP-1680 AsisTIVA, a syringe pump control software for total intravenous anesthesia, on anesthesiologists' workload: a randomized controlled trial.",
-    "title_zh": "",
+    "title_zh": "AsisTIVA自动控制在临床TIVA中显著减少给药操作次数",
     "journal": "Journal of anesthesia",
     "date": "2026-12-04",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43137771/",
-    "status": "PubMed 自动收录·待人工精读",
+    "topic": "精准麻醉；闭环给药；BIS/EEG与伤害性感受监测",
+    "study_type": "随机对照试验（30例患者、5名麻醉医师）",
+    "source_url": "https://doi.org/10.1007/s00540-026-03956-w",
+    "status": "已核验·独立检索精选",
     "origin": "PubMed",
-    "ingested_date": "2026-12-05"
+    "ingested_date": "2026-12-05",
+    "description": "30例患者随机接受AsisTIVA或人工控制。自动控制组给药操作中位数5次，对照组16次（P<0.001）；药物用量、BIS与高频变异指数目标维持及复苏评分相近。样本和操作者数量很小，尚不能判断罕见安全结局或跨中心泛化。",
+    "verification_scope": "2026-12-06核验PubMed题录、DOI和出版商摘要；未逐图精读全文。",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137771/"
+      },
+      {
+        "label": "Journal of Anesthesia原文",
+        "url": "https://doi.org/10.1007/s00540-026-03956-w"
+      }
+    ],
+    "verifiedOn": "2026-12-06",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索精选；当日麻醉AI科研简报待生成/待对齐",
+    "brief_dates": [
+      "2026-12-06"
+    ],
+    "selection_dates": [
+      "2026-12-06"
+    ],
+    "brief_date_sources": {
+      "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
+    }
   },
   {
     "id": "pubmed-43137921",
@@ -179,15 +204,40 @@
     "pmid": "43138610",
     "doi": "10.2196/94281",
     "title": "Performance of Prediction Models for Intraoperative Hypothermia: Systematic Review and Meta-Analysis.",
-    "title_zh": "",
+    "title_zh": "术中低体温预测模型：外部验证性能明显低于内部验证",
     "journal": "Journal of medical Internet research",
     "date": "2026-12-04",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43138610/",
-    "status": "PubMed 自动收录·待人工精读",
+    "topic": "围术期低体温；风险预测；临床落地与验证",
+    "study_type": "系统综述与Meta分析（28项研究、60,796例）",
+    "source_url": "https://www.jmir.org/2026/1/e94281",
+    "status": "已核验·独立检索精选",
     "origin": "PubMed",
-    "ingested_date": "2026-12-05"
+    "ingested_date": "2026-12-05",
+    "description": "28项研究、60,796例患者：训练集汇总C-index 0.84，验证集0.82，外部验证降至0.76。回顾性单中心、小样本、校准报告不足和异质性限制迁移，证据不支持不加限制地临床部署。",
+    "verification_scope": "2026-12-06核验JMIR全文摘要、方法与结果及PubMed题录。",
+    "sources": [
+      {
+        "label": "JMIR原文",
+        "url": "https://www.jmir.org/2026/1/e94281"
+      },
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138610/"
+      }
+    ],
+    "verifiedOn": "2026-12-06",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索精选；当日麻醉AI科研简报待生成/待对齐",
+    "brief_dates": [
+      "2026-12-06"
+    ],
+    "selection_dates": [
+      "2026-12-06"
+    ],
+    "brief_date_sources": {
+      "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
+    }
   },
   {
     "id": "pubmed-43130582",
@@ -390,15 +440,40 @@
     "pmid": "43135386",
     "doi": "10.1097/CCE.0000000000001521",
     "title": "Machine Learning to Predict the Likelihood of Successful Extubation in Patients Receiving Mechanical Ventilation.",
-    "title_zh": "",
+    "title_zh": "32个ICU的拔管成功预测：校准良好但仍需前瞻性实施验证",
     "journal": "Critical care explorations",
     "date": "2026-12-02",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43135386/",
-    "status": "PubMed 自动收录·待人工精读",
+    "topic": "重症；机械通气与拔管；精准实施",
+    "study_type": "多中心回顾性队列与模型开发/测试",
+    "source_url": "https://doi.org/10.1097/CCE.0000000000001521",
+    "status": "已核验·独立检索精选",
     "origin": "PubMed",
-    "ingested_date": "2026-12-05"
+    "ingested_date": "2026-12-05",
+    "description": "美国12家医院32个ICU的19,037名成人、99,651个呼吸机日。XGBoost预测未来48小时成功拔管，AUROC 0.794、校准斜率1.010；最高预测三分位仅68.2%实施自主呼吸试验。尚未证明提示模型能改善临床结局。",
+    "verification_scope": "2026-12-06核验PubMed题录与期刊摘要。",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43135386/"
+      },
+      {
+        "label": "Critical Care Explorations原文",
+        "url": "https://doi.org/10.1097/CCE.0000000000001521"
+      }
+    ],
+    "verifiedOn": "2026-12-06",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索精选；当日麻醉AI科研简报待生成/待对齐",
+    "brief_dates": [
+      "2026-12-06"
+    ],
+    "selection_dates": [
+      "2026-12-06"
+    ],
+    "brief_date_sources": {
+      "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
+    }
   },
   {
     "id": "pubmed-43138170",
@@ -2633,15 +2708,40 @@
     "pmid": "43135295",
     "doi": "10.3389/fmed.2026.1941645",
     "title": "Long-term air pollution exposure as a new predictor of postoperative delirium and the establishment of machine learning model.",
-    "title_zh": "",
+    "title_zh": "长期PM2.5暴露与术后谵妄：新增环境暴露因子但仍需外部验证",
     "journal": "Frontiers in medicine",
     "date": "2026-11-19",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43135295/",
-    "status": "PubMed 自动收录·待人工精读",
+    "topic": "围术期脑健康；术后谵妄；环境暴露；风险预测",
+    "study_type": "观察性队列与机器学习建模",
+    "source_url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1941645/full",
+    "status": "已核验·独立检索精选",
     "origin": "PubMed",
-    "ingested_date": "2026-12-05"
+    "ingested_date": "2026-12-05",
+    "description": "POD发生率7.24%；PM2.5与POD独立相关（OR 1.052，95%CI 1.004–1.102），T-tau中介比例约11%。九种模型中SVM最佳。地区暴露估算、单队列开发且缺少外部验证，不能据此推断个体因果效应。",
+    "verification_scope": "2026-12-06核验Frontiers出版商全文摘要与PubMed题录。",
+    "sources": [
+      {
+        "label": "Frontiers原文",
+        "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1941645/full"
+      },
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43135295/"
+      }
+    ],
+    "verifiedOn": "2026-12-06",
+    "needs_review": false,
+    "selected": true,
+    "selection_source": "独立检索精选；当日麻醉AI科研简报待生成/待对齐",
+    "brief_dates": [
+      "2026-12-06"
+    ],
+    "selection_dates": [
+      "2026-12-06"
+    ],
+    "brief_date_sources": {
+      "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
+    }
   },
   {
     "id": "pubmed-43134445",

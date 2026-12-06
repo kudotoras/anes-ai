@@ -1,10 +1,13 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-05",
+  "brief_date": "2026-12-06",
   "overall_status": "partial",
-  "brief_status": "12月5日简报已完成且全文可取：1篇高匹配精选、1项比赛、2项会议/墙报/成果征集；独立检索未发现需追加的同等级研究，未以低相关条目凑数。",
+  "brief_status": "2026-12-06聊天简报尚未生成；已完成4篇独立检索精选并写入交接，待简报产出后合并对齐。",
   "selected_paper_ids": [
-    "doi-10-1038-s41551-026-01847-9"
+    "pubmed-43137771",
+    "pubmed-43138610",
+    "pubmed-43135386",
+    "pubmed-43135295"
   ],
   "referenced_paper_ids": [],
   "competition_ids": [
@@ -16,67 +19,68 @@
   ],
   "sites": {
     "status": "success",
-    "revision": "733b0b79-18b7-4f6d-b513-88690ee7bf16",
-    "verification": "Site POST后GET回读：新增ORacle 1篇、更新机会3项；目录为170篇/28项/84期刊，lastRun为anes-ai-daily-2026-12-05，公开只读权限未改。",
-    "pending_items": []
+    "revision": "3a50d534-099b-4b21-95bf-1e04a3282a64",
+    "verification": "Site POST后GET回读：新增4篇、更新机会3项；目录174篇/28项，lastRun=anes-ai-daily-2026-12-06。",
+    "pending_items": [
+      "当日聊天简报产出后补合并"
+    ]
   },
   "github": {
-    "status": "success",
-    "readback_commit": "d2208d3f43563409e9fd8d83a77f86fb388792ea",
-    "verification": "默认分支原子提交后逐文件回读：research 1076条（新增ORacle 1条已核验精选）、opportunities 39条；12月5日交接1篇/1项比赛/2项会议，history_briefs已恢复并含11月29日至12月5日连续7日；article_summaries Git blob SHA保持59c764c19d3c69d5db42781b974f72219e2b3907不变。",
-    "pending_items": []
+    "status": "partial",
+    "readback_commit": null,
+    "verification": "原子数据提交准备中；需提交后逐文件回读。",
+    "pending_items": [
+      "提交后回读"
+    ]
   },
   "frontend": {
-    "status": "failed",
-    "verification": "GitHub仓库数据已回读成功；但公开GitHub Pages数据URL的搜索工具不可访问，浏览器连接器返回Unknown tool，无法把前端静态入口标为成功。未修改源码或触发部署。",
+    "status": "not_checked",
+    "verification": "本轮仅维护已部署数据接口与GitHub数据目录，未修改源码或重新部署。",
     "pending_items": [
-      "后续运行重试公开GitHub Pages数据入口回读"
+      "后续核验公开GitHub Pages数据入口"
     ]
   },
   "brief_catchup": {
-    "window_start": "2026-11-29",
-    "window_end": "2026-12-05",
+    "window_start": "2026-11-30",
+    "window_end": "2026-12-06",
     "status": "partial",
-    "verification": "11月29日至12月5日交接及history已回读；12月5日完整简报已对齐，12月4日全文仍无法从当前peek结果回取。",
+    "verification": "11月30日至12月5日交接文件均存在；12月6日独立检索交接已生成，聊天简报待产出。",
     "pending_items": [
-      "12月4日简报全文可用后补回查"
+      "12月4日简报全文仍待回取",
+      "12月6日简报产出后合并"
     ]
   },
   "counts": {
-    "independent_new_bibliography": 1,
-    "independent_modified_papers": 0,
-    "brief_new_papers": 1,
-    "brief_merged_papers": 1,
-    "daily_selected": 1,
+    "independent_new_bibliography": 4,
+    "independent_modified_papers": 4,
+    "brief_new_papers": 0,
+    "brief_merged_papers": 0,
+    "daily_selected": 4,
     "verified_competitions": 1,
     "verified_conferences": 2,
     "github_history_backfilled": 7,
-    "github_new_papers": 1,
-    "github_modified_papers": 0,
+    "github_new_papers": 0,
+    "github_modified_papers": 4,
     "github_new_opportunities": 0,
     "github_modified_opportunities": 3,
-    "site_new_papers": 1,
+    "site_new_papers": 4,
     "site_modified_papers": 0,
     "site_new_opportunities": 0,
     "site_modified_opportunities": 3,
-    "site_new_journals": 0
+    "site_new_journals": 2
   },
   "failures": [
     {
-      "id": "selection-count",
-      "reason": "12月5日仅ORacle达到麻醉/精准麻醉直接相关性、质量与新颖性阈值；未以低相关研究补足3篇。"
+      "id": "brief-2026-12-06",
+      "reason": "automations.peek显示最新完整输出仍为2026-12-05；12月6日简报尚未生成，已保留待对齐。"
     },
     {
       "id": "brief-2026-12-04",
-      "reason": "本次automations.peek仅返回12月5日最新完整输出，无法回取12月4日全文；保留12月4日待对齐状态。"
+      "reason": "当前peek无法回取12月4日完整简报，继续保留待补。"
     },
     {
       "id": "publisher-coverage",
-      "reason": "完成重点PubMed、Nature Biomedical Engineering及相关麻醉期刊/学会官网复核，未穷尽全部目标期刊逐刊Online First/ToC。"
-    },
-    {
-      "id": "public-frontend-readback",
-      "reason": "公开GitHub Pages数据URL无法通过当前搜索/浏览器工具访问；仅确认GitHub默认分支数据文件，未宣称公开前端已刷新。"
+      "reason": "完成重点PubMed、相关出版商及学会/主办方官网核验；未穷尽全部目录期刊逐刊Online First/ToC。"
     }
   ],
   "previous_syncs": [
@@ -511,6 +515,12 @@
     },
     {
       "date": "2026-12-04",
+      "overall_status": "partial",
+      "sites": "success",
+      "github": "success"
+    },
+    {
+      "brief_date": "2026-12-05",
       "overall_status": "partial",
       "sites": "success",
       "github": "success"

@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "brief_date": "2026-12-06",
+  "source": "独立检索精选；麻醉AI科研简报待生成/待对齐",
+  "papers": [
+    {
+      "id": "pubmed-43137771",
+      "pmid": "43137771",
+      "doi": "10.1007/s00540-026-03956-w",
+      "title": "Effects of ROP-1680 AsisTIVA, a syringe pump control software for total intravenous anesthesia, on anesthesiologists' workload: a randomized controlled trial.",
+      "title_zh": "AsisTIVA自动控制在临床TIVA中显著减少给药操作次数",
+      "journal": "Journal of anesthesia",
+      "date": "2026-12-04",
+      "topic": "精准麻醉；闭环给药；BIS/EEG与伤害性感受监测",
+      "study_type": "随机对照试验（30例患者、5名麻醉医师）",
+      "source_url": "https://doi.org/10.1007/s00540-026-03956-w",
+      "status": "已核验·独立检索精选",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-05",
+      "description": "30例患者随机接受AsisTIVA或人工控制。自动控制组给药操作中位数5次，对照组16次（P<0.001）；药物用量、BIS与高频变异指数目标维持及复苏评分相近。样本和操作者数量很小，尚不能判断罕见安全结局或跨中心泛化。",
+      "verification_scope": "2026-12-06核验PubMed题录、DOI和出版商摘要；未逐图精读全文。",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43137771/"
+        },
+        {
+          "label": "Journal of Anesthesia原文",
+          "url": "https://doi.org/10.1007/s00540-026-03956-w"
+        }
+      ],
+      "verifiedOn": "2026-12-06",
+      "needs_review": false,
+      "selected": true,
+      "selection_source": "独立检索精选；当日麻醉AI科研简报待生成/待对齐",
+      "brief_dates": [
+        "2026-12-06"
+      ],
+      "selection_dates": [
+        "2026-12-06"
+      ],
+      "brief_date_sources": {
+        "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
+      }
+    },
+    {
+      "id": "pubmed-43138610",
+      "pmid": "43138610",
+      "doi": "10.2196/94281",
+      "title": "Performance of Prediction Models for Intraoperative Hypothermia: Systematic Review and Meta-Analysis.",
+      "title_zh": "术中低体温预测模型：外部验证性能明显低于内部验证",
+      "journal": "Journal of medical Internet research",
+      "date": "2026-12-04",
+      "topic": "围术期低体温；风险预测；临床落地与验证",
+      "study_type": "系统综述与Meta分析（28项研究、60,796例）",
+      "source_url": "https://www.jmir.org/2026/1/e94281",
+      "status": "已核验·独立检索精选",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-05",
+      "description": "28项研究、60,796例患者：训练集汇总C-index 0.84，验证集0.82，外部验证降至0.76。回顾性单中心、小样本、校准报告不足和异质性限制迁移，证据不支持不加限制地临床部署。",
+      "verification_scope": "2026-12-06核验JMIR全文摘要、方法与结果及PubMed题录。",
+      "sources": [
+        {
+          "label": "JMIR原文",
+          "url": "https://www.jmir.org/2026/1/e94281"
+        },
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43138610/"
+        }
+      ],
+      "verifiedOn": "2026-12-06",
+      "needs_review": false,
+      "selected": true,
+      "selection_source": "独立检索精选；当日麻醉AI科研简报待生成/待对齐",
+      "brief_dates": [
+        "2026-12-06"
+      ],
+      "selection_dates": [
+        "2026-12-06"
+      ],
+      "brief_date_sources": {
+        "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
+      }
+    },
+    {
+      "id": "pubmed-43135386",
+      "pmid": "43135386",
+      "doi": "10.1097/CCE.0000000000001521",
+      "title": "Machine Learning to Predict the Likelihood of Successful Extubation in Patients Receiving Mechanical Ventilation.",
+      "title_zh": "32个ICU的拔管成功预测：校准良好但仍需前瞻性实施验证",
+      "journal": "Critical care explorations",
+      "date": "2026-12-02",
+      "topic": "重症；机械通气与拔管；精准实施",
+      "study_type": "多中心回顾性队列与模型开发/测试",
+      "source_url": "https://doi.org/10.1097/CCE.0000000000001521",
+      "status": "已核验·独立检索精选",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-05",
+      "description": "美国12家医院32个ICU的19,037名成人、99,651个呼吸机日。XGBoost预测未来48小时成功拔管，AUROC 0.794、校准斜率1.010；最高预测三分位仅68.2%实施自主呼吸试验。尚未证明提示模型能改善临床结局。",
+      "verification_scope": "2026-12-06核验PubMed题录与期刊摘要。",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43135386/"
+        },
+        {
+          "label": "Critical Care Explorations原文",
+          "url": "https://doi.org/10.1097/CCE.0000000000001521"
+        }
+      ],
+      "verifiedOn": "2026-12-06",
+      "needs_review": false,
+      "selected": true,
+      "selection_source": "独立检索精选；当日麻醉AI科研简报待生成/待对齐",
+      "brief_dates": [
+        "2026-12-06"
+      ],
+      "selection_dates": [
+        "2026-12-06"
+      ],
+      "brief_date_sources": {
+        "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
+      }
+    },
+    {
+      "id": "pubmed-43135295",
+      "pmid": "43135295",
+      "doi": "10.3389/fmed.2026.1941645",
+      "title": "Long-term air pollution exposure as a new predictor of postoperative delirium and the establishment of machine learning model.",
+      "title_zh": "长期PM2.5暴露与术后谵妄：新增环境暴露因子但仍需外部验证",
+      "journal": "Frontiers in medicine",
+      "date": "2026-11-19",
+      "topic": "围术期脑健康；术后谵妄；环境暴露；风险预测",
+      "study_type": "观察性队列与机器学习建模",
+      "source_url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1941645/full",
+      "status": "已核验·独立检索精选",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-05",
+      "description": "POD发生率7.24%；PM2.5与POD独立相关（OR 1.052，95%CI 1.004–1.102），T-tau中介比例约11%。九种模型中SVM最佳。地区暴露估算、单队列开发且缺少外部验证，不能据此推断个体因果效应。",
+      "verification_scope": "2026-12-06核验Frontiers出版商全文摘要与PubMed题录。",
+      "sources": [
+        {
+          "label": "Frontiers原文",
+          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1941645/full"
+        },
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43135295/"
+        }
+      ],
+      "verifiedOn": "2026-12-06",
+      "needs_review": false,
+      "selected": true,
+      "selection_source": "独立检索精选；当日麻醉AI科研简报待生成/待对齐",
+      "brief_dates": [
+        "2026-12-06"
+      ],
+      "selection_dates": [
+        "2026-12-06"
+      ],
+      "brief_date_sources": {
+        "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
+      }
+    }
+  ],
+  "competitions": [
+    {
+      "id": "competition_df92d1669e",
+      "title": "第九届智慧医疗创新大赛 · AI 与智慧医疗成果报名",
+      "organizer": "SHIC 全国智慧医疗创新大赛",
+      "journal": "SHIC 全国智慧医疗创新大赛",
+      "date": "",
+      "deadline": "",
+      "category": "competition",
+      "topic": "医疗大模型",
+      "description": "第九届于2026年9月启动，全国报名期为2026年9月至2027年4月，各分赛区分别截止。广东截至2027年1月15日，河北和天津截至2027年3月15日；安徽12月4日、深圳11月15日、四川11月8日、海南10月15日已过；北京尚未公布明确日期。官网提供报名表、路演PPT模板和项目承诺书。",
+      "source_url": "https://www.shic.org.cn/overview/",
+      "status": "open",
+      "historical_status": "deadline_unknown_or_disputed",
+      "archive": false,
+      "announcement_date": null,
+      "archive_review_required": false,
+      "verifiedOn": "2026-12-06",
+      "sources": [
+        {
+          "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "赛事官方入口",
+          "url": "https://www.shic.org.cn/"
+        },
+        {
+          "label": "2026-10-27官方概况复核",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "SHIC第九届官方概况、报名事项与分赛区截止表（2026-11-17核验）",
+          "url": "https://www.shic.org.cn/overview/"
+        }
+      ],
+      "deadlineLabel": "全国报名期2026-09至2027-04，按赛区通知；广东2027-01-15、河北/天津2027-03-15；北京待通知",
+      "format": "创新项目竞赛",
+      "brief_dates": [
+        "2026-10-27",
+        "2026-11-05",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "site_catalog_id": "shic",
+      "provenance": [],
+      "verification_attempted_on": "2026-12-06",
+      "verification_failure": null,
+      "brief_date_sources": {
+        "2026-10-27": "麻醉AI科研简报",
+        "2026-11-05": "麻醉AI科研简报",
+        "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（主办方官网复核）",
+        "2026-12-06": "独立检索（主办方/学会官网复核）；当日简报待生成/待对齐"
+      },
+      "verificationNote": "2026-12-06复核SHIC官方概况及赛区截止表：广东2027-01-15、河北/天津2027-03-15仍开放；北京未列明确截止。",
+      "regional_deadlines": {
+        "深圳": "2026-11-15",
+        "安徽": "2026-12-04",
+        "广东": "2027-01-15",
+        "海南": "2026-10-15",
+        "河北": "2027-03-15",
+        "四川": "2026-11-08",
+        "天津": "2027-03-15",
+        "北京": null
+      },
+      "regional_deadlines_source": "https://www.shic.org.cn/overview/",
+      "verification_scope": "2026-12-06 SHIC第九届官方概况、报名规则、赛区截止表与材料下载页。",
+      "needs_review": false,
+      "opportunity_type": "competition"
+    }
+  ],
+  "conferences": [
+    {
+      "id": "conference_ce9a2f54c2",
+      "title": "IARS & SOCCA 2027 · 摘要与墙报征集",
+      "organizer": "International Anesthesia Research Society（IARS） / Society of Critical Care Anesthesiologists（SOCCA）",
+      "journal": "IARS / SOCCA",
+      "date": "2026-12-06",
+      "deadline": "2026-12-06T23:59:00-08:00",
+      "category": "conference",
+      "topic": "麻醉 / 围术期 / 重症 / 监测与技术 / 脑健康",
+      "description": "英文科学摘要；Introduction、Methods、Results、Conclusions合计≤4500字符（含空格），每段≤2500字符。可申请Kosaka Best Abstract Award；录用后现场墙报或电子展示。实际展示的科学摘要在线发表于Anesthesia & Analgesia；属于会议摘要发表，不是完整论文。研究在2027年会前不得先发表于索引期刊。",
+      "source_url": "https://meetings.iars.org/abstracts/submissions/",
+      "status": "open",
+      "historical_status": "has_future_deadline_reported",
+      "archive": false,
+      "announcement_date": null,
+      "archive_review_required": false,
+      "verifiedOn": "2026-12-06",
+      "sources": [
+        {
+          "label": "IARS官方摘要征集",
+          "url": "https://meetings.iars.org/abstracts/submissions/"
+        },
+        {
+          "label": "IARS官方摘要指南",
+          "url": "https://meetings.iars.org/wp-content/uploads/2023/03/AM27-Abstract-Submission-Guidelines-V2.pdf"
+        }
+      ],
+      "deadlineLabel": "2026-12-06 23:59 PST（北京时间12月7日15:59）",
+      "deadlineInstant": "2026-12-07T07:59:00Z",
+      "event": "2027-04-30—05-02 · 美国芝加哥",
+      "format": "摘要 / 墙报",
+      "brief_dates": [
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "verificationNote": "2026-12-06复核IARS/SOCCA官方摘要页：截止仍为2026-12-06 23:59 PST（北京时间12月7日15:59）；科学摘要可参与奖项及现场墙报。",
+      "site_catalog_id": "iars2027",
+      "provenance": [
+        "麻醉AI科研简报"
+      ],
+      "needs_review": false,
+      "brief_date_sources": {
+        "2026-10-27": "麻醉AI科研简报",
+        "2026-10-26": "麻醉AI科研简报",
+        "2026-10-28": "麻醉AI科研简报",
+        "2026-11-01": "麻醉AI科研简报",
+        "2026-11-02": "麻醉AI科研简报",
+        "2026-11-03": "麻醉AI科研简报",
+        "2026-11-12": "麻醉AI科研简报",
+        "2026-11-13": "麻醉AI科研简报",
+        "2026-11-14": "麻醉AI科研简报",
+        "2026-11-15": "麻醉AI科研简报",
+        "2026-11-16": "麻醉AI科研简报",
+        "2026-11-17": "麻醉AI科研简报",
+        "2026-11-19": "麻醉AI科研简报",
+        "2026-11-22": "麻醉AI科研简报 ∪ 独立检索",
+        "2026-11-23": "麻醉AI科研简报 ∪ 独立检索",
+        "2026-11-24": "独立检索（官方来源复核）",
+        "2026-11-25": "独立检索（官方来源复核）",
+        "2026-11-26": "独立检索（官方来源复核）",
+        "2026-11-27": "独立检索（官方来源复核）",
+        "2026-11-28": "独立检索（官方来源复核）",
+        "2026-11-29": "麻醉AI科研简报 ∪ 独立检索（官方来源复核）",
+        "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
+        "2026-12-01": "独立检索（官方来源复核）",
+        "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
+        "2026-12-03": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
+        "2026-12-04": "独立检索（官方来源复核）；当日简报待生成/待对齐",
+        "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（学会官网复核）",
+        "2026-12-06": "独立检索（主办方/学会官网复核）；当日简报待生成/待对齐"
+      },
+      "verification_attempted_on": "2026-12-06",
+      "verification_failure": null,
+      "deadline_timezone": "America/Los_Angeles",
+      "verification_scope": "IARS官方摘要征集页；实际核验日2026-12-06。",
+      "opportunity_type": "conference_poster"
+    },
+    {
+      "id": "conference_95a23edf4a",
+      "title": "Euroanaesthesia 2027 · 摘要征集与Innovation Showcase",
+      "organizer": "European Society of Anaesthesiology and Intensive Care（ESAIC）",
+      "journal": "ESAIC",
+      "date": "2026-12-10",
+      "deadline": "2026-12-10T23:59:00+01:00",
+      "category": "conference",
+      "topic": "麻醉 / 围术期 / 设备与技术 / 数字医疗",
+      "description": "英文摘要题目≤300字符、正文≤2500字符、最多6位作者；录用后需现场ePoster展示并作简短口头介绍，摘要全文发表于European Journal of Anaesthesiology（EJA）e-supplement。首次设Innovation Showcase，可展示原型、设备、数字解决方案和教育工具；已进入商业开发/商业化流程的方案不符合该展示项目条件。AI使用须披露。最佳摘要奖及20名培训阶段作者的注册与差旅资助。",
+      "source_url": "https://euroanaesthesia.org/2027/abstracts/",
+      "status": "open",
+      "historical_status": "deadline_corrected_2026-10-28",
+      "archive": false,
+      "announcement_date": null,
+      "archive_review_required": false,
+      "verifiedOn": "2026-12-06",
+      "sources": [
+        {
+          "label": "ESAIC官方摘要页",
+          "url": "https://euroanaesthesia.org/2027/abstracts/"
+        },
+        {
+          "label": "ESAIC官方指南",
+          "url": "https://euroanaesthesia.org/2027/wp-content/uploads/sites/7/2026/10/EA27_Abstract_Submission_Guidelines-2.0.pdf"
+        }
+      ],
+      "deadlineLabel": "2026-12-10 23:59 CET（北京时间12月11日06:59）",
+      "deadlineInstant": "2026-12-10T22:59:00Z",
+      "event": "2027-05-29—31 · 丹麦哥本哈根",
+      "format": "英文摘要/ePoster；可申请Innovation Showcase原型展示",
+      "brief_dates": [
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-21",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "site_catalog_id": "ea2027",
+      "provenance": [
+        "麻醉AI科研简报"
+      ],
+      "openingVerifiedOn": "2026-11-01",
+      "verificationNote": "2026-12-06复核ESAIC官方摘要页与指南：截止仍为2026-12-10 23:59 CET（北京时间12月11日06:59）；Innovation Showcase面向原型、设备、数字解决方案和教育工具。",
+      "verification_attempted_on": "2026-12-06",
+      "verification_failure": null,
+      "brief_date_sources": {
+        "2026-10-27": "麻醉AI科研简报",
+        "2026-10-26": "麻醉AI科研简报",
+        "2026-10-28": "麻醉AI科研简报",
+        "2026-10-29": "麻醉AI科研简报",
+        "2026-10-30": "麻醉AI科研简报",
+        "2026-10-31": "麻醉AI科研简报",
+        "2026-11-01": "麻醉AI科研简报",
+        "2026-11-02": "麻醉AI科研简报",
+        "2026-11-03": "麻醉AI科研简报",
+        "2026-11-05": "麻醉AI科研简报",
+        "2026-11-06": "麻醉AI科研简报",
+        "2026-11-07": "麻醉AI科研简报",
+        "2026-11-08": "麻醉AI科研简报",
+        "2026-11-09": "麻醉AI科研简报",
+        "2026-11-10": "麻醉AI科研简报",
+        "2026-11-11": "麻醉AI科研简报",
+        "2026-11-12": "麻醉AI科研简报",
+        "2026-11-13": "麻醉AI科研简报",
+        "2026-11-14": "麻醉AI科研简报",
+        "2026-11-15": "麻醉AI科研简报",
+        "2026-11-16": "麻醉AI科研简报",
+        "2026-11-17": "麻醉AI科研简报",
+        "2026-11-18": "麻醉AI科研简报",
+        "2026-11-19": "麻醉AI科研简报",
+        "2026-11-23": "麻醉AI科研简报 ∪ 独立检索",
+        "2026-11-24": "独立检索（官方来源复核）",
+        "2026-11-25": "独立检索（官方来源复核）",
+        "2026-11-26": "独立检索（官方来源复核）",
+        "2026-11-27": "独立检索（官方来源复核）",
+        "2026-11-28": "独立检索（官方来源复核）",
+        "2026-11-29": "麻醉AI科研简报 ∪ 独立检索（官方来源复核）",
+        "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
+        "2026-12-01": "独立检索（官方来源复核）",
+        "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
+        "2026-12-03": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
+        "2026-12-04": "独立检索（官方来源复核）；当日简报待生成/待对齐",
+        "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（学会官网复核）",
+        "2026-12-06": "独立检索（主办方/学会官网复核）；当日简报待生成/待对齐"
+      },
+      "needs_review": false,
+      "deadline_timezone": "Europe/Copenhagen",
+      "verification_scope": "ESAIC官方摘要页与2027摘要指南；实际核验日2026-12-06。",
+      "opportunity_type": "results_showcase"
+    }
+  ]
+}
