@@ -100,6 +100,51 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43142416",
+    "pmid": "43142416",
+    "doi": "10.1007/s00240-026-02098-8",
+    "title": "Machine learning prediction of treatment success and postoperative complication​s after retrograde intrarenal surgery: A single-center retrospective cohort study.",
+    "title_zh": "",
+    "journal": "Urolithiasis",
+    "date": "2026-12-05",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43142416/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
+  },
+  {
+    "id": "pubmed-43142444",
+    "pmid": "43142444",
+    "doi": "10.1007/s00240-026-02099-7",
+    "title": "Preoperative prediction of a composite bleeding endpoint after percutaneous nephrolithotomy: a multicenter nomogram benchmarked against flexible machine learning.",
+    "title_zh": "",
+    "journal": "Urolithiasis",
+    "date": "2026-12-05",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43142444/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
+  },
+  {
+    "id": "pubmed-43142886",
+    "pmid": "43142886",
+    "doi": "10.1016/j.urolonc.2026.11.005",
+    "title": "Automated 3D radiomic tumor contact surface area is associated with 30 day post-operative complications for patients undergoing multifocal partial nephrectomy.",
+    "title_zh": "",
+    "journal": "Urologic oncology",
+    "date": "2026-12-05",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43142886/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
+  },
+  {
     "id": "pubmed-43138101",
     "pmid": "43138101",
     "doi": "10.1109/TMI.2026.3760561",
@@ -238,6 +283,21 @@
     "brief_date_sources": {
       "2026-12-06": "独立检索精选；当日麻醉AI科研简报待生成/待对齐"
     }
+  },
+  {
+    "id": "pubmed-43141860",
+    "pmid": "43141860",
+    "doi": "10.1117/1.JMI.13.6.064502",
+    "title": "Automated radiomics framework for postoperative survival prediction in colorectal liver metastases using preoperative MRI.",
+    "title_zh": "",
+    "journal": "Journal of medical imaging (Bellingham, Wash.)",
+    "date": "2026-12-04",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43141860/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
   },
   {
     "id": "pubmed-43130582",
@@ -938,6 +998,39 @@
     "ingested_date": "2026-12-04"
   },
   {
+    "id": "doi-10-1016-j-pcorm-2026-100758",
+    "doi": "10.1016/j.pcorm.2026.100758",
+    "title": "Perioperative predictive analytics and artificial intelligence in anesthesiology: a systematic review of clinical applications and outcomes",
+    "title_zh": "围术期预测分析与麻醉AI：临床应用及证据综述",
+    "journal": "Perioperative Care and Operating Room Management",
+    "date": "2026-12",
+    "dateKind": "正式卷期月份",
+    "topic": "围术期预测与麻醉AI",
+    "study_type": "系统综述",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S2405603026001500",
+    "status": "已核验·独立检索精选",
+    "description": "综述覆盖围术期低血压、急性肾损伤、谵妄预测及术中信号监测等应用。涵盖方法学与观察性研究；预测性能不能直接说明临床干预获益。",
+    "verifiedOn": "2026-12-07",
+    "verification_scope": "出版商题录、摘要及公开节选",
+    "needs_review": false,
+    "sources": [
+      {
+        "label": "Elsevier",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2405603026001500"
+      }
+    ],
+    "selected": true,
+    "selection_dates": [
+      "2026-12-07"
+    ],
+    "brief_dates": [
+      "2026-12-07"
+    ],
+    "brief_date_sources": {
+      "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐"
+    }
+  },
+  {
     "id": "pubmed-43113748",
     "pmid": "43113748",
     "doi": "10.1038/s41591-026-04773-0",
@@ -1631,6 +1724,21 @@
     "ingested_date": "2026-12-05"
   },
   {
+    "id": "pubmed-43140419",
+    "pmid": "43140419",
+    "doi": "10.1016/j.ijcha.2026.102047",
+    "title": "Artificial intelligence-based preoperative computed tomography cardiac adipose tissue quantification for risk stratification of postoperative atrial fibrillation.",
+    "title_zh": "",
+    "journal": "International journal of cardiology. Heart & vasculature",
+    "date": "2026-11-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43140419/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
+  },
+  {
     "id": "pubmed-43085747",
     "pmid": "43085747",
     "doi": "10.1055/a-3009-2757",
@@ -1819,6 +1927,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43141415",
+    "pmid": "43141415",
+    "doi": "10.1016/j.eclinm.2026.104346",
+    "title": "Development and external validation of an interpretable machine learning score for early sepsis identification in the emergency department: a multicentre retrospective cohort study.",
+    "title_zh": "",
+    "journal": "EClinicalMedicine",
+    "date": "2026-11-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43141415/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
   },
   {
     "id": "pubmed-43071126",
@@ -2389,6 +2512,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43140545",
+    "pmid": "43140545",
+    "doi": "10.3389/fphys.2026.1947699",
+    "title": "Physiological digital twins require cross-system observation contracts.",
+    "title_zh": "",
+    "journal": "Frontiers in physiology",
+    "date": "2026-11-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43140545/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
+  },
+  {
+    "id": "pubmed-43141233",
+    "pmid": "43141233",
+    "doi": "10.3389/fruro.2026.2020104",
+    "title": "Artificial intelligence for predicting postoperative outcomes and complications in pediatric urology: a scoping review.",
+    "title_zh": "",
+    "journal": "Frontiers in urology",
+    "date": "2026-11-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43141233/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
   },
   {
     "id": "pubmed-43056268",
@@ -7934,6 +8087,21 @@
     "ingested_date": "2026-11-26"
   },
   {
+    "id": "pubmed-43141751",
+    "pmid": "43141751",
+    "doi": "10.21037/jtd-2026-2254",
+    "title": "Machine learning predicts major adverse cardiovascular events following modified Morrow surgery for hypertrophic obstructive cardiomyopathy.",
+    "title_zh": "",
+    "journal": "Journal of thoracic disease",
+    "date": "2026-10-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43141751/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
+  },
+  {
     "id": "doi-s41551-026-01777-6",
     "doi": "10.1038/s41551-026-01777-6",
     "title": "Optimal closed-loop feedback control of blood flow after spinal cord injury with norepinephrine",
@@ -8381,6 +8549,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-43142128",
+    "pmid": "43142128",
+    "doi": "10.21037/jtd-2026-1862",
+    "title": "Parsimonious and interpretable machine learning model for early prediction of acute kidney injury in acute respiratory distress syndrome: a multicenter development and validation study.",
+    "title_zh": "",
+    "journal": "Journal of thoracic disease",
+    "date": "2026-10-29",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43142128/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
   },
   {
     "id": "pubmed-42949674",
@@ -15190,6 +15373,21 @@
     "ingested_date": "2026-11-09"
   },
   {
+    "id": "pubmed-43143720",
+    "pmid": "43143720",
+    "doi": "10.21037/tgh-2026-0110",
+    "title": "Radiomics in hepatocellular carcinoma from diagnosis to personalized management: a narrative review.",
+    "title_zh": "",
+    "journal": "Translational gastroenterology and hepatology",
+    "date": "2026-09-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43143720/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-07"
+  },
+  {
     "id": "legacy-6",
     "title": "Deep-learning-based postoperative desaturation prediction using spirometry image data",
     "title_zh": "用肺功能环图像预测术后低氧：外部验证表现下降",
@@ -21363,38 +21561,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "doi-10-1016-j-pcorm-2026-100758",
-    "doi": "10.1016/j.pcorm.2026.100758",
-    "title": "Perioperative predictive analytics and artificial intelligence in anesthesiology: a systematic review of clinical applications and outcomes",
-    "title_zh": "围术期预测分析与麻醉AI：临床应用及证据综述",
-    "journal": "Perioperative Care and Operating Room Management",
-    "date": "2026-12",
-    "dateKind": "正式卷期月份",
-    "topic": "围术期预测与麻醉AI",
-    "study_type": "系统综述",
-    "source_url": "https://www.sciencedirect.com/science/article/pii/S2405603026001500",
-    "status": "已核验·独立检索精选",
-    "description": "综述覆盖围术期低血压、急性肾损伤、谵妄预测及术中信号监测等应用。涵盖方法学与观察性研究；预测性能不能直接说明临床干预获益。",
-    "verifiedOn": "2026-12-07",
-    "verification_scope": "出版商题录、摘要及公开节选",
-    "needs_review": false,
-    "sources": [
-      {
-        "label": "Elsevier",
-        "url": "https://www.sciencedirect.com/science/article/pii/S2405603026001500"
-      }
-    ],
-    "selected": true,
-    "selection_dates": [
-      "2026-12-07"
-    ],
-    "brief_dates": [
-      "2026-12-07"
-    ],
-    "brief_date_sources": {
-      "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐"
-    }
   }
 ]
