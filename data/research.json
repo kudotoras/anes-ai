@@ -9024,8 +9024,8 @@
     "dateKind": "电子文章日期；正式卷期2026-12-01",
     "issue_date": "2026-12-01",
     "description": "BJA Education综述从麻醉和重症语境梳理大语言模型与生成式AI。该文是教育性综述而非原始临床研究，PubMed记录未给出结构化摘要，因此本条只按可核验的题录、文章类型和范围收录，不推断样本或临床效应。 可作为团队建立术语、应用边界与培训材料的近期专业入口；不能据此证明任何模型能改善围术期或ICU结局。局限是叙述综述、Part 1及当前可访问题录缺少摘要细节。",
-    "verifiedOn": "2026-12-02",
-    "verification_scope": "2026-12-02核验PubMed题录、文章类型、电子日期、正式卷期、PMCID与DOI；全文细节未逐段核验。",
+    "verifiedOn": "2026-12-08",
+    "verification_scope": "12月8日复核PubMed题录、在线日期和正式卷期；未核验全文结论。",
     "needs_review": true,
     "selected": true,
     "selection_source": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐",
@@ -9044,10 +9044,12 @@
       }
     ],
     "brief_dates": [
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-08"
     ],
     "brief_date_sources": {
-      "2026-12-02": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐"
+      "2026-12-02": "独立检索·正式卷期高价值补看；当日简报未完成核验，由本轮补齐",
+      "2026-12-08": "麻醉AI科研简报"
     },
     "selection_dates": [
       "2026-12-02"
@@ -21561,5 +21563,28 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "doi-10-1038-s41598-026-83415-4",
+    "doi": "10.1038/s41598-026-83415-4",
+    "title": "Machine learning-based survival prediction model for 28-day mortality in intensive care unit patients with sepsis and heart failure: a multicenter interpretable study",
+    "title_zh": "脓毒症合并心衰的28天死亡风险预测",
+    "date": "2026-12-06",
+    "dateKind": "同行评议接受稿在线发布",
+    "journal": "Scientific Reports",
+    "topic": "重症；脓毒症",
+    "study_type": "多队列回顾性模型开发与验证",
+    "source_url": "https://www.nature.com/articles/s41598-026-83415-4",
+    "sources": [
+      {
+        "label": "Nature Portfolio",
+        "url": "https://www.nature.com/articles/s41598-026-83415-4"
+      }
+    ],
+    "status": "已核验·独立检索入库",
+    "description": "纳入6644例，随机生存森林在验证队列表现的C指数为0.713–0.791。回顾性验证未检验前瞻部署能否改善结局。",
+    "verifiedOn": "2026-12-08",
+    "verification_scope": "出版商接受稿摘要及书目信息",
+    "needs_review": false
   }
 ]

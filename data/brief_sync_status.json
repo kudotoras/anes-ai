@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-07",
+  "brief_date": "2026-12-08",
   "overall_status": "partial",
-  "brief_status": "独立检索精选；12月7日简报待生成/待对齐",
+  "brief_status": "12月8日全文已合并：既有综述1篇、机会3项；独立研究另入完整库。",
   "selected_paper_ids": [
-    "doi-10-1016-j-pcorm-2026-100758"
+    "pubmed-43105107"
   ],
   "competition_ids": [
     "competition_df92d1669e"
@@ -15,28 +15,24 @@
   ],
   "sites": {
     "status": "success",
-    "revision": "db10fece-9609-43c6-981d-148498c0d087",
-    "verification": "写入并回读1篇综述及3项机会。"
+    "revision": "d5823ef7-787a-4b5e-87a0-764d34153b2d"
   },
   "github": {
-    "status": "success",
-    "readback_commit": "1c2f7032b6cb46596f93e92e15575ab6551b8888",
-    "verification": "逐文件回读；旧文献ID、12月6日独立精选及人工精读摘要保留。"
-  },
-  "brief_catchup": {
-    "window_start": "2026-12-01",
-    "window_end": "2026-12-07",
     "status": "partial",
     "pending_items": [
-      "12月4日简报全文未取得",
-      "12月7日简报待对齐"
-    ],
-    "completed_dates": [
-      "2026-12-06"
+      "提交后回读"
     ]
   },
   "frontend": {
     "status": "not_checked"
+  },
+  "brief_catchup": {
+    "window_start": "2026-12-02",
+    "window_end": "2026-12-08",
+    "status": "partial",
+    "pending_items": [
+      "12月4日和7日简报全文仍待获取"
+    ]
   },
   "previous_syncs": [
     {
@@ -563,14 +559,64 @@
           "reason": "完成重点PubMed、相关出版商及学会/主办方官网核验；未穷尽全部目录期刊逐刊Online First/ToC。"
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-07",
+      "overall_status": "partial",
+      "brief_status": "独立检索精选；12月7日简报待生成/待对齐",
+      "selected_paper_ids": [
+        "doi-10-1016-j-pcorm-2026-100758"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "conference_ce9a2f54c2",
+        "conference_95a23edf4a"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "db10fece-9609-43c6-981d-148498c0d087",
+        "verification": "写入并回读1篇综述及3项机会。"
+      },
+      "github": {
+        "status": "success",
+        "readback_commit": "1c2f7032b6cb46596f93e92e15575ab6551b8888",
+        "verification": "逐文件回读；旧文献ID、12月6日独立精选及人工精读摘要保留。"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-01",
+        "window_end": "2026-12-07",
+        "status": "partial",
+        "pending_items": [
+          "12月4日简报全文未取得",
+          "12月7日简报待对齐"
+        ],
+        "completed_dates": [
+          "2026-12-06"
+        ]
+      },
+      "frontend": {
+        "status": "not_checked"
+      },
+      "counts": {
+        "independent_new_bibliography": 1,
+        "brief_new_papers": 0,
+        "brief_merged_opportunities": 3
+      },
+      "failures": [
+        "未完成全部期刊逐刊检索；综述核验至出版商公开摘要及节选。"
+      ]
     }
   ],
   "counts": {
     "independent_new_bibliography": 1,
     "brief_new_papers": 0,
+    "brief_merged_papers": 1,
     "brief_merged_opportunities": 3
   },
   "failures": [
-    "未完成全部期刊逐刊检索；综述核验至出版商公开摘要及节选。"
+    "未完成全部目标期刊逐刊扫描。"
   ]
 }
