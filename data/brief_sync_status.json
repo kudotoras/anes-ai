@@ -18,10 +18,8 @@
     "revision": "d5823ef7-787a-4b5e-87a0-764d34153b2d"
   },
   "github": {
-    "status": "partial",
-    "pending_items": [
-      "提交后回读"
-    ]
+    "status": "success",
+    "readback_commit": "705bd383c2404f879abd916d84d9edcd0f146a4b"
   },
   "frontend": {
     "status": "not_checked"
