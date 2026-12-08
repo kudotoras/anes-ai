@@ -85,6 +85,21 @@
     "ingested_date": "2026-11-10"
   },
   {
+    "id": "pubmed-43145590",
+    "pmid": "43145590",
+    "doi": "10.1111/nicc.70779",
+    "title": "Navigating Clinical Decision Fatigue Among Critical Care Nurses in the Digital Era: The Roles of AI Literacy, Algorithm Aversion and Digital Burnout.",
+    "title_zh": "",
+    "journal": "Nursing in critical care",
+    "date": "2027-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145590/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
     "id": "pubmed-43052649",
     "pmid": "43052649",
     "doi": "10.1007/978-1-0716-5695-2_5",
@@ -98,6 +113,164 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-20"
+  },
+  {
+    "id": "pubmed-43147239",
+    "pmid": "43147239",
+    "doi": "10.1007/s00134-026-08679-w",
+    "title": "From data to decisions: machine learning for real-time hemodynamic control in the ICU.",
+    "title_zh": "",
+    "journal": "Intensive care medicine",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43147239/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43149469",
+    "pmid": "43149469",
+    "doi": "10.1016/j.landig.2026.101098",
+    "title": "Redefining artificial intelligence scaling laws in medicine and global health.",
+    "title_zh": "",
+    "journal": "The Lancet. Digital health",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149469/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43146958",
+    "pmid": "43146958",
+    "doi": "10.1002/kjm2.70331",
+    "title": "Early Detection of Clinical Deterioration Among Adult Non-Traumatic Emergency Department Patients in Critical Condition: A Machine Learning Approach Incorporating Temporal Vital Sign Features.",
+    "title_zh": "",
+    "journal": "The Kaohsiung journal of medical sciences",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146958/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43146726",
+    "pmid": "43146726",
+    "doi": "10.1177/00031348261514707",
+    "title": "Letter re: Toward Clinically Interpretable Perioperative Decision Support: Explainable Machine Learning for 30-Day Postoperative Mortality Prediction.",
+    "title_zh": "",
+    "journal": "The American surgeon",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146726/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43147137",
+    "pmid": "43147137",
+    "doi": "10.1016/j.oret.2026.10.001",
+    "title": "Re: Al-Ani et al.: Artificial intelligence-based prognostic models for postoperative outcomes in vitreoretinal surgery: a systematic review and meta-analysis (Ophthalmol Retina. 2026;10:900-912).",
+    "title_zh": "",
+    "journal": "Ophthalmology. Retina",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43147137/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43146747",
+    "pmid": "43146747",
+    "doi": "10.1002/wjs.70722",
+    "title": "Predictive Models for Prolonged Postoperative Ileus After Colorectal Cancer Surgery: A Systematic Review.",
+    "title_zh": "",
+    "journal": "World journal of surgery",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146747/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43147445",
+    "pmid": "43147445",
+    "doi": "10.1007/s10916-026-02496-w",
+    "title": "Closing the AI Lifecycle Loop: Operational Infrastructure for Continuous Post-Market Monitoring of Clinical AI.",
+    "title_zh": "",
+    "journal": "Journal of medical systems",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43147445/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "doi-10-1038-s41598-026-83415-4",
+    "doi": "10.1038/s41598-026-83415-4",
+    "title": "Machine learning-based survival prediction model for 28-day mortality in intensive care unit patients with sepsis and heart failure: a multicenter interpretable study",
+    "title_zh": "脓毒症合并心衰的28天死亡风险预测",
+    "date": "2026-12-06",
+    "dateKind": "同行评议接受稿在线发布",
+    "journal": "Scientific Reports",
+    "topic": "重症；脓毒症",
+    "study_type": "多队列回顾性模型开发与验证",
+    "source_url": "https://www.nature.com/articles/s41598-026-83415-4",
+    "sources": [
+      {
+        "label": "Nature Portfolio",
+        "url": "https://www.nature.com/articles/s41598-026-83415-4"
+      }
+    ],
+    "status": "已核验·独立检索入库",
+    "description": "纳入6644例，随机生存森林在验证队列表现的C指数为0.713–0.791。回顾性验证未检验前瞻部署能否改善结局。",
+    "verifiedOn": "2026-12-08",
+    "verification_scope": "出版商接受稿摘要及书目信息",
+    "needs_review": false
+  },
+  {
+    "id": "pubmed-43146246",
+    "pmid": "43146246",
+    "doi": "10.1002/ccs3.70128",
+    "title": "Integrated Multi-Omics and Experimental Approaches Identify TCN1 and ITM2A as Candidate Biomarkers for Sepsis.",
+    "title_zh": "",
+    "journal": "Journal of cell communication and signaling",
+    "date": "2026-12-06",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146246/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43145898",
+    "pmid": "43145898",
+    "doi": "10.1177/00368504261474596",
+    "title": "Development and validation of an interpretable machine learning model for outcome prediction in patients with severe aortic valve disease.",
+    "title_zh": "",
+    "journal": "Science progress",
+    "date": "2026-12-06",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145898/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
   },
   {
     "id": "pubmed-43142416",
@@ -298,6 +471,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-07"
+  },
+  {
+    "id": "pubmed-43149451",
+    "pmid": "43149451",
+    "doi": "10.1016/j.fas.2026.12.002",
+    "title": "Evaluating artificial intelligence in foot and ankle surgical decision-making.",
+    "title_zh": "",
+    "journal": "Foot and ankle surgery : official journal of the European Society of Foot and Ankle Surgeons",
+    "date": "2026-12-04",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149451/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
   },
   {
     "id": "pubmed-43130582",
@@ -1739,6 +1927,21 @@
     "ingested_date": "2026-12-07"
   },
   {
+    "id": "pubmed-43146137",
+    "pmid": "43146137",
+    "doi": "10.1177/20552076261512550",
+    "title": "The potential role of digital health in preventing transfer delays in hospital intensive care units: A study on the potential role of machine learning to build a predictive model.",
+    "title_zh": "",
+    "journal": "Digital health",
+    "date": "2026-11-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146137/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
     "id": "pubmed-43085747",
     "pmid": "43085747",
     "doi": "10.1055/a-3009-2757",
@@ -1797,6 +2000,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-27"
+  },
+  {
+    "id": "pubmed-43145642",
+    "pmid": "43145642",
+    "doi": "10.12200/j.issn.1003-0034.20250732",
+    "title": "[Research progress on finite element analysis in the biomechanics of treatment modalities for developmental dysplasia of the hip].",
+    "title_zh": "",
+    "journal": "Zhongguo gu shang = China journal of orthopaedics and traumatology",
+    "date": "2026-11-25",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145642/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
   },
   {
     "id": "pubmed-43077230",
@@ -8102,6 +8320,21 @@
     "ingested_date": "2026-12-07"
   },
   {
+    "id": "pubmed-43146081",
+    "pmid": "43146081",
+    "doi": "10.21037/qims-2026-0737",
+    "title": "Association between postoperative renal attenuation ratio and subsequent renal volume loss after thoracic endovascular aortic repair for type B aortic dissection with renal artery involvement: an artificial intelligence-assisted quantitative CTA study.",
+    "title_zh": "",
+    "journal": "Quantitative imaging in medicine and surgery",
+    "date": "2026-10-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146081/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
     "id": "doi-s41551-026-01777-6",
     "doi": "10.1038/s41551-026-01777-6",
     "title": "Optimal closed-loop feedback control of blood flow after spinal cord injury with norepinephrine",
@@ -8729,6 +8962,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-17"
+  },
+  {
+    "id": "pubmed-43146184",
+    "pmid": "43146184",
+    "doi": "10.21037/qims-2026-1492",
+    "title": "Automatic volumetric evaluation of cervical lymph nodes on contrast-enhanced CT using the nnU-Net framework in oral cancer patients.",
+    "title_zh": "",
+    "journal": "Quantitative imaging in medicine and surgery",
+    "date": "2026-10-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146184/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
   },
   {
     "id": "pubmed-42944909",
@@ -14168,6 +14416,21 @@
     "selection_dates": []
   },
   {
+    "id": "pubmed-43149209",
+    "pmid": "43149209",
+    "doi": "10.1016/j.jvn.2026.09.008",
+    "title": "Artificial intelligence in vascular surgery: Current applications, translational challenges, and future clinical integration.",
+    "title_zh": "",
+    "journal": "Journal of vascular nursing : official publication of the Society for Peripheral Vascular Nursing",
+    "date": "2026-10-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149209/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
     "id": "pubmed-42908818",
     "pmid": "42908818",
     "doi": "10.3389/fpubh.2026.1951635",
@@ -16145,6 +16408,36 @@
     }
   },
   {
+    "id": "pubmed-43145489",
+    "pmid": "43145489",
+    "doi": "10.1186/s44158-026-00451-2",
+    "title": "Functional airway phenotyping: a new paradigm for perioperative airway assessment.",
+    "title_zh": "",
+    "journal": "Journal of anesthesia, analgesia and critical care",
+    "date": "2026-09-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145489/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43145165",
+    "pmid": "43145165",
+    "doi": "10.1007/s00423-026-04281-2",
+    "title": "Robot-assisted stereoelectroencephalography for drug-resistant epilepsy: Workflow optimization, implementation challenges, and future direction.",
+    "title_zh": "",
+    "journal": "Langenbeck's archives of surgery",
+    "date": "2026-09-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145165/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
+  },
+  {
     "id": "legacy-10",
     "title": "Artificial intelligence in predicting anesthetic complications: current techniques, clinical applications, and limitations",
     "title_zh": "麻醉并发症预测的 AI 全景：技术、应用与局限",
@@ -17176,6 +17469,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-25"
+  },
+  {
+    "id": "pubmed-43145139",
+    "pmid": "43145139",
+    "doi": "10.1038/s41746-026-03178-0",
+    "title": "A computable metabolic-visceral adiposity phenotype and self-reported stroke across population-based surveys: cross-sectional and secondary longitudinal analyses.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-25",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145139/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-08"
   },
   {
     "id": "pubmed-43053061",
@@ -21563,28 +21871,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "doi-10-1038-s41598-026-83415-4",
-    "doi": "10.1038/s41598-026-83415-4",
-    "title": "Machine learning-based survival prediction model for 28-day mortality in intensive care unit patients with sepsis and heart failure: a multicenter interpretable study",
-    "title_zh": "脓毒症合并心衰的28天死亡风险预测",
-    "date": "2026-12-06",
-    "dateKind": "同行评议接受稿在线发布",
-    "journal": "Scientific Reports",
-    "topic": "重症；脓毒症",
-    "study_type": "多队列回顾性模型开发与验证",
-    "source_url": "https://www.nature.com/articles/s41598-026-83415-4",
-    "sources": [
-      {
-        "label": "Nature Portfolio",
-        "url": "https://www.nature.com/articles/s41598-026-83415-4"
-      }
-    ],
-    "status": "已核验·独立检索入库",
-    "description": "纳入6644例，随机生存森林在验证队列表现的C指数为0.713–0.791。回顾性验证未检验前瞻部署能否改善结局。",
-    "verifiedOn": "2026-12-08",
-    "verification_scope": "出版商接受稿摘要及书目信息",
-    "needs_review": false
   }
 ]
