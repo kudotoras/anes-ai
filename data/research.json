@@ -15064,15 +15064,19 @@
     "pmid": "42960327",
     "doi": "10.4103/sja.sja_493_26",
     "title": "Artificial intelligence and machine learning for prediction of postoperative complications: A systematic review focused on anesthesiology, perioperative risk stratification, and clinical applicability.",
-    "title_zh": "",
+    "title_zh": "术后并发症AI预测：围术期系统综述",
     "journal": "Saudi journal of anaesthesia",
     "date": "2026-10-01",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "围术期风险预测",
+    "study_type": "系统综述",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/42960327/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·独立检索",
     "origin": "PubMed",
-    "ingested_date": "2026-10-31"
+    "ingested_date": "2026-10-31",
+    "description": "纳入35项研究；外部验证少见，校准报告不一致。使用术中变量可能提高区分度，但限制术前应用。",
+    "verifiedOn": "2026-12-09",
+    "verification_scope": "PubMed题录及摘要",
+    "needs_review": false
   },
   {
     "id": "pubmed-42961417",
@@ -21870,6 +21874,33 @@
     "ingested_date": "2026-10-29",
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
+    "needs_review": true
+  },
+  {
+    "id": "pubmed-42791174",
+    "pmid": "42791174",
+    "doi": "10.1016/j.bja.2026.07.067",
+    "title": "Closed-loop systems for automated hypnotic drug delivery during general anaesthesia. Comment on Br J Anaesth 2026; 136: 1811-21.",
+    "journal": "British Journal of Anaesthesia",
+    "date": "2026-09-25",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42791174/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42791174/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bja.2026.07.067"
+      }
+    ],
+    "title_zh": "全麻闭环催眠药输注：期刊来函",
+    "topic": "精准麻醉",
+    "study_type": "来函",
+    "status": "题录已核验·正文待核实",
+    "description": "与BIS及全静脉麻醉闭环输注相关，2026年12月刊载。仅核验题录，不据此推断临床疗效。",
+    "verifiedOn": "2026-12-09",
+    "verification_scope": "PubMed题录；正文待核实",
     "needs_review": true
   }
 ]

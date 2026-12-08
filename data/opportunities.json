@@ -46,7 +46,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-08",
+    "verifiedOn": "2026-12-09",
     "sources": [
       {
         "label": "ESAIC官方摘要页",
@@ -110,7 +110,7 @@
       "麻醉AI科研简报"
     ],
     "openingVerifiedOn": "2026-11-01",
-    "verificationNote": "官方指南要求披露研究或撰写中使用的AI；同一研究不得在本届大会前于其他国际英语会议展示，投稿时亦不得已在索引期刊发表。摘要截止为北京时间12月11日06:59。",
+    "verificationNote": "ESAIC官方指南确认摘要截止为2026年12月10日23:59 CET（北京时间12月11日06:59）。",
     "verification_attempted_on": "2026-12-06",
     "verification_failure": null,
     "brief_date_sources": {
@@ -1641,7 +1641,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-08",
+    "verifiedOn": "2026-12-09",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1686,7 +1686,7 @@
       "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
       "2026-12-08": "麻醉AI科研简报 ∪ 独立核验"
     },
-    "verificationNote": "组委会官网赛区表仍未列北京截止；广东为2027年1月15日。",
+    "verificationNote": "主办方赛区表仍未列北京截止；广东为2027年1月15日。",
     "regional_deadlines": {
       "深圳": "2026-11-15",
       "安徽": "2026-12-04",
