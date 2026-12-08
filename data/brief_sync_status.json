@@ -8,7 +8,8 @@
     "revision": "44acdc35-af79-4129-b4bd-81e73b501a20"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "readback_commit": "cf5cbfae8135d878b3f985cd5dd874e4a3b58542"
   },
   "frontend": {
     "status": "not_checked"
