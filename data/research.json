@@ -115,6 +115,96 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43153638",
+    "pmid": "43153638",
+    "doi": "10.2196/105230",
+    "title": "Quantum Computing for Emergency and Intensive Care Medicine: Promise, Priorities, and Prerequisites.",
+    "title_zh": "",
+    "journal": "Journal of medical Internet research",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153638/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43153196",
+    "pmid": "43153196",
+    "doi": "10.2196/110368",
+    "title": "Sepsis Prediction and Prognosis Using Common Machine Learning Feature Engineering Practices Driven by Public Intensive Care Unit Databases: Scoping Review.",
+    "title_zh": "",
+    "journal": "JMIR medical informatics",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153196/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43154952",
+    "pmid": "43154952",
+    "doi": "10.1016/j.bja.2026.09.041",
+    "title": "Responsible use of large language models in manuscript authorship, peer review, and editorial processes. Response to Br J Anaesth 2026; 137: 1600-1.",
+    "title_zh": "",
+    "journal": "British journal of anaesthesia",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43154952/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43153045",
+    "pmid": "43153045",
+    "doi": "10.1007/s10552-026-02289-z",
+    "title": "Development and validation of a prognosis prediction model for gastric cancer based on pathological and serological characteristics.",
+    "title_zh": "",
+    "journal": "Cancer causes & control : CCC",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153045/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43152459",
+    "pmid": "43152459",
+    "doi": "10.1111/jocn.70675",
+    "title": "Best Evidence Summary for Management of Stoma Retraction and Prolapse in Adult Stoma Patients.",
+    "title_zh": "",
+    "journal": "Journal of clinical nursing",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43152459/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43154950",
+    "pmid": "43154950",
+    "doi": "10.1016/j.bja.2026.09.053",
+    "title": "Somatic and psychological predictors of chronic postsurgical pain in cancer patients: ordinal feature validation in chronic postsurgical pain research. Comment on Br J Anaesth 2026; 136: 1330-40.",
+    "title_zh": "",
+    "journal": "British journal of anaesthesia",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43154950/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
     "id": "pubmed-43147239",
     "pmid": "43147239",
     "doi": "10.1007/s00134-026-08679-w",
@@ -1049,6 +1139,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43153865",
+    "pmid": "43153865",
+    "doi": "10.1016/j.bpobgyn.2026.102797",
+    "title": "Methodologies and challenges in designing surgical trials in gynecologic oncology.",
+    "title_zh": "",
+    "journal": "Best practice & research. Clinical obstetrics & gynaecology",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153865/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
   },
   {
     "id": "pubmed-42969324",
@@ -2340,6 +2445,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-05"
+  },
+  {
+    "id": "pubmed-43151253",
+    "pmid": "43151253",
+    "doi": "10.3389/fdgth.2026.1987435",
+    "title": "Designing clinically actionable visualisations of the AI clinician: an exploratory study of ICU clinician preferences in sepsis management.",
+    "title_zh": "",
+    "journal": "Frontiers in digital health",
+    "date": "2026-11-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43151253/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43151205",
+    "pmid": "43151205",
+    "doi": "10.3389/fsurg.2026.1929855",
+    "title": "NETosis markers as predictive indicators for prolonged air leak after pulmonary nodule surgery: a prospective cohort study.",
+    "title_zh": "",
+    "journal": "Frontiers in surgery",
+    "date": "2026-11-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43151205/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
   },
   {
     "id": "pubmed-43068408",
@@ -7723,6 +7858,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "pubmed-43154677",
+    "pmid": "43154677",
+    "doi": "10.3760/cma.j.cn121430-20260709-00323",
+    "title": "[Development and validation of an early prediction model for moderate-to-severe sepsis-associated acute kidney injury].",
+    "title_zh": "",
+    "journal": "Zhonghua wei zhong bing ji jiu yi xue",
+    "date": "2026-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43154677/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43154676",
+    "pmid": "43154676",
+    "doi": "10.3760/cma.j.cn121430-20260624-00297",
+    "title": "[An exploratory study of risk prediction models for hyperoxemia after cardiac surgery with cardiopulmonary bypass].",
+    "title_zh": "",
+    "journal": "Zhonghua wei zhong bing ji jiu yi xue",
+    "date": "2026-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43154676/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
   },
   {
     "id": "pubmed-42966757",
@@ -15844,6 +16009,33 @@
     "origin": "站点核验目录；网站独立检索"
   },
   {
+    "id": "pubmed-42791174",
+    "pmid": "42791174",
+    "doi": "10.1016/j.bja.2026.07.067",
+    "title": "Closed-loop systems for automated hypnotic drug delivery during general anaesthesia. Comment on Br J Anaesth 2026; 136: 1811-21.",
+    "journal": "British Journal of Anaesthesia",
+    "date": "2026-09-25",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42791174/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42791174/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bja.2026.07.067"
+      }
+    ],
+    "title_zh": "全麻闭环催眠药输注：期刊来函",
+    "topic": "精准麻醉",
+    "study_type": "来函",
+    "status": "题录已核验·正文待核实",
+    "description": "与BIS及全静脉麻醉闭环输注相关，2026年12月刊载。仅核验题录，不据此推断临床疗效。",
+    "verifiedOn": "2026-12-09",
+    "verification_scope": "PubMed题录；正文待核实",
+    "needs_review": true
+  },
+  {
     "id": "pubmed-42927406",
     "pmid": "42927406",
     "doi": "10.7759/cureus.116863",
@@ -16255,6 +16447,21 @@
     "ingested_date": "2026-11-11"
   },
   {
+    "id": "pubmed-43150286",
+    "pmid": "43150286",
+    "doi": "10.1186/s12880-026-02752-y",
+    "title": "Interpretable multimodal fusion of 18F-PSMA-1007 PET/CT and mpMRI for preoperative ISUP grade prediction in primary prostate cancer.",
+    "title_zh": "",
+    "journal": "BMC medical imaging",
+    "date": "2026-09-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150286/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
     "id": "legacy-9",
     "title": "AI-Based Sepsis Prediction in Hospitalized Adults: Systematic Review, Subgroup Meta-Analysis, and Contextual Analysis of Clinical Burden",
     "title_zh": "成人住院患者脓毒症 AI 预测：高 AUROC 背后的异质性与数据重用",
@@ -16623,6 +16830,36 @@
     "ingested_date": "2026-12-04"
   },
   {
+    "id": "pubmed-43150188",
+    "pmid": "43150188",
+    "doi": "10.1186/s13756-026-01824-6",
+    "title": "Comparative evaluation of machine learning models for predicting postoperative infection after open pulmonary lobectomy.",
+    "title_zh": "",
+    "journal": "Antimicrobial resistance and infection control",
+    "date": "2026-09-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150188/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43150066",
+    "pmid": "43150066",
+    "doi": "10.1186/s12877-026-08278-w",
+    "title": "Application of artificial intelligence to electronic health record data in long-term care facilities: a scoping review.",
+    "title_zh": "",
+    "journal": "BMC geriatrics",
+    "date": "2026-09-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150066/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
     "id": "medrxiv-26357375v2",
     "doi": "10.64898/2026.07.06.26357375",
     "title": "The Causal Artificial Intelligence Clinician for early hemodynamic management of septic shock in ICU",
@@ -16970,6 +17207,21 @@
     "ingested_date": "2026-12-03"
   },
   {
+    "id": "pubmed-43150069",
+    "pmid": "43150069",
+    "doi": "10.1186/s12880-026-02715-3",
+    "title": "Connectomics-based functional networks in temporal gliomas.",
+    "title_zh": "",
+    "journal": "BMC medical imaging",
+    "date": "2026-09-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150069/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
     "id": "pubmed-43107919",
     "pmid": "43107919",
     "doi": "10.1186/s12877-026-08259-z",
@@ -17033,6 +17285,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-10"
+  },
+  {
+    "id": "pubmed-43150393",
+    "pmid": "43150393",
+    "doi": "10.1186/s13049-026-01688-0",
+    "title": "Discovery of eight stable subgroups of sepsis in the emergency department with consensus clustering.",
+    "title_zh": "",
+    "journal": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+    "date": "2026-09-04",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150393/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
   },
   {
     "id": "pubmed-42905115",
@@ -17346,6 +17613,21 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-43149598",
+    "pmid": "43149598",
+    "doi": "10.1038/s41746-026-03179-z",
+    "title": "The beginning of the end for manual chart review: LLM-mediated database construction.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-27",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149598/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
     "id": "pubmed-43003546",
     "pmid": "43003546",
     "doi": "10.1016/j.ccc.2026.07.002",
@@ -17404,6 +17686,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-24"
+  },
+  {
+    "id": "pubmed-43149679",
+    "pmid": "43149679",
+    "doi": "10.1038/s41746-026-03170-8",
+    "title": "OncoRAG: graph-based retrieval enabling clinical phenotyping from oncology notes using local mid-size language models.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149679/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43149616",
+    "pmid": "43149616",
+    "doi": "10.1038/s41746-026-03181-5",
+    "title": "A comprehensive computational pathology atlas for multi-cancer tumor microenvironment characterization and prognosis prediction.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149616/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
   },
   {
     "id": "paper_626294886bd7",
@@ -19844,6 +20156,21 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-43151413",
+    "pmid": "43151413",
+    "doi": "10.1007/s43465-026-01874-3",
+    "title": "Artificial Intelligence in Orthopedics: Essential Knowledge, Applications, and Responsible Integration for Residents and Surgeons.",
+    "title_zh": "",
+    "journal": "Indian journal of orthopaedics",
+    "date": "2026-06-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43151413/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-09"
+  },
+  {
     "id": "pubmed-42407287",
     "title": "Artificial intelligence for outcome prediction in burn care: A scoping review.",
     "pmid": "42407287",
@@ -21874,33 +22201,6 @@
     "ingested_date": "2026-10-29",
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
-    "needs_review": true
-  },
-  {
-    "id": "pubmed-42791174",
-    "pmid": "42791174",
-    "doi": "10.1016/j.bja.2026.07.067",
-    "title": "Closed-loop systems for automated hypnotic drug delivery during general anaesthesia. Comment on Br J Anaesth 2026; 136: 1811-21.",
-    "journal": "British Journal of Anaesthesia",
-    "date": "2026-09-25",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42791174/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42791174/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.bja.2026.07.067"
-      }
-    ],
-    "title_zh": "全麻闭环催眠药输注：期刊来函",
-    "topic": "精准麻醉",
-    "study_type": "来函",
-    "status": "题录已核验·正文待核实",
-    "description": "与BIS及全静脉麻醉闭环输注相关，2026年12月刊载。仅核验题录，不据此推断临床疗效。",
-    "verifiedOn": "2026-12-09",
-    "verification_scope": "PubMed题录；正文待核实",
     "needs_review": true
   }
 ]
