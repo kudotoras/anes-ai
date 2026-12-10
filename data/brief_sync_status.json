@@ -1,38 +1,35 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-10",
+  "brief_date": "2026-12-11",
   "overall_status": "partial",
-  "brief_status": "独立检索；当日麻醉AI科研简报待对齐",
+  "brief_status": "独立检索精选；当日麻醉AI科研简报待对齐",
+  "selected_paper_ids": [
+    "doi-10-1111-fcp-70120"
+  ],
   "sites": {
     "status": "success",
-    "revision": "ca1f88bd-ae7b-4364-a617-3eec8ca1dd30"
+    "revision": "5191582f-63e5-4ed4-bc60-866c5c0a9389"
   },
   "github": {
-    "status": "success",
-    "readback_commit": "b393242fe877c0d9a151187974441d91bd023e51"
+    "status": "partial"
   },
   "frontend": {
     "status": "not_checked"
   },
   "brief_catchup": {
-    "window_start": "2026-12-04",
-    "window_end": "2026-12-10",
+    "window_start": "2026-12-05",
+    "window_end": "2026-12-11",
     "status": "partial",
-    "completed_dates": [
-      "2026-12-09"
-    ],
     "pending_items": [
-      "12月4日和7日简报全文仍待获取",
-      "12月10日简报待对齐（简报任务当前暂停）"
+      "12月7日全文仍待取得",
+      "12月10日至11日未取得简报；简报暂停"
     ]
   },
   "counts": {
     "site_new_papers": 2,
-    "github_new_papers": 1,
-    "github_modified_papers": 1,
+    "github_new_papers": 2,
     "modified_opportunities": 2,
-    "brief_merged_papers": 0,
-    "brief_merged_opportunities": 2
+    "brief_merged_papers": 0
   },
   "previous_syncs": [
     {
@@ -684,6 +681,43 @@
         "github_modified_papers": 1,
         "modified_opportunities": 2,
         "brief_merged_papers": 0
+      }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-10",
+      "overall_status": "partial",
+      "brief_status": "独立检索；当日麻醉AI科研简报待对齐",
+      "sites": {
+        "status": "success",
+        "revision": "ca1f88bd-ae7b-4364-a617-3eec8ca1dd30"
+      },
+      "github": {
+        "status": "success",
+        "readback_commit": "b393242fe877c0d9a151187974441d91bd023e51"
+      },
+      "frontend": {
+        "status": "not_checked"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-04",
+        "window_end": "2026-12-10",
+        "status": "partial",
+        "completed_dates": [
+          "2026-12-09"
+        ],
+        "pending_items": [
+          "12月4日和7日简报全文仍待获取",
+          "12月10日简报待对齐（简报任务当前暂停）"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 2,
+        "github_new_papers": 1,
+        "github_modified_papers": 1,
+        "modified_opportunities": 2,
+        "brief_merged_papers": 0,
+        "brief_merged_opportunities": 2
       }
     }
   ]

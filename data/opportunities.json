@@ -41,12 +41,12 @@
     "topic": "麻醉 / 围术期 / 设备与技术 / 数字医疗",
     "description": "英文摘要题目≤300字符、正文≤2500字符、最多6位作者；录用后需现场ePoster展示并作简短口头介绍，摘要全文发表于European Journal of Anaesthesiology（EJA）e-supplement。首次设Innovation Showcase，可展示原型、设备、数字解决方案和教育工具；已进入商业开发/商业化流程的方案不符合该展示项目条件。AI使用须披露。最佳摘要奖及20名培训阶段作者的注册与差旅资助。",
     "source_url": "https://euroanaesthesia.org/2027/abstracts/",
-    "status": "open",
+    "status": "closed",
     "historical_status": "deadline_corrected_2026-10-28",
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-10",
+    "verifiedOn": "2026-12-11",
     "sources": [
       {
         "label": "ESAIC官方摘要页",
@@ -111,7 +111,7 @@
       "麻醉AI科研简报"
     ],
     "openingVerifiedOn": "2026-11-01",
-    "verificationNote": "摘要截止北京时间12月11日06:59；Innovation Showcase为可选项目，须在官方投稿平台的专门栏目提交。",
+    "verificationNote": "官方指南的摘要窗口已于北京时间2026年12月11日06:59结束；Innovation Showcase经同一投稿平台专栏提交，未见单独延长。",
     "verification_attempted_on": "2026-12-06",
     "verification_failure": null,
     "brief_date_sources": {
@@ -1643,7 +1643,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-10",
+    "verifiedOn": "2026-12-11",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1690,7 +1690,7 @@
       "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
       "2026-12-09": "麻醉AI科研简报 ∪ 独立核验"
     },
-    "verificationNote": "同一项目仅可选一个赛道和一个分赛区；广东截止2027年1月15日，天津及河北为2027年3月15日，北京日期仍待确认。",
+    "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。",
     "regional_deadlines": {
       "深圳": "2026-11-15",
       "安徽": "2026-12-04",

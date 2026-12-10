@@ -22648,5 +22648,54 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "doi-10-1111-fcp-70120",
+    "doi": "10.1111/fcp.70120",
+    "title": "A Systematic Review and Repository of Propofol Population Pharmacokinetic and Pharmacodynamic Models: Bridging Clinical Scenarios",
+    "title_zh": "丙泊酚群体PK/PD模型库与情景模拟",
+    "journal": "Fundamental & Clinical Pharmacology",
+    "date": "2026-12-04",
+    "topic": "精准麻醉；PK/PD；BIS",
+    "study_type": "系统综述与模型复现",
+    "description": "纳入37项研究，复现群体模型并构建可模拟浓度及BIS轨迹的工具。可用于模型比较和情景模拟；摘要未报告前瞻临床效用验证。",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/fcp.70120",
+    "sources": [
+      {
+        "label": "出版商原文",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/fcp.70120"
+      }
+    ],
+    "verifiedOn": "2026-12-11",
+    "verification_scope": "出版商题录及摘要",
+    "needs_review": false,
+    "status": "已核验·独立检索精选",
+    "selection_dates": [
+      "2026-12-11"
+    ],
+    "selection_source": "独立检索；简报待对齐"
+  },
+  {
+    "id": "doi-10-1186-s12911-026-03659-y",
+    "pmid": "42365267",
+    "doi": "10.1186/s12911-026-03659-y",
+    "title": "Development and external validation of an interpretable machine learning model for predicting prolonged postoperative ICU length of stay in coronary artery bypass grafting patients using MIMIC-IV 3.1 and eICU-CRD 2.0",
+    "title_zh": "CABG术后ICU延长住院预测的外部验证",
+    "journal": "BMC Medical Informatics and Decision Making",
+    "date": "2026-06-27",
+    "topic": "术后ICU；跨数据库验证",
+    "study_type": "回顾性模型开发与外部验证",
+    "description": "使用MIMIC-IV开发、eICU验证；外部AUROC约0.65且校准下降。跨数据库性能下滑，未前瞻验证临床效用。",
+    "source_url": "https://link.springer.com/article/10.1186/s12911-026-03659-y",
+    "sources": [
+      {
+        "label": "出版商原文",
+        "url": "https://link.springer.com/article/10.1186/s12911-026-03659-y"
+      }
+    ],
+    "verifiedOn": "2026-12-11",
+    "verification_scope": "出版商摘要及外部验证结果；PubMed题录",
+    "needs_review": false,
+    "status": "已核验·历史补录"
   }
 ]
