@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-09",
-  "source": "独立检索；当日麻醉AI科研简报待对齐",
+  "source": "麻醉AI科研简报 ∪ 独立检索",
   "papers": [],
   "competitions": [
     {
@@ -20,7 +20,7 @@
       "archive": false,
       "announcement_date": null,
       "archive_review_required": false,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "sources": [
         {
           "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -51,7 +51,8 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "site_catalog_id": "shic",
       "provenance": [],
@@ -63,9 +64,10 @@
         "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（主办方官网复核）",
         "2026-12-06": "麻醉AI科研简报 ∪ 独立检索",
         "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
-        "2026-12-08": "麻醉AI科研简报 ∪ 独立核验"
+        "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-09": "麻醉AI科研简报 ∪ 独立核验"
       },
-      "verificationNote": "主办方赛区表仍未列北京截止；广东为2027年1月15日。",
+      "verificationNote": "同一项目仅可选一个赛道和一个分赛区；广东截止2027年1月15日，天津及河北为2027年3月15日，北京日期仍待确认。",
       "regional_deadlines": {
         "深圳": "2026-11-15",
         "安徽": "2026-12-04",
@@ -99,7 +101,7 @@
       "archive": false,
       "announcement_date": null,
       "archive_review_required": false,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "sources": [
         {
           "label": "ESAIC官方摘要页",
@@ -156,14 +158,15 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "site_catalog_id": "ea2027",
       "provenance": [
         "麻醉AI科研简报"
       ],
       "openingVerifiedOn": "2026-11-01",
-      "verificationNote": "ESAIC官方指南确认摘要截止为2026年12月10日23:59 CET（北京时间12月11日06:59）。",
+      "verificationNote": "摘要截止北京时间12月11日06:59；Innovation Showcase为可选项目，须在官方投稿平台的专门栏目提交。",
       "verification_attempted_on": "2026-12-06",
       "verification_failure": null,
       "brief_date_sources": {
@@ -206,12 +209,14 @@
         "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（学会官网复核）",
         "2026-12-06": "麻醉AI科研简报 ∪ 独立检索",
         "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
-        "2026-12-08": "麻醉AI科研简报 ∪ 独立核验"
+        "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-09": "麻醉AI科研简报 ∪ 独立核验"
       },
       "needs_review": false,
       "deadline_timezone": "Europe/Copenhagen",
       "verification_scope": "ESAIC官方摘要页与2027摘要指南；实际核验日2026-12-06。",
       "opportunity_type": "results_showcase"
     }
-  ]
+  ],
+  "brief_status": "12月9日简报全文已补回；正式精选0篇。NEUROBIOME是已公布的资助项目，非论文或开放征集，未计入目录。"
 }

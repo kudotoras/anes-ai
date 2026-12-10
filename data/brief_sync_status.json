@@ -1,26 +1,28 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-09",
+  "brief_date": "2026-12-10",
   "overall_status": "partial",
   "brief_status": "独立检索；当日麻醉AI科研简报待对齐",
   "sites": {
     "status": "success",
-    "revision": "44acdc35-af79-4129-b4bd-81e73b501a20"
+    "revision": "ca1f88bd-ae7b-4364-a617-3eec8ca1dd30"
   },
   "github": {
-    "status": "success",
-    "readback_commit": "cf5cbfae8135d878b3f985cd5dd874e4a3b58542"
+    "status": "partial"
   },
   "frontend": {
     "status": "not_checked"
   },
   "brief_catchup": {
-    "window_start": "2026-12-03",
-    "window_end": "2026-12-09",
+    "window_start": "2026-12-04",
+    "window_end": "2026-12-10",
     "status": "partial",
+    "completed_dates": [
+      "2026-12-09"
+    ],
     "pending_items": [
       "12月4日和7日简报全文仍待获取",
-      "12月9日简报待对齐"
+      "12月10日简报待对齐（简报任务当前暂停）"
     ]
   },
   "counts": {
@@ -28,7 +30,8 @@
     "github_new_papers": 1,
     "github_modified_papers": 1,
     "modified_opportunities": 2,
-    "brief_merged_papers": 0
+    "brief_merged_papers": 0,
+    "brief_merged_opportunities": 2
   },
   "previous_syncs": [
     {
@@ -648,6 +651,39 @@
       "failures": [
         "未完成全部目标期刊逐刊扫描。"
       ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-09",
+      "overall_status": "partial",
+      "brief_status": "独立检索；当日麻醉AI科研简报待对齐",
+      "sites": {
+        "status": "success",
+        "revision": "44acdc35-af79-4129-b4bd-81e73b501a20"
+      },
+      "github": {
+        "status": "success",
+        "readback_commit": "cf5cbfae8135d878b3f985cd5dd874e4a3b58542"
+      },
+      "frontend": {
+        "status": "not_checked"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-03",
+        "window_end": "2026-12-09",
+        "status": "partial",
+        "pending_items": [
+          "12月4日和7日简报全文仍待获取",
+          "12月9日简报待对齐"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 2,
+        "github_new_papers": 1,
+        "github_modified_papers": 1,
+        "modified_opportunities": 2,
+        "brief_merged_papers": 0
+      }
     }
   ]
 }

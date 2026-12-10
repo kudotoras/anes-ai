@@ -1901,15 +1901,19 @@
     "pmid": "43098776",
     "doi": "10.1016/j.bja.2026.09.034",
     "title": "Closed-loop systems for automated hypnotic drug delivery during general anaesthesia: control performance and clinical outcomes. Response to Br J Anaesth 2026; 137: 1851-2.",
-    "title_zh": "",
+    "title_zh": "全麻闭环催眠药输注：关于控制表现与临床结局的回复",
     "journal": "British journal of anaesthesia",
     "date": "2026-11-26",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉；闭环给药",
+    "study_type": "来函回复",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098776/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录已核验·正文待核实",
     "origin": "PubMed",
-    "ingested_date": "2026-11-27"
+    "ingested_date": "2026-11-27",
+    "description": "讨论全麻闭环催眠药给药的控制表现与临床结局。仅核验题录，不推断临床疗效。",
+    "verifiedOn": "2026-12-10",
+    "verification_scope": "PubMed题录；正文待核实",
+    "needs_review": true
   },
   {
     "id": "pubmed-43097069",
@@ -22202,5 +22206,27 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "doi-10-3390-medicina62122398",
+    "doi": "10.3390/medicina62122398",
+    "title": "Machine Learning-Based Prediction of ICU Mortality After Major Surgery: A Retrospective Cohort Study",
+    "journal": "Medicina",
+    "date": "2026-12-03",
+    "source_url": "https://www.mdpi.com/1648-9144/62/12/2398",
+    "sources": [
+      {
+        "label": "Medicina 原文",
+        "url": "https://www.mdpi.com/1648-9144/62/12/2398"
+      }
+    ],
+    "title_zh": "重大手术后ICU死亡风险的机器学习预测",
+    "topic": "术后ICU；死亡风险",
+    "study_type": "单中心回顾性队列",
+    "status": "摘要已核验·独立检索",
+    "description": "1200例中96例在ICU死亡；入ICU时XGBoost模型AUROC为0.85，AUPRC为0.40。单中心内部验证；仍需外部验证及前瞻性临床效用评估。",
+    "verifiedOn": "2026-12-10",
+    "verification_scope": "出版商题录、摘要",
+    "needs_review": false
   }
 ]
