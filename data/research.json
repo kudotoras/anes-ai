@@ -115,6 +115,96 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43160759",
+    "pmid": "43160759",
+    "doi": "10.5582/bst.2026.01249",
+    "title": "Tissue-based multimodal pathomics for precision oncology in hepatocellular carcinoma.",
+    "title_zh": "",
+    "journal": "Bioscience trends",
+    "date": "2026-12-10",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43160759/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43161175",
+    "pmid": "43161175",
+    "doi": "10.1016/j.landig.2026.101076",
+    "title": "Artificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands.",
+    "title_zh": "",
+    "journal": "The Lancet. Digital health",
+    "date": "2026-12-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161175/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43161343",
+    "pmid": "43161343",
+    "doi": "10.1038/s41746-026-03575-5",
+    "title": "Patient interaction with AI based decision support systems in transplant care: Implications for relational design.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-12-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161343/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43161117",
+    "pmid": "43161117",
+    "doi": "10.1016/j.bja.2026.08.102",
+    "title": "A practical framework for in-house artificial intelligence rostering in anaesthesia and intensive care.",
+    "title_zh": "",
+    "journal": "British journal of anaesthesia",
+    "date": "2026-12-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161117/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43161440",
+    "pmid": "43161440",
+    "doi": "10.1038/s41591-026-04765-0",
+    "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
+    "title_zh": "",
+    "journal": "Nature medicine",
+    "date": "2026-12-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161440/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43160675",
+    "pmid": "43160675",
+    "doi": "10.1055/a-3007-7241",
+    "title": "Machine Learning Applications in Perioperative Hemostasis and Coagulation Management: A Narrative Review.",
+    "title_zh": "",
+    "journal": "Seminars in thrombosis and hemostasis",
+    "date": "2026-12-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43160675/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
     "id": "pubmed-43153638",
     "pmid": "43153638",
     "doi": "10.2196/105230",
@@ -203,6 +293,51 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43155089",
+    "pmid": "43155089",
+    "doi": "10.1038/s41746-026-03612-3",
+    "title": "Integrating cardiovascular digital twins and machine learning to estimate arterial stiffness.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155089/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43160023",
+    "pmid": "43160023",
+    "doi": "10.1016/j.media.2026.104422",
+    "title": "Virtual staining in the multimodal era: A systematic review of algorithms and applications.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43160023/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43155842",
+    "pmid": "43155842",
+    "doi": "10.1186/s40560-026-00972-6",
+    "title": "Lung-brain-heart axis in post-cardiac arrest syndrome: autonomic dysfunction as a central driver of multi-organ injury.",
+    "title_zh": "",
+    "journal": "Journal of intensive care",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155842/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "pubmed-43147239",
@@ -308,6 +443,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43160022",
+    "pmid": "43160022",
+    "doi": "10.1016/j.media.2026.104419",
+    "title": "CEG-Net: Dual-branch edge-guided network with cross-branch gated fusion and adaptive statistical self-attention for medical image classification.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43160022/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43157108",
+    "pmid": "43157108",
+    "doi": "10.7759/cureus.120858",
+    "title": "From Guidelines to Bedside Practice: Can Artificial Intelligence Close the Infection Prevention Gap in Intensive Care Units?",
+    "title_zh": "",
+    "journal": "Cureus",
+    "date": "2026-12-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43157108/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "doi-10-1038-s41598-026-83415-4",
@@ -578,6 +743,21 @@
     "ingested_date": "2026-12-08"
   },
   {
+    "id": "pubmed-43155683",
+    "pmid": "43155683",
+    "doi": "10.1186/s12987-026-00923-1",
+    "title": "Clinical validation of automated and multiple manual callosal angle measurement methods in idiopathic normal pressure hydrocephalus.",
+    "title_zh": "",
+    "journal": "Fluids and barriers of the CNS",
+    "date": "2026-12-04",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155683/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
     "id": "pubmed-43130582",
     "pmid": "43130582",
     "doi": "10.1002/advs.79063",
@@ -621,6 +801,28 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-04"
+  },
+  {
+    "id": "doi-10-3390-medicina62122398",
+    "doi": "10.3390/medicina62122398",
+    "title": "Machine Learning-Based Prediction of ICU Mortality After Major Surgery: A Retrospective Cohort Study",
+    "journal": "Medicina",
+    "date": "2026-12-03",
+    "source_url": "https://www.mdpi.com/1648-9144/62/12/2398",
+    "sources": [
+      {
+        "label": "Medicina 原文",
+        "url": "https://www.mdpi.com/1648-9144/62/12/2398"
+      }
+    ],
+    "title_zh": "重大手术后ICU死亡风险的机器学习预测",
+    "topic": "术后ICU；死亡风险",
+    "study_type": "单中心回顾性队列",
+    "status": "摘要已核验·独立检索",
+    "description": "1200例中96例在ICU死亡；入ICU时XGBoost模型AUROC为0.85，AUPRC为0.40。单中心内部验证；仍需外部验证及前瞻性临床效用评估。",
+    "verifiedOn": "2026-12-10",
+    "verification_scope": "出版商题录、摘要",
+    "needs_review": false
   },
   {
     "id": "pubmed-43125966",
@@ -1156,6 +1358,21 @@
     "ingested_date": "2026-12-09"
   },
   {
+    "id": "pubmed-43158314",
+    "pmid": "43158314",
+    "doi": "10.1001/jamanetworkopen.2026.48251",
+    "title": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing.",
+    "title_zh": "",
+    "journal": "JAMA network open",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158314/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
     "id": "pubmed-42969324",
     "pmid": "42969324",
     "doi": "10.1002/rcs.70247",
@@ -1322,6 +1539,21 @@
     "brief_date_sources": {
       "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐"
     }
+  },
+  {
+    "id": "pubmed-43159521",
+    "pmid": "43159521",
+    "doi": "10.1111/jep.70775",
+    "title": "Settled Kinds: Why Clinical Artificial Intelligence Displaces Judgment Where Medicine Has Fixed Its Categories.",
+    "title_zh": "",
+    "journal": "Journal of evaluation in clinical practice",
+    "date": "2026-12",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159521/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "pubmed-43113748",
@@ -2269,6 +2501,66 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-07"
+  },
+  {
+    "id": "pubmed-43157041",
+    "pmid": "43157041",
+    "doi": "10.3389/fsurg.2026.1939902",
+    "title": "Clinically relevant postoperative pancreatic fistula after pancreaticoduodenectomy: a narrative review of prediction, prevention, and pathophysiology.",
+    "title_zh": "",
+    "journal": "Frontiers in surgery",
+    "date": "2026-11-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43157041/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43156495",
+    "pmid": "43156495",
+    "doi": "10.3389/fdgth.2026.1960439",
+    "title": "Development and validation of the SARIR score using pre-renal-replacement-therapy predictors to predict 28-day all-cause mortality after first RRT in patients with sepsis-associated acute kidney injury.",
+    "title_zh": "",
+    "journal": "Frontiers in digital health",
+    "date": "2026-11-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43156495/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43156425",
+    "pmid": "43156425",
+    "doi": "10.3389/fmed.2026.2039308",
+    "title": "Correction: Development and validation of a predictive model for postoperative urinary retention following pelvic organ prolapse surgery: a retrospective study.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-11-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43156425/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43156455",
+    "pmid": "43156455",
+    "doi": "10.3389/fped.2026.1975788",
+    "title": "Development of a multivariable prognostic prediction model for 28-day mortality in pediatric sepsis: a bedside nomogram with machine learning and SHAP interpretability.",
+    "title_zh": "",
+    "journal": "Frontiers in pediatrics",
+    "date": "2026-11-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43156455/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "pubmed-43071126",
@@ -5835,6 +6127,21 @@
     "ingested_date": "2026-11-11"
   },
   {
+    "id": "pubmed-43157726",
+    "pmid": "43157726",
+    "doi": "10.7759/cureus.119319",
+    "title": "Machine Learning-Based Prediction of Hypocalcaemia Following Total Thyroidectomy: A Systematic Review.",
+    "title_zh": "",
+    "journal": "Cureus",
+    "date": "2026-11-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43157726/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
     "id": "pubmed-42998655",
     "pmid": "42998655",
     "doi": "10.1016/j.ejmp.2026.107218",
@@ -8504,6 +8811,21 @@
     "ingested_date": "2026-12-08"
   },
   {
+    "id": "pubmed-43157460",
+    "pmid": "43157460",
+    "doi": "10.1097/RC9.0000000000001149",
+    "title": "A valuable lesson from a case report of donor nephrectomy complication - managing internal hernia through an iatrogenic retroperitoneal defect: a case report.",
+    "title_zh": "",
+    "journal": "International journal of surgery case reports",
+    "date": "2026-10-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43157460/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
     "id": "doi-s41551-026-01777-6",
     "doi": "10.1038/s41551-026-01777-6",
     "title": "Optimal closed-loop feedback control of blood flow after spinal cord injury with norepinephrine",
@@ -9146,6 +9468,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43157728",
+    "pmid": "43157728",
+    "doi": "10.1097/RC9.0000000000001224",
+    "title": "Pediatric malrotation with concurrent transmesocolic hernia.",
+    "title_zh": "",
+    "journal": "International journal of surgery case reports",
+    "date": "2026-10-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43157728/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "pubmed-42944909",
@@ -11617,6 +11954,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-21"
+  },
+  {
+    "id": "pubmed-43158890",
+    "pmid": "43158890",
+    "doi": "10.1007/s00423-026-04343-5",
+    "title": "Postoperative monitoring in Crohn's disease: A multimodal machine learning model for predicting early complications and endoscopic recurrence.",
+    "title_zh": "",
+    "journal": "Langenbeck's archives of surgery",
+    "date": "2026-10-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158890/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "pubmed-42896140",
@@ -16013,6 +16365,21 @@
     "origin": "站点核验目录；网站独立检索"
   },
   {
+    "id": "pubmed-43159923",
+    "pmid": "43159923",
+    "doi": "10.1016/j.surg.2026.110713",
+    "title": "Leveraging artificial intelligence to optimize surgical safety and patient outcomes.",
+    "title_zh": "",
+    "journal": "Surgery",
+    "date": "2026-09-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159923/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
     "id": "pubmed-42791174",
     "pmid": "42791174",
     "doi": "10.1016/j.bja.2026.07.067",
@@ -16651,6 +17018,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43155717",
+    "pmid": "43155717",
+    "doi": "10.1186/s13049-026-01700-7",
+    "title": "Effect of modern technologies on ICU resource management in disasters: a systematic review.",
+    "title_zh": "",
+    "journal": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+    "date": "2026-09-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155717/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "legacy-10",
@@ -17520,6 +17902,21 @@
     "ingested_date": "2026-11-30"
   },
   {
+    "id": "pubmed-43161326",
+    "pmid": "43161326",
+    "doi": "10.1038/s41746-026-03168-2",
+    "title": "Artificial intelligence tools in sepsis prediction: a systematic review and meta-analysis.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-31",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161326/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
     "id": "pubmed-42691628",
     "pmid": "42691628",
     "doi": "10.1016/j.bbrc.2026.154511",
@@ -17555,6 +17952,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-24"
+  },
+  {
+    "id": "pubmed-43155097",
+    "pmid": "43155097",
+    "doi": "10.1038/s41746-026-03144-w",
+    "title": "AgentDS-BUS: a fine-tuning-free agentic breast ultrasound malignancy classification framework with decoupled segmentation and feature analysis.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-29",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155097/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "pubmed-43064969",
@@ -17630,6 +18042,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-43155101",
+    "pmid": "43155101",
+    "doi": "10.1038/s41746-026-03149-5",
+    "title": "Probabilistic calibration of a closed-loop cardiac electromechanical model with application to cardiac resynchronization therapy.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-08-27",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155101/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
   },
   {
     "id": "pubmed-43003546",
@@ -20553,6 +20980,21 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-43157722",
+    "pmid": "43157722",
+    "doi": "10.1145/3788068",
+    "title": "RECOVER: Designing a Large Language Model-based Remote Patient Monitoring System for Postoperative Gastrointestinal Cancer Care.",
+    "title_zh": "",
+    "journal": "Proceedings of the ACM on human-computer interaction",
+    "date": "2026-05-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43157722/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-10"
+  },
+  {
     "id": "legacy-20",
     "title": "Early prediction of intraoperative hypotension: development and validation of the HypoBridCast hybrid deep learning model",
     "title_zh": "HypoBridCast：多波形融合预测术中低血压",
@@ -22206,27 +22648,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "doi-10-3390-medicina62122398",
-    "doi": "10.3390/medicina62122398",
-    "title": "Machine Learning-Based Prediction of ICU Mortality After Major Surgery: A Retrospective Cohort Study",
-    "journal": "Medicina",
-    "date": "2026-12-03",
-    "source_url": "https://www.mdpi.com/1648-9144/62/12/2398",
-    "sources": [
-      {
-        "label": "Medicina 原文",
-        "url": "https://www.mdpi.com/1648-9144/62/12/2398"
-      }
-    ],
-    "title_zh": "重大手术后ICU死亡风险的机器学习预测",
-    "topic": "术后ICU；死亡风险",
-    "study_type": "单中心回顾性队列",
-    "status": "摘要已核验·独立检索",
-    "description": "1200例中96例在ICU死亡；入ICU时XGBoost模型AUROC为0.85，AUPRC为0.40。单中心内部验证；仍需外部验证及前瞻性临床效用评估。",
-    "verifiedOn": "2026-12-10",
-    "verification_scope": "出版商题录、摘要",
-    "needs_review": false
   }
 ]
