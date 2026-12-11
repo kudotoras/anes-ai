@@ -1,37 +1,42 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-11",
+  "brief_date": "2026-12-12",
   "overall_status": "partial",
   "brief_status": "独立检索精选；当日麻醉AI科研简报待对齐",
   "selected_paper_ids": [
-    "doi-10-1111-fcp-70120"
+    "doi-10-1038-s41598-026-81453-6"
+  ],
+  "conference_ids": [
+    "sca2027-late-breaking"
   ],
   "sites": {
     "status": "success",
-    "revision": "5191582f-63e5-4ed4-bc60-866c5c0a9389"
+    "revision": "55013d1e-0e95-4c11-bb48-3298330ab8d7"
   },
   "github": {
-    "status": "success",
-    "readback_commit": "0ee7ce7b5565610dd4c3a3a0826cbca5f70a2c50"
+    "status": "partial"
   },
   "frontend": {
     "status": "not_checked"
   },
   "brief_catchup": {
-    "window_start": "2026-12-05",
-    "window_end": "2026-12-11",
+    "window_start": "2026-12-06",
+    "window_end": "2026-12-12",
     "status": "partial",
     "pending_items": [
-      "12月7日全文仍待取得",
-      "12月10日至11日未取得简报；简报暂停"
+      "12月7日全文未取得",
+      "12月10日至12日无可同步新简报"
     ]
   },
   "counts": {
-    "site_new_papers": 2,
-    "github_new_papers": 2,
-    "modified_opportunities": 2,
+    "site_new_papers": 1,
+    "github_new_papers": 1,
+    "new_conferences": 1,
     "brief_merged_papers": 0
   },
+  "failures": [
+    "Nature全文直读失败，使用出版商索引摘要核验；未完成全部期刊逐刊扫描。"
+  ],
   "previous_syncs": [
     {
       "0": {
@@ -719,6 +724,41 @@
         "modified_opportunities": 2,
         "brief_merged_papers": 0,
         "brief_merged_opportunities": 2
+      }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-11",
+      "overall_status": "partial",
+      "brief_status": "独立检索精选；当日麻醉AI科研简报待对齐",
+      "selected_paper_ids": [
+        "doi-10-1111-fcp-70120"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "5191582f-63e5-4ed4-bc60-866c5c0a9389"
+      },
+      "github": {
+        "status": "success",
+        "readback_commit": "0ee7ce7b5565610dd4c3a3a0826cbca5f70a2c50"
+      },
+      "frontend": {
+        "status": "not_checked"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-05",
+        "window_end": "2026-12-11",
+        "status": "partial",
+        "pending_items": [
+          "12月7日全文仍待取得",
+          "12月10日至11日未取得简报；简报暂停"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 2,
+        "github_new_papers": 2,
+        "modified_opportunities": 2,
+        "brief_merged_papers": 0
       }
     }
   ]

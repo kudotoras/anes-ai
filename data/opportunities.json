@@ -1748,5 +1748,42 @@
     "meeting_end": "2026-10-24",
     "verifiedOn": "2026-11-01",
     "verification_scope": "官方CCF新闻检索索引核验会期；非征稿规则"
+  },
+  {
+    "id": "sca2027-late-breaking",
+    "section": "conferences",
+    "opportunity_type": "conference_poster",
+    "title": "SCA 2027 心血管麻醉年会 · Late-Breaking Abstracts",
+    "organizer": "Society of Cardiovascular Anesthesiologists",
+    "date": null,
+    "opensOn": "2026-12-10",
+    "deadline": "2027-01-29",
+    "deadlineLabel": "2027年1月29日（学会公开页未列时刻或时区）",
+    "region": "美国·拉斯维加斯",
+    "event": "2027-04-08—2027-04-11",
+    "format": "Late-Breaking 摘要",
+    "status": "open",
+    "topics": [
+      "心血管麻醉",
+      "围术期",
+      "重症"
+    ],
+    "summary": "SCA 2027年会的Late-Breaking摘要窗口已开放；常规摘要征集已关闭。",
+    "takeaway": "适合符合迟报资格的心血管麻醉研究，具体资格与截止时区以投稿系统为准。",
+    "verificationNote": "已核验主办方公开页面的起止日期；公告发布日期、精确时刻与时区未公布。",
+    "sources": [
+      {
+        "label": "SCA年会官方页面",
+        "url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "site_catalog_id": "sca2027-late-breaking",
+    "category": "conference",
+    "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
+    "description": "SCA 2027年会的Late-Breaking摘要窗口已开放；常规摘要征集已关闭。 适合符合迟报资格的心血管麻醉研究，具体资格与截止时区以投稿系统为准。",
+    "announcement_date": null,
+    "deadline_timezone": null,
+    "needs_review": false
   }
 ]

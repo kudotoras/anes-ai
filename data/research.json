@@ -23117,5 +23117,31 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "doi-10-1038-s41598-026-81453-6",
+    "doi": "10.1038/s41598-026-81453-6",
+    "title": "Machine learning-based prediction of clinical deterioration in hospitalized patients: a systematic review and meta-analysis",
+    "title_zh": "住院患者病情恶化的机器学习预测：系统综述和荟萃分析",
+    "journal": "Scientific Reports",
+    "date": "2026-12-08",
+    "dateKind": "同行评议接受稿在线发布",
+    "topic": "住院病情恶化；风险预测",
+    "study_type": "系统综述与荟萃分析",
+    "description": "11项研究纳入综述，9项纳入主要复合结局合并分析，汇总AUROC为0.84。异质性很高（I² 99.6%），不可直接外推至单一病区或视为临床效用。",
+    "source_url": "https://www.nature.com/articles/s41598-026-81453-6",
+    "sources": [
+      {
+        "label": "Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-026-81453-6"
+      }
+    ],
+    "status": "摘要已核验·独立检索精选",
+    "verifiedOn": "2026-12-12",
+    "verification_scope": "出版商题录与公开摘要；全文回读未成功",
+    "needs_review": false,
+    "selection_dates": [
+      "2026-12-12"
+    ]
   }
 ]

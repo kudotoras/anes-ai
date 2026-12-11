@@ -987,5 +987,375 @@
     "competition_count": 2,
     "conference_count": 5,
     "source_url": "data/daily_briefs/2026-11-19.json"
+  },
+  {
+    "date": "2026-11-27",
+    "record_status": "rebuilt_from_daily_handoff",
+    "paper_ids": [],
+    "selected_paper_ids": [],
+    "selected_paper_count": 0,
+    "paper_count": 0,
+    "referenced_paper_ids": [
+      "pubmed-43076004"
+    ],
+    "competition_ids": [],
+    "conference_ids": [
+      "esicm-project-endorsement2026-call2",
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 0,
+    "conference_count": 4,
+    "source_url": "data/daily_briefs/2026-11-27.json"
+  },
+  {
+    "date": "2026-11-28",
+    "record_status": "rebuilt_from_daily_handoff",
+    "paper_ids": [
+      "pubmed-42987267",
+      "pubmed-42268736"
+    ],
+    "selected_paper_ids": [
+      "pubmed-42987267",
+      "pubmed-42268736"
+    ],
+    "selected_paper_count": 2,
+    "paper_count": 2,
+    "referenced_paper_ids": [],
+    "competition_ids": [],
+    "conference_ids": [
+      "esicm-project-endorsement2026-call2",
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 0,
+    "conference_count": 4,
+    "source_url": "data/daily_briefs/2026-11-28.json"
+  },
+  {
+    "date": "2026-11-29",
+    "record_status": "rebuilt_from_daily_handoff",
+    "paper_ids": [
+      "pubmed-43102777"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43102777"
+    ],
+    "selected_paper_count": 1,
+    "paper_count": 1,
+    "referenced_paper_ids": [],
+    "competition_ids": [],
+    "conference_ids": [
+      "esicm-project-endorsement2026-call2",
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 0,
+    "conference_count": 4,
+    "source_url": "data/daily_briefs/2026-11-29.json"
+  },
+  {
+    "date": "2026-11-30",
+    "record_status": "rebuilt_from_daily_handoff",
+    "paper_ids": [
+      "pubmed-43068119",
+      "pubmed-42673898",
+      "medrxiv-26357375v2"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43068119",
+      "pubmed-42673898",
+      "medrxiv-26357375v2"
+    ],
+    "selected_paper_count": 3,
+    "paper_count": 3,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition-vicc2026"
+    ],
+    "conference_ids": [
+      "esicm-project-endorsement2026-call2",
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 4,
+    "source_url": "data/daily_briefs/2026-11-30.json"
+  },
+  {
+    "date": "2026-12-01",
+    "record_status": "rebuilt_from_daily_handoff",
+    "paper_ids": [
+      "pubmed-43083744"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43083744"
+    ],
+    "selected_paper_count": 1,
+    "paper_count": 1,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition-vicc2026"
+    ],
+    "conference_ids": [
+      "esicm-project-endorsement2026-call2",
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 4,
+    "source_url": "data/daily_briefs/2026-12-01.json"
+  },
+  {
+    "date": "2026-12-02",
+    "record_status": "rebuilt_from_daily_handoff",
+    "paper_ids": [
+      "pubmed-43111670",
+      "pubmed-42083391",
+      "pubmed-43105107"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43111670",
+      "pubmed-42083391",
+      "pubmed-43105107"
+    ],
+    "selected_paper_count": 3,
+    "paper_count": 3,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition-vicc2026"
+    ],
+    "conference_ids": [
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-02.json"
+  },
+  {
+    "date": "2026-12-03",
+    "record_status": "completed_brief_checked_independent_content_preserved",
+    "paper_ids": [
+      "pubmed-43120043",
+      "pubmed-43121295",
+      "pubmed-43116769"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43120043",
+      "pubmed-43121295",
+      "pubmed-43116769"
+    ],
+    "selected_paper_count": 3,
+    "paper_count": 3,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition-vicc2026"
+    ],
+    "conference_ids": [
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-03.json"
+  },
+  {
+    "date": "2026-12-04",
+    "record_status": "independent_search_aligned_brief_pending",
+    "paper_ids": [
+      "pubmed-42549798",
+      "pubmed-42746878",
+      "pubmed-42685180"
+    ],
+    "selected_paper_ids": [
+      "pubmed-42549798",
+      "pubmed-42746878",
+      "pubmed-42685180"
+    ],
+    "selected_paper_count": 3,
+    "paper_count": 3,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition-vicc2026"
+    ],
+    "conference_ids": [
+      "conference_95688579fb",
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-04.json"
+  },
+  {
+    "date": "2026-12-05",
+    "record_status": "aligned_with_completed_brief_and_independent_search",
+    "paper_ids": [
+      "doi-10-1038-s41551-026-01847-9"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1038-s41551-026-01847-9"
+    ],
+    "selected_paper_count": 1,
+    "paper_count": 1,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 2,
+    "source_url": "data/daily_briefs/2026-12-05.json"
+  },
+  {
+    "date": "2026-12-06",
+    "record_status": "aligned_with_completed_brief_and_independent_search",
+    "paper_ids": [
+      "pubmed-43137771",
+      "pubmed-43138610",
+      "pubmed-43135386",
+      "pubmed-43135295"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43137771",
+      "pubmed-43138610",
+      "pubmed-43135386",
+      "pubmed-43135295"
+    ],
+    "selected_paper_count": 4,
+    "paper_count": 4,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 2,
+    "source_url": "data/daily_briefs/2026-12-06.json"
+  },
+  {
+    "date": "2026-12-07",
+    "record_status": "independent_search_selected_brief_pending",
+    "paper_ids": [
+      "doi-10-1016-j-pcorm-2026-100758"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1016-j-pcorm-2026-100758"
+    ],
+    "selected_paper_count": 1,
+    "paper_count": 1,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 2,
+    "source_url": "data/daily_briefs/2026-12-07.json"
+  },
+  {
+    "date": "2026-12-08",
+    "record_status": "aligned_with_completed_brief_and_independent_search",
+    "paper_ids": [
+      "pubmed-43105107"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43105107"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_ce9a2f54c2",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 2,
+    "source_url": "data/daily_briefs/2026-12-08.json"
+  },
+  {
+    "date": "2026-12-09",
+    "record_status": "aligned_with_completed_brief_and_independent_search",
+    "paper_ids": [],
+    "selected_paper_ids": [],
+    "paper_count": 0,
+    "selected_paper_count": 0,
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_95a23edf4a"
+    ],
+    "source_url": "data/daily_briefs/2026-12-09.json"
+  },
+  {
+    "date": "2026-12-10",
+    "record_status": "independent_search_brief_pending",
+    "paper_ids": [],
+    "selected_paper_ids": [],
+    "paper_count": 0,
+    "selected_paper_count": 0,
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_95a23edf4a"
+    ],
+    "source_url": "data/daily_briefs/2026-12-10.json"
+  },
+  {
+    "date": "2026-12-11",
+    "record_status": "independent_search_brief_pending",
+    "paper_ids": [
+      "doi-10-1111-fcp-70120"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1111-fcp-70120"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_95a23edf4a"
+    ],
+    "source_url": "data/daily_briefs/2026-12-11.json"
+  },
+  {
+    "date": "2026-12-12",
+    "record_status": "independent_search_brief_pending",
+    "paper_ids": [
+      "doi-10-1038-s41598-026-81453-6"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1038-s41598-026-81453-6"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "conference_ids": [
+      "sca2027-late-breaking"
+    ],
+    "competition_ids": [],
+    "source_url": "data/daily_briefs/2026-12-12.json"
   }
 ]
