@@ -14,7 +14,8 @@
     "revision": "55013d1e-0e95-4c11-bb48-3298330ab8d7"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "readback_commit": "3b1993914b649179d225d428a50c5b83d78834e3"
   },
   "frontend": {
     "status": "not_checked"
