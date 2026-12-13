@@ -23143,5 +23143,31 @@
     "selection_dates": [
       "2026-12-12"
     ]
+  },
+  {
+    "id": "doi-10-1016-j-dajour-2026-100751",
+    "doi": "10.1016/j.dajour.2026.100751",
+    "title": "A decision analytics framework for critical care escalation using electronic health records",
+    "title_zh": "基于电子病历的ICU转入决策分析",
+    "journal": "Decision Analytics Journal",
+    "date": "2026-12",
+    "dateKind": "正式卷期月份",
+    "topic": "重症转入；离线强化学习",
+    "study_type": "回顾性方法研究",
+    "description": "比较两套离线策略评估方案；限制策略只在历史数据有支持的区域改变决策。成本结果对时间对齐和支持阈值敏感；未得到因果效应或临床部署验证。",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S2772662226000792",
+    "sources": [
+      {
+        "label": "Elsevier",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2772662226000792"
+      }
+    ],
+    "status": "摘要已核验·独立检索精选",
+    "verifiedOn": "2026-12-13",
+    "verification_scope": "出版商题录及公开摘要和预校样结论",
+    "needs_review": false,
+    "selection_dates": [
+      "2026-12-13"
+    ]
   }
 ]

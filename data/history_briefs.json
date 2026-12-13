@@ -1357,5 +1357,22 @@
     ],
     "competition_ids": [],
     "source_url": "data/daily_briefs/2026-12-12.json"
+  },
+  {
+    "date": "2026-12-13",
+    "record_status": "independent_search_brief_pending",
+    "paper_ids": [
+      "doi-10-1016-j-dajour-2026-100751"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1016-j-dajour-2026-100751"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "conference_ids": [
+      "isicem2027-abstracts"
+    ],
+    "competition_ids": [],
+    "source_url": "data/daily_briefs/2026-12-13.json"
   }
 ]

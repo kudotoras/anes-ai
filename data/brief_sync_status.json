@@ -1,32 +1,31 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-12",
+  "brief_date": "2026-12-13",
   "overall_status": "partial",
   "brief_status": "独立检索精选；当日麻醉AI科研简报待对齐",
   "selected_paper_ids": [
-    "doi-10-1038-s41598-026-81453-6"
+    "doi-10-1016-j-dajour-2026-100751"
   ],
   "conference_ids": [
-    "sca2027-late-breaking"
+    "isicem2027-abstracts"
   ],
   "sites": {
     "status": "success",
-    "revision": "55013d1e-0e95-4c11-bb48-3298330ab8d7"
+    "revision": "a59377d7-fffc-4ee0-bedf-a53f7a97e1c0"
   },
   "github": {
-    "status": "success",
-    "readback_commit": "3b1993914b649179d225d428a50c5b83d78834e3"
+    "status": "partial"
   },
   "frontend": {
     "status": "not_checked"
   },
   "brief_catchup": {
-    "window_start": "2026-12-06",
-    "window_end": "2026-12-12",
+    "window_start": "2026-12-07",
+    "window_end": "2026-12-13",
     "status": "partial",
     "pending_items": [
       "12月7日全文未取得",
-      "12月10日至12日无可同步新简报"
+      "12月10日至13日无可同步新简报"
     ]
   },
   "counts": {
@@ -36,7 +35,7 @@
     "brief_merged_papers": 0
   },
   "failures": [
-    "Nature全文直读失败，使用出版商索引摘要核验；未完成全部期刊逐刊扫描。"
+    "ISICEM主办方页面直读未重现索引中的延期公告；未验证提交。未完成全部期刊逐刊扫描。"
   ],
   "previous_syncs": [
     {
@@ -761,6 +760,47 @@
         "modified_opportunities": 2,
         "brief_merged_papers": 0
       }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-12",
+      "overall_status": "partial",
+      "brief_status": "独立检索精选；当日麻醉AI科研简报待对齐",
+      "selected_paper_ids": [
+        "doi-10-1038-s41598-026-81453-6"
+      ],
+      "conference_ids": [
+        "sca2027-late-breaking"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "55013d1e-0e95-4c11-bb48-3298330ab8d7"
+      },
+      "github": {
+        "status": "success",
+        "readback_commit": "3b1993914b649179d225d428a50c5b83d78834e3"
+      },
+      "frontend": {
+        "status": "not_checked"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-12",
+        "status": "partial",
+        "pending_items": [
+          "12月7日全文未取得",
+          "12月10日至12日无可同步新简报"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 1,
+        "github_new_papers": 1,
+        "new_conferences": 1,
+        "brief_merged_papers": 0
+      },
+      "failures": [
+        "Nature全文直读失败，使用出版商索引摘要核验；未完成全部期刊逐刊扫描。"
+      ]
     }
   ]
 }

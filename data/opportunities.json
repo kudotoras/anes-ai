@@ -1785,5 +1785,41 @@
     "announcement_date": null,
     "deadline_timezone": null,
     "needs_review": false
+  },
+  {
+    "id": "isicem2027-abstracts",
+    "section": "conferences",
+    "opportunity_type": "conference_poster",
+    "title": "第46届 ISICEM · 重症与急诊医学摘要征集",
+    "organizer": "International Symposium on Intensive Care and Emergency Medicine",
+    "date": null,
+    "deadline": "2026-12-15",
+    "deadlineInstant": "2026-12-15T12:00:00Z",
+    "deadline_timezone": "Europe/Brussels",
+    "deadlineLabel": "2026年12月15日13:00 CET（北京时间20:00）",
+    "region": "比利时·布鲁塞尔",
+    "event": "2027-03-09—2027-03-12",
+    "format": "科学摘要／墙报",
+    "status": "open",
+    "topics": [
+      "重症",
+      "急诊"
+    ],
+    "summary": "主办方投稿平台的索引公告显示延期至12月15日13:00 CET。",
+    "takeaway": "原日程仍可检索到12月1日旧日期；以主办方投稿平台延期公告为准。",
+    "verificationNote": "延期时间见主办方页面索引；直读未重现公告，未验证实际提交。",
+    "sources": [
+      {
+        "label": "ISICEM主办方投稿平台",
+        "url": "https://app.isicem.org/"
+      }
+    ],
+    "verifiedOn": "2026-12-13",
+    "site_catalog_id": "isicem2027-abstracts",
+    "category": "conference",
+    "source_url": "https://app.isicem.org/",
+    "description": "主办方投稿平台的索引公告显示延期至12月15日13:00 CET。 原日程仍可检索到12月1日旧日期；以主办方投稿平台延期公告为准。",
+    "announcement_date": null,
+    "needs_review": true
   }
 ]
