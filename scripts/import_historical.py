@@ -128,7 +128,7 @@ def main():
             "archive": True,
         })
         seen_events.add(e["id"])
-    existing_events.sort(key=lambda r:r.get("date",""), reverse=True)
+    existing_events.sort(key=lambda r: r.get("date") or "", reverse=True)
     changed = [
         write_if_changed(RESEARCH, current),
         write_if_changed(EVENTS, existing_events),
