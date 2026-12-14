@@ -130,6 +130,21 @@
     "ingested_date": "2026-12-11"
   },
   {
+    "id": "pubmed-43182714",
+    "pmid": "43182714",
+    "doi": "10.1111/nicc.70765",
+    "title": "Peer-Review Fatigue in Critical Care Nursing: Why Artificial Intelligence Cannot Solve a Structural Labour Crisis.",
+    "title_zh": "",
+    "journal": "Nursing in critical care",
+    "date": "2027-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43182714/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-14"
+  },
+  {
     "id": "pubmed-43052649",
     "pmid": "43052649",
     "doi": "10.1007/978-1-0716-5695-2_5",
@@ -143,6 +158,51 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-20"
+  },
+  {
+    "id": "pubmed-43181050",
+    "pmid": "43181050",
+    "doi": "10.1177/08850666261512737",
+    "title": "Development and Internal Validation of an Early Sepsis Identification Model in the Intensive Care Unit Based on Heparin-Binding Protein, Procalcitonin, and Routine Clinical Indicators.",
+    "title_zh": "",
+    "journal": "Journal of intensive care medicine",
+    "date": "2026-12-13",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43181050/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-14"
+  },
+  {
+    "id": "pubmed-43180947",
+    "pmid": "43180947",
+    "doi": "10.1177/17504589261506671",
+    "title": "Hypotension Prediction Index-guided haemodynamic management in adult surgical patients: An umbrella review of systematic reviews and meta-analyses.",
+    "title_zh": "",
+    "journal": "Journal of perioperative practice",
+    "date": "2026-12-13",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180947/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-14"
+  },
+  {
+    "id": "pubmed-43181045",
+    "pmid": "43181045",
+    "doi": "10.1177/21501351261507033",
+    "title": "Machine Learning for Predicting Outcomes After Pediatric Cardiac Surgery: A Systematic Review of the Evidence, Reporting Quality, and Translational Readiness.",
+    "title_zh": "",
+    "journal": "World journal for pediatric & congenital heart surgery",
+    "date": "2026-12-13",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43181045/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-14"
   },
   {
     "id": "pubmed-43179323",
@@ -548,6 +608,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-13"
+  },
+  {
+    "id": "pubmed-43182332",
+    "pmid": "43182332",
+    "doi": "10.2147/JPR.S646068",
+    "title": "Pain Assessment in Young Children with Limb Immobilization: A Narrative Review of Conventional Behavioral Scales and Multimodal Artificial Intelligence.",
+    "title_zh": "",
+    "journal": "Journal of pain research",
+    "date": "2026-12-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43182332/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-14"
   },
   {
     "id": "pubmed-43153638",
@@ -1288,6 +1363,32 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-13"
+  },
+  {
+    "id": "arxiv-2612-07308",
+    "doi": "10.48550/arXiv.2612.07308",
+    "title": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
+    "title_zh": "Lethe：丙泊酚闭环麻醉的状态空间控制策略",
+    "journal": "arXiv",
+    "date": "2026-12-04",
+    "dateKind": "预印本首次提交",
+    "topic": "精准麻醉；闭环给药；BIS",
+    "study_type": "预印本／仿真比较",
+    "description": "在模拟患者中，将学习控制器与考虑监测延迟的模型控制器比较；维持期跟踪误差较其中一个延迟感知基线低19%。长监测延迟下显式延迟模型仍有优势；无临床患者验证，不能推出临床效果。",
+    "source_url": "https://arxiv.org/abs/2612.07308",
+    "sources": [
+      {
+        "label": "arXiv 原始预印本",
+        "url": "https://arxiv.org/abs/2612.07308"
+      }
+    ],
+    "status": "摘要已核验·预印本",
+    "verifiedOn": "2026-12-14",
+    "verification_scope": "arXiv原始题录及索引摘要；原页直读失败，未精读全文",
+    "needs_review": true,
+    "selection_dates": [
+      "2026-12-14"
+    ]
   },
   {
     "id": "pubmed-43130582",
@@ -18820,6 +18921,21 @@
     "ingested_date": "2026-11-26"
   },
   {
+    "id": "pubmed-43181497",
+    "pmid": "43181497",
+    "doi": "10.1038/s41746-026-03018-1",
+    "title": "AI models for medication adherence prediction: closing the gap to clinical readiness.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43181497/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-14"
+  },
+  {
     "id": "pubmed-42960996",
     "pmid": "42960996",
     "doi": "10.1093/bib/bbag605",
@@ -23754,31 +23870,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "arxiv-2612-07308",
-    "doi": "10.48550/arXiv.2612.07308",
-    "title": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
-    "title_zh": "Lethe：丙泊酚闭环麻醉的状态空间控制策略",
-    "journal": "arXiv",
-    "date": "2026-12-04",
-    "dateKind": "预印本首次提交",
-    "topic": "精准麻醉；闭环给药；BIS",
-    "study_type": "预印本／仿真比较",
-    "description": "在模拟患者中，将学习控制器与考虑监测延迟的模型控制器比较；维持期跟踪误差较其中一个延迟感知基线低19%。长监测延迟下显式延迟模型仍有优势；无临床患者验证，不能推出临床效果。",
-    "source_url": "https://arxiv.org/abs/2612.07308",
-    "sources": [
-      {
-        "label": "arXiv 原始预印本",
-        "url": "https://arxiv.org/abs/2612.07308"
-      }
-    ],
-    "status": "摘要已核验·预印本",
-    "verifiedOn": "2026-12-14",
-    "verification_scope": "arXiv原始题录及索引摘要；原页直读失败，未精读全文",
-    "needs_review": true,
-    "selection_dates": [
-      "2026-12-14"
-    ]
   }
 ]
