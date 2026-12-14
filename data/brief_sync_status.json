@@ -24,17 +24,12 @@
     ]
   },
   "github": {
-    "status": "partial",
+    "status": "success",
     "verification": "交接、research、opportunities、history均已回读核对；人工精读摘要未修改。",
     "missing_paper_ids": [],
     "missing_opportunity_ids": [],
-    "missing_history_dates": [
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
-    ]
+    "missing_history_dates": [],
+    "history_reconciliation": "历史索引重新合并后回读核对；此前并行提交冲突已记录。"
   },
   "frontend": {
     "status": "not_checked"
