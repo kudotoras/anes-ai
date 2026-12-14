@@ -1,11 +1,11 @@
 {
-  "last_success": "2026-12-14T12:32:11+00:00",
+  "last_success": "2026-12-14T12:34:07+00:00",
   "queries_ok": 19,
   "queries_total": 19,
   "queries_failed": 0,
   "papers_added": 0,
   "ingested_date": "2026-12-14",
   "pubmed_records_checked": 101,
-  "total_papers": 1250,
+  "total_papers": 1251,
   "notes": "PubMed 题录自动收录；比赛和会议尚未自动抓取。"
 }

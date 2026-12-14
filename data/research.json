@@ -837,6 +837,44 @@
     "ingested_date": "2026-12-13"
   },
   {
+    "id": "doi-10-1038-s41586-026-11510-7",
+    "doi": "10.1038/s41586-026-11510-7",
+    "pmid": "43154588",
+    "title": "A universal log for medical AI",
+    "title_zh": "医疗AI通用事件日志协议",
+    "journal": "Nature",
+    "date": "2026-12-08",
+    "dateKind": "在线发表",
+    "topic": "临床AI部署；智能体审计；安全",
+    "study_type": "协议设计与四项实际部署",
+    "description": "MedLog记录AI与人、算法或自动化流程的交互事件，在美国、瑞士和越南四项部署中应用，涉及ICU病情恶化、可穿戴信号监测、脓毒症质量报告和就诊预测；为持续监测、审计与多阶段工作流追踪提供基础，不是临床获益试验。",
+    "source_url": "https://www.nature.com/articles/s41586-026-11510-7",
+    "sources": [
+      {
+        "label": "Nature出版商题录及索引摘要",
+        "url": "https://www.nature.com/articles/s41586-026-11510-7"
+      },
+      {
+        "label": "Broad Institute研究机构摘要",
+        "url": "https://www.broadinstitute.org/publications/broad1385206"
+      }
+    ],
+    "verifiedOn": "2026-12-14",
+    "verification_scope": "出版商索引摘要与作者机构摘要；原页直读失败，未精读全文",
+    "needs_review": true,
+    "status": "摘要已核验·补查精选",
+    "selected": true,
+    "selection_dates": [
+      "2026-12-14"
+    ],
+    "brief_dates": [
+      "2026-12-14"
+    ],
+    "brief_date_sources": {
+      "2026-12-14": "麻醉AI科研简报（12月10–14日补查）"
+    }
+  },
+  {
     "id": "pubmed-43147239",
     "pmid": "43147239",
     "doi": "10.1007/s00134-026-08679-w",
@@ -23895,43 +23933,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "doi-10-1038-s41586-026-11510-7",
-    "doi": "10.1038/s41586-026-11510-7",
-    "pmid": "43154588",
-    "title": "A universal log for medical AI",
-    "title_zh": "医疗AI通用事件日志协议",
-    "journal": "Nature",
-    "date": "2026-12-08",
-    "dateKind": "在线发表",
-    "topic": "临床AI部署；智能体审计；安全",
-    "study_type": "协议设计与四项实际部署",
-    "description": "MedLog记录AI与人、算法或自动化流程的交互事件，在美国、瑞士和越南四项部署中应用，涉及ICU病情恶化、可穿戴信号监测、脓毒症质量报告和就诊预测；为持续监测、审计与多阶段工作流追踪提供基础，不是临床获益试验。",
-    "source_url": "https://www.nature.com/articles/s41586-026-11510-7",
-    "sources": [
-      {
-        "label": "Nature出版商题录及索引摘要",
-        "url": "https://www.nature.com/articles/s41586-026-11510-7"
-      },
-      {
-        "label": "Broad Institute研究机构摘要",
-        "url": "https://www.broadinstitute.org/publications/broad1385206"
-      }
-    ],
-    "verifiedOn": "2026-12-14",
-    "verification_scope": "出版商索引摘要与作者机构摘要；原页直读失败，未精读全文",
-    "needs_review": true,
-    "status": "摘要已核验·补查精选",
-    "selected": true,
-    "selection_dates": [
-      "2026-12-14"
-    ],
-    "brief_dates": [
-      "2026-12-14"
-    ],
-    "brief_date_sources": {
-      "2026-12-14": "麻醉AI科研简报（12月10–14日补查）"
-    }
   }
 ]
