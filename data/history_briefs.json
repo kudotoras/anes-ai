@@ -987,5 +987,113 @@
     "competition_count": 2,
     "conference_count": 5,
     "source_url": "data/daily_briefs/2026-11-19.json"
+  },
+  {
+    "date": "2026-12-10",
+    "record_status": "independent_search_historical_record",
+    "paper_ids": [],
+    "selected_paper_ids": [],
+    "paper_count": 0,
+    "selected_paper_count": 0,
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 1,
+    "source_url": "data/daily_briefs/2026-12-10.json"
+  },
+  {
+    "date": "2026-12-11",
+    "record_status": "independent_search_historical_record",
+    "paper_ids": [
+      "doi-10-1111-fcp-70120"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1111-fcp-70120"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 1,
+    "source_url": "data/daily_briefs/2026-12-11.json"
+  },
+  {
+    "date": "2026-12-12",
+    "record_status": "independent_search_historical_record",
+    "paper_ids": [
+      "doi-10-1038-s41598-026-81453-6"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1038-s41598-026-81453-6"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "competition_ids": [],
+    "conference_ids": [
+      "sca2027-late-breaking"
+    ],
+    "competition_count": 0,
+    "conference_count": 1,
+    "source_url": "data/daily_briefs/2026-12-12.json"
+  },
+  {
+    "date": "2026-12-13",
+    "record_status": "independent_search_historical_record",
+    "paper_ids": [
+      "doi-10-1016-j-dajour-2026-100751"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1016-j-dajour-2026-100751"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "competition_ids": [],
+    "conference_ids": [
+      "isicem2027-abstracts"
+    ],
+    "competition_count": 0,
+    "conference_count": 1,
+    "source_url": "data/daily_briefs/2026-12-13.json"
+  },
+  {
+    "date": "2026-12-14",
+    "record_status": "catchup_brief_and_independent_search",
+    "paper_ids": [
+      "arxiv-2612-07308",
+      "doi-10-1111-fcp-70120",
+      "doi-10-1038-s41598-026-81453-6",
+      "doi-10-1016-j-dajour-2026-100751",
+      "doi-10-1038-s41586-026-11510-7"
+    ],
+    "selected_paper_ids": [
+      "arxiv-2612-07308",
+      "doi-10-1111-fcp-70120",
+      "doi-10-1038-s41598-026-81453-6",
+      "doi-10-1016-j-dajour-2026-100751",
+      "doi-10-1038-s41586-026-11510-7"
+    ],
+    "paper_count": 5,
+    "selected_paper_count": 5,
+    "competition_ids": [
+      "gi-ai4h-benchmarking2026-trackb",
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "isicem2027-abstracts",
+      "sca2027-late-breaking",
+      "ijcai2027-ai-health"
+    ],
+    "competition_count": 2,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-14.json"
   }
 ]
