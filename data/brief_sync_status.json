@@ -1,42 +1,40 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-13",
+  "brief_date": "2026-12-14",
   "overall_status": "partial",
   "brief_status": "独立检索精选；当日麻醉AI科研简报待对齐",
   "selected_paper_ids": [
-    "doi-10-1016-j-dajour-2026-100751"
+    "arxiv-2612-07308"
   ],
   "conference_ids": [
     "isicem2027-abstracts"
   ],
   "sites": {
     "status": "success",
-    "revision": "a59377d7-fffc-4ee0-bedf-a53f7a97e1c0"
+    "revision": "82968a12-6d47-4bbf-82ee-22185eb3d441"
   },
   "github": {
-    "status": "success",
-    "readback_commit": "0f0007a141291ee77b956b31122b421cc179b155"
+    "status": "partial"
   },
   "frontend": {
     "status": "not_checked"
   },
   "brief_catchup": {
-    "window_start": "2026-12-07",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-08",
+    "window_end": "2026-12-14",
     "status": "partial",
     "pending_items": [
-      "12月7日全文未取得",
-      "12月10日至13日无可同步新简报"
+      "12月10日至14日无可同步新简报；此前12月7日全文未取得。"
     ]
   },
   "counts": {
     "site_new_papers": 1,
     "github_new_papers": 1,
-    "new_conferences": 1,
+    "modified_opportunities": 1,
     "brief_merged_papers": 0
   },
   "failures": [
-    "ISICEM主办方页面直读未重现索引中的延期公告；未验证提交。未完成全部期刊逐刊扫描。"
+    "原始预印本页和动态摘要页直读未成功，核验限于原站索引摘要；未完成全部目标期刊逐刊扫描。"
   ],
   "previous_syncs": [
     {
@@ -801,6 +799,47 @@
       },
       "failures": [
         "Nature全文直读失败，使用出版商索引摘要核验；未完成全部期刊逐刊扫描。"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-13",
+      "overall_status": "partial",
+      "brief_status": "独立检索精选；当日麻醉AI科研简报待对齐",
+      "selected_paper_ids": [
+        "doi-10-1016-j-dajour-2026-100751"
+      ],
+      "conference_ids": [
+        "isicem2027-abstracts"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "a59377d7-fffc-4ee0-bedf-a53f7a97e1c0"
+      },
+      "github": {
+        "status": "success",
+        "readback_commit": "0f0007a141291ee77b956b31122b421cc179b155"
+      },
+      "frontend": {
+        "status": "not_checked"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-13",
+        "status": "partial",
+        "pending_items": [
+          "12月7日全文未取得",
+          "12月10日至13日无可同步新简报"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 1,
+        "github_new_papers": 1,
+        "new_conferences": 1,
+        "brief_merged_papers": 0
+      },
+      "failures": [
+        "ISICEM主办方页面直读未重现索引中的延期公告；未验证提交。未完成全部期刊逐刊扫描。"
       ]
     }
   ]

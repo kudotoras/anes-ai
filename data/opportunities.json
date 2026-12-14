@@ -1807,14 +1807,18 @@
     ],
     "summary": "主办方投稿平台的索引公告显示延期至12月15日13:00 CET。",
     "takeaway": "原日程仍可检索到12月1日旧日期；以主办方投稿平台延期公告为准。",
-    "verificationNote": "延期时间见主办方页面索引；直读未重现公告，未验证实际提交。",
+    "verificationNote": "官方摘要专页索引与首页索引均列延期至12月15日13:00 CET（北京时间20:00）；动态页面直读未复现，未验证实际提交。",
     "sources": [
       {
         "label": "ISICEM主办方投稿平台",
         "url": "https://app.isicem.org/"
+      },
+      {
+        "label": "ISICEM官方摘要专页",
+        "url": "https://app.isicem.org/abstracts-and-posters/abstracts"
       }
     ],
-    "verifiedOn": "2026-12-13",
+    "verifiedOn": "2026-12-14",
     "site_catalog_id": "isicem2027-abstracts",
     "category": "conference",
     "source_url": "https://app.isicem.org/",

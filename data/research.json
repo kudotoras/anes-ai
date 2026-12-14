@@ -23754,5 +23754,31 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "arxiv-2612-07308",
+    "doi": "10.48550/arXiv.2612.07308",
+    "title": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
+    "title_zh": "Lethe：丙泊酚闭环麻醉的状态空间控制策略",
+    "journal": "arXiv",
+    "date": "2026-12-04",
+    "dateKind": "预印本首次提交",
+    "topic": "精准麻醉；闭环给药；BIS",
+    "study_type": "预印本／仿真比较",
+    "description": "在模拟患者中，将学习控制器与考虑监测延迟的模型控制器比较；维持期跟踪误差较其中一个延迟感知基线低19%。长监测延迟下显式延迟模型仍有优势；无临床患者验证，不能推出临床效果。",
+    "source_url": "https://arxiv.org/abs/2612.07308",
+    "sources": [
+      {
+        "label": "arXiv 原始预印本",
+        "url": "https://arxiv.org/abs/2612.07308"
+      }
+    ],
+    "status": "摘要已核验·预印本",
+    "verifiedOn": "2026-12-14",
+    "verification_scope": "arXiv原始题录及索引摘要；原页直读失败，未精读全文",
+    "needs_review": true,
+    "selection_dates": [
+      "2026-12-14"
+    ]
   }
 ]
