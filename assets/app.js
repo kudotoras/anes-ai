@@ -248,10 +248,11 @@
   }
   function renderDaily(){
     const selected = new Map();
-    const explicit = ((dailyBrief || {}).papers || []).map(p => papers.find(x => x.id === p.id) || p);
+    const explicit = ((dailyBrief || {}).papers || []).map(p => ({ ...papers.find(x => x.id === p.id), ...p }));
+    const abstractVerified = p => p.selected === true && (p.status || '').startsWith('摘要已核验') && Boolean(p.verifiedOn);
     const linked = papers.filter(p => isCurated(p) &&
       ((p.brief_dates || []).includes(dailyDate) || p.ingested_date === dailyDate || p.verifiedOn === dailyDate));
-    const eligible = p => isCurated(p) && !p.archive_review_required && !p.needs_review &&
+    const eligible = p => (isCurated(p) || abstractVerified(p)) && !p.archive_review_required && (!p.needs_review || abstractVerified(p)) &&
       !/待人工|待核验|待复核|未人工精读/.test(p.status || '') && !isFuture(p.date) &&
       Boolean(p.description && safeUrl(p.source_url || (p.sources || [])[0]?.url));
     const relevance = p => /精准麻醉|闭环|EEG|BIS/.test([p.topic,(p.categories || []).join(' ')].join(' ')) || clinicalType(p) === '麻醉' ? 0 : clinicalType(p) === '重症' || clinicalType(p) === '围术期' ? 1 : 2;
@@ -269,7 +270,7 @@
       const url = safeUrl(p.source_url || (p.sources || [])[0]?.url);
       const title = escapeHtml(p.title_zh || p.title || '');
       const heading = papers.some(x=>x.id===p.id) ? '<button type="button" class="daily-paper" data-read="'+escapeHtml(p.id)+'">'+title+'</button>' : url ? '<a class="daily-source" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(url)+'">'+title+'</a>' : title;
-      return '<article class="daily-item' + (index >= 3 ? ' daily-overflow' + (dailyExpanded ? '' : ' hidden') : '') + '">'+heading+'<small>'+escapeHtml(shortJournal(p.journal))+' · 发表 '+escapeHtml(p.date || '待核验')+'</small></article>';
+      return '<article class="daily-item' + (index >= 3 ? ' daily-overflow' + (dailyExpanded ? '' : ' hidden') : '') + '">'+heading+'<small>'+escapeHtml(shortJournal(p.journal))+' · '+escapeHtml(p.dateKind || '发表')+' '+escapeHtml(p.date || '待核验')+(p.needs_review ? ' · 摘要已核验，全文待复核' : '')+'</small></article>';
     }).join('') : '<p>本期暂无新收录或简报关联文献。</p>') +
       '<div class="daily-actions">'+(list.length>3?'<button type="button" data-daily="toggle" aria-expanded="'+dailyExpanded+'">'+(dailyExpanded?'收起':'展开其余 '+(list.length-3)+' 篇')+'</button>':'')+
       '<button type="button" data-daily="papers">浏览完整文献库 ↗</button></div>';
