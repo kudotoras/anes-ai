@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "brief_date": "2026-12-16",
+  "source": "独立检索精选；当日简报待生成/待对齐",
+  "papers": [
+    {
+      "id": "pubmed-43153701",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-16",
+      "pmid": "43153701",
+      "doi": "10.1088/2057-1976/aecb7d",
+      "title": "DMPnet: drug-physiology fusion for BIS-referenced depth-of-anesthesia trajectory prediction",
+      "title_zh": "DMPnet：融合给药与生理信号预测 BIS 轨迹",
+      "journal": "Biomedical Physics & Engineering Express",
+      "date": "2026-12-08",
+      "dateKind": "在线发表",
+      "topic": "精准麻醉；BIS；丙泊酚；瑞芬太尼",
+      "study_type": "回顾性模型比较",
+      "description": "VitalDB 294例中，融合双药输注史、心率和肌电的模型RMSE为8.52，拟合PK/PD基线为11.38；肌电增益最大。预测目标为BIS，不能推断闭环给药安全性或患者获益。",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153701/",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43153701/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1088/2057-1976/aecb7d"
+        }
+      ],
+      "status": "PubMed 题录及摘要核验；未精读",
+      "verifiedOn": "2026-12-16",
+      "verification_scope": "PubMed 题录及摘要核验",
+      "needs_review": true,
+      "source_type": "独立检索",
+      "selected": true,
+      "selection_dates": [
+        "2026-12-16"
+      ],
+      "selection_source": "独立检索精选；当日简报待生成/待对齐"
+    },
+    {
+      "id": "pubmed-43180947",
+      "pmid": "43180947",
+      "doi": "10.1177/17504589261506671",
+      "title": "Hypotension Prediction Index-guided haemodynamic management in adult surgical patients: An umbrella review of systematic reviews and meta-analyses.",
+      "title_zh": "低血压预测指数指导成人术中血流动力学管理",
+      "journal": "Journal of Perioperative Practice",
+      "date": "2026-12-13",
+      "topic": "术中低血压",
+      "study_type": "伞状综述",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180947/",
+      "status": "PubMed 题录及摘要核验；未精读",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-14",
+      "dateKind": "在线发表",
+      "description": "10篇综述提示指数指导可降低低血压暴露，证据确定性中等。原始研究重叠广泛，术后器官结局与死亡获益仍不确定。",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43180947/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1177/17504589261506671"
+        }
+      ],
+      "verifiedOn": "2026-12-16",
+      "verification_scope": "PubMed 题录及摘要核验",
+      "needs_review": true,
+      "source_type": "独立检索",
+      "selected": true,
+      "selection_dates": [
+        "2026-12-16"
+      ],
+      "selection_source": "独立检索精选；当日简报待生成/待对齐"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "gi-ai4h-benchmarking2026-trackb",
+      "title": "GI-AI4H Benchmarking Challenge · Track B / Phase 1",
+      "organizer": "ITU / WHO / WIPO Global Initiative on AI for Health；CAICT与清华大学协作",
+      "journal": "GI-AI4H / ITU AI for Good",
+      "date": "2026-12-18",
+      "deadline": "2026-12-18T23:59:00Z",
+      "deadlineInstant": "2026-12-18T23:59:00Z",
+      "deadline_timezone": "UTC",
+      "deadlineLabel": "Phase 1提交截止：2026-12-18 23:59 UTC（北京时间12月19日07:59）",
+      "category": "competition",
+      "topic": "医疗AI基准评测 / 隐私保护 / 联邦评估",
+      "format": "全球医疗AI模型隐私保护基准评测挑战（Track B）",
+      "description": "GI-AI4H Benchmarking Challenge面向医疗AI模型开展隐私保护评测：临床数据保留在数据持有机构，模型开发者无需获得原始数据；挑战以评测而非模型训练为目标。医院、大学、卫生部门、研究机构和企业可作为模型开发者、数据托管方或评测方案提供者参与；WHO说明免费开放。EvalAI挑战页显示Track B于2026-11-01开放，Phase 1提交窗口于2026-12-18 23:59 UTC关闭。适合关注跨机构模型评估、联邦学习与数据不出域的团队。",
+      "source_url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview",
+      "status": "open",
+      "verifiedOn": "2026-12-16",
+      "verification_scope": "WHO GI-AI4H官方页面核实挑战定位、免费参与、参与角色与隐私保护评测方式；ITU AI for Good / EvalAI挑战页检索摘要核实Track B开放日及Phase 1截止时间；技术规范未全文读取。",
+      "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。 官方平台总窗口结束为12月18日23:59:59 GMT；赛道规则仍标草案，请以具体阶段要求为准。",
+      "needs_review": true,
+      "sources": [
+        {
+          "label": "WHO GI-AI4H官方挑战说明（免费参与、数据隐私保护、参与角色）",
+          "url": "https://www.who.int/news-room/events/detail/2026/09/16/default-calendar/third-meeting-of-the-global-initiative-on-ai-for-health"
+        },
+        {
+          "label": "ITU AI for Good / EvalAI GI-AI4H Benchmarking Challenge（Track B与Phase 1日期）",
+          "url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview"
+        }
+      ],
+      "brief_dates": [
+        "2026-12-14"
+      ],
+      "brief_date_sources": {
+        "2026-12-14": "麻醉AI科研简报"
+      },
+      "eventEndInstant": "2026-12-18T23:59:59Z"
+    }
+  ],
+  "conferences": [],
+  "referenced_papers": [],
+  "selection_note": "仅2篇符合精选条件；当日简报待生成/待对齐。"
+}

@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "brief_date": "2026-12-15",
+  "source": "麻醉AI科研简报",
+  "papers": [
+    {
+      "id": "pubmed-43173300",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-16",
+      "pmid": "43173300",
+      "doi": "10.1007/s00464-026-13630-7",
+      "title": "The SMART-OR framework for implementing artificial intelligence visual decision support technologies in the operating room",
+      "title_zh": "SMART-OR：术中视觉 AI 决策支持实施框架",
+      "journal": "Surgical Endoscopy",
+      "date": "2026-12-11",
+      "dateKind": "在线发表",
+      "topic": "术中决策支持；人因工程",
+      "study_type": "定性实施研究",
+      "description": "20次工作人员访谈和两组患者焦点小组提示，直观设计、培训、适应性、持续支持和团队认同影响实施。未检验临床结局；需关注自动化偏倚。",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43173300/",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173300/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s00464-026-13630-7"
+        }
+      ],
+      "status": "PubMed 题录及摘要核验；未精读",
+      "verifiedOn": "2026-12-16",
+      "verification_scope": "PubMed 题录及摘要核验",
+      "needs_review": true,
+      "source_type": "麻醉AI科研简报",
+      "brief_dates": [
+        "2026-12-15"
+      ],
+      "brief_date_sources": {
+        "2026-12-15": "麻醉AI科研简报"
+      },
+      "selected": true,
+      "selection_dates": [
+        "2026-12-15"
+      ],
+      "selection_source": "麻醉AI科研简报"
+    },
+    {
+      "id": "pubmed-43159751",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-16",
+      "pmid": "43159751",
+      "doi": "10.1093/bjsopen/zrag190",
+      "title": "Clinically deployed artificial intelligence systems in minimally invasive and robot-assisted surgery: scoping review",
+      "title_zh": "微创与机器人手术中实际部署的 AI 系统",
+      "journal": "BJS Open",
+      "date": "2026-12-09",
+      "dateKind": "Oxford 在线发表；PubMed 卷期记录另列 11 月 3 日",
+      "topic": "临床部署；术中导航",
+      "study_type": "范围综述",
+      "description": "20项研究涉及15个系统，17项仍处早期，只有1项随机试验。人因与安全监测报告不足，部署不等于临床获益。",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159751/",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159751/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1093/bjsopen/zrag190"
+        }
+      ],
+      "status": "Oxford 出版商索引与 PubMed 摘要核验；未精读",
+      "verifiedOn": "2026-12-16",
+      "verification_scope": "Oxford 出版商索引与 PubMed 摘要核验",
+      "needs_review": true,
+      "source_type": "麻醉AI科研简报",
+      "brief_dates": [
+        "2026-12-15"
+      ],
+      "brief_date_sources": {
+        "2026-12-15": "麻醉AI科研简报"
+      },
+      "selected": true,
+      "selection_dates": [
+        "2026-12-15"
+      ],
+      "selection_source": "麻醉AI科研简报"
+    },
+    {
+      "id": "pubmed-43172439",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-16",
+      "pmid": "43172439",
+      "doi": "10.1016/j.accpm.2026.102022",
+      "title": "Esketamine versus Dexmedetomidine for Prevention of Postoperative Delirium after Noncardiac Surgery in Elderly Patients Admitted to the Anesthesia Intensive Care Unit: A Randomized Noninferiority Trial",
+      "title_zh": "老年非心脏手术患者术后谵妄预防：艾司氯胺酮与右美托咪定",
+      "journal": "Anaesthesia Critical Care & Pain Medicine",
+      "date": "2026-12-11",
+      "dateKind": "在线发表",
+      "topic": "术后谵妄；镇静",
+      "study_type": "随机非劣效试验（非AI）",
+      "description": "224例老年麻醉ICU患者中，谵妄率分别为13.4%与24.1%，达到预设非劣效标准；艾司氯胺酮组心动过速更多。限特定术后人群，可参考其结局设计，非AI干预证据。",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43172439/",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43172439/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.accpm.2026.102022"
+        }
+      ],
+      "status": "PubMed 题录及摘要核验；未精读",
+      "verifiedOn": "2026-12-16",
+      "verification_scope": "PubMed 题录及摘要核验",
+      "needs_review": true,
+      "source_type": "麻醉AI科研简报",
+      "brief_dates": [
+        "2026-12-15"
+      ],
+      "brief_date_sources": {
+        "2026-12-15": "麻醉AI科研简报"
+      },
+      "selected": true,
+      "selection_dates": [
+        "2026-12-15"
+      ],
+      "selection_source": "麻醉AI科研简报"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "competition_df92d1669e",
+      "title": "第九届智慧医疗创新大赛 · AI 与智慧医疗成果报名",
+      "organizer": "SHIC 全国智慧医疗创新大赛",
+      "journal": "SHIC 全国智慧医疗创新大赛",
+      "date": "",
+      "deadline": "",
+      "category": "competition",
+      "topic": "医疗大模型",
+      "description": "第九届于2026年9月启动，全国报名期为2026年9月至2027年4月，各分赛区分别截止。广东截至2027年1月15日，河北和天津截至2027年3月15日；安徽12月4日、深圳11月15日、四川11月8日、海南10月15日已过；北京尚未公布明确日期。官网提供报名表、路演PPT模板和项目承诺书。",
+      "source_url": "https://www.shic.org.cn/overview/",
+      "status": "open",
+      "historical_status": "deadline_unknown_or_disputed",
+      "archive": false,
+      "announcement_date": null,
+      "archive_review_required": false,
+      "verifiedOn": "2026-12-16",
+      "sources": [
+        {
+          "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "赛事官方入口",
+          "url": "https://www.shic.org.cn/"
+        },
+        {
+          "label": "2026-10-27官方概况复核",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "SHIC第九届官方概况、报名事项与分赛区截止表（2026-11-17核验）",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "组委会正式第一轮通知",
+          "url": "https://shic.org.cn/wp-content/uploads/sites/2/2020/10/%E7%AC%AC%E4%B9%9D%E5%B1%8A%E6%99%BA%E6%85%A7%E5%8C%BB%E7%96%97%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B%E7%AC%AC%E4%B8%80%E8%BD%AE%E9%80%9A%E7%9F%A50909V2%E7%9B%96%E7%AB%A0%E7%89%88.pdf"
+        }
+      ],
+      "deadlineLabel": "全国报名期2026-09至2027-04，按赛区通知；广东2027-01-15、河北/天津2027-03-15；北京待通知",
+      "format": "创新项目竞赛",
+      "brief_dates": [
+        "2026-10-27",
+        "2026-11-05",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-15",
+        "2026-12-14"
+      ],
+      "site_catalog_id": "shic",
+      "provenance": [],
+      "verification_attempted_on": "2026-12-06",
+      "verification_failure": null,
+      "brief_date_sources": {
+        "2026-10-27": "麻醉AI科研简报",
+        "2026-11-05": "麻醉AI科研简报",
+        "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（主办方官网复核）",
+        "2026-12-06": "麻醉AI科研简报 ∪ 独立检索",
+        "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
+        "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-09": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-15": "麻醉AI科研简报",
+        "2026-12-14": "麻醉AI科研简报"
+      },
+      "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。",
+      "regional_deadlines": {
+        "深圳": "2026-11-15",
+        "安徽": "2026-12-04",
+        "广东": "2027-01-15",
+        "海南": "2026-10-15",
+        "河北": "2027-03-15",
+        "四川": "2026-11-08",
+        "天津": "2027-03-15",
+        "北京": null
+      },
+      "regional_deadlines_source": "https://www.shic.org.cn/overview/",
+      "verification_scope": "2026-12-06 SHIC第九届官方概况、报名规则、赛区截止表与材料下载页。",
+      "needs_review": false,
+      "opportunity_type": "competition"
+    }
+  ],
+  "conferences": [
+    {
+      "id": "isicem2027-abstracts",
+      "section": "conferences",
+      "opportunity_type": "conference_poster",
+      "title": "第46届 ISICEM · 重症与急诊医学摘要征集",
+      "organizer": "International Symposium on Intensive Care and Emergency Medicine",
+      "date": null,
+      "deadline": "2026-12-15",
+      "deadlineInstant": "2026-12-15T12:00:00Z",
+      "deadline_timezone": "Europe/Brussels",
+      "deadlineLabel": "2026年12月15日13:00 CET（北京时间20:00）",
+      "region": "比利时·布鲁塞尔",
+      "event": "2027-03-09—2027-03-12",
+      "format": "科学摘要／墙报",
+      "status": "closed",
+      "topics": [
+        "重症",
+        "急诊"
+      ],
+      "summary": "主办方投稿平台的索引公告显示延期至12月15日13:00 CET。",
+      "takeaway": "原日程仍可检索到12月1日旧日期；以主办方投稿平台延期公告为准。",
+      "verificationNote": "官方摘要专页索引与首页索引均列延期至12月15日13:00 CET（北京时间20:00）；动态页面直读未复现，未验证实际提交。 官网索引确认延期至12月15日13:00 CET，现已截止。",
+      "sources": [
+        {
+          "label": "ISICEM主办方投稿平台",
+          "url": "https://app.isicem.org/"
+        },
+        {
+          "label": "ISICEM官方摘要专页",
+          "url": "https://app.isicem.org/abstracts-and-posters/abstracts"
+        }
+      ],
+      "verifiedOn": "2026-12-16",
+      "site_catalog_id": "isicem2027-abstracts",
+      "category": "conference",
+      "source_url": "https://app.isicem.org/",
+      "description": "主办方投稿平台的索引公告显示延期至12月15日13:00 CET。 原日程仍可检索到12月1日旧日期；以主办方投稿平台延期公告为准。",
+      "announcement_date": null,
+      "needs_review": true,
+      "brief_dates": [
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "brief_date_sources": {
+        "2026-12-14": "麻醉AI科研简报",
+        "2026-12-15": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "conference_95a23edf4a",
+      "title": "Euroanaesthesia 2027 · 摘要征集与Innovation Showcase",
+      "organizer": "European Society of Anaesthesiology and Intensive Care（ESAIC）",
+      "journal": "ESAIC",
+      "date": "2026-12-10",
+      "deadline": "2026-12-10T23:59:00+01:00",
+      "category": "conference",
+      "topic": "麻醉 / 围术期 / 设备与技术 / 数字医疗",
+      "description": "英文摘要题目≤300字符、正文≤2500字符、最多6位作者；录用后需现场ePoster展示并作简短口头介绍，摘要全文发表于European Journal of Anaesthesiology（EJA）e-supplement。首次设Innovation Showcase，可展示原型、设备、数字解决方案和教育工具；已进入商业开发/商业化流程的方案不符合该展示项目条件。AI使用须披露。最佳摘要奖及20名培训阶段作者的注册与差旅资助。",
+      "source_url": "https://euroanaesthesia.org/2027/abstracts/",
+      "status": "closed",
+      "historical_status": "deadline_corrected_2026-10-28",
+      "archive": false,
+      "announcement_date": null,
+      "archive_review_required": false,
+      "verifiedOn": "2026-12-16",
+      "sources": [
+        {
+          "label": "ESAIC官方摘要页",
+          "url": "https://euroanaesthesia.org/2027/abstracts/"
+        },
+        {
+          "label": "ESAIC官方指南",
+          "url": "https://euroanaesthesia.org/2027/wp-content/uploads/sites/7/2026/10/EA27_Abstract_Submission_Guidelines-2.0.pdf"
+        }
+      ],
+      "deadlineLabel": "2026-12-10 23:59 CET（北京时间12月11日06:59）",
+      "deadlineInstant": "2026-12-10T22:59:00Z",
+      "event": "2027-05-29—31 · 丹麦哥本哈根",
+      "format": "英文摘要/ePoster；可申请Innovation Showcase原型展示",
+      "brief_dates": [
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-21",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-15"
+      ],
+      "site_catalog_id": "ea2027",
+      "provenance": [
+        "麻醉AI科研简报"
+      ],
+      "openingVerifiedOn": "2026-11-01",
+      "verificationNote": "官方指南的摘要窗口已于北京时间2026年12月11日06:59结束；Innovation Showcase经同一投稿平台专栏提交，未见单独延长。 ESAIC官网确认普通摘要12月10日关闭。",
+      "verification_attempted_on": "2026-12-06",
+      "verification_failure": null,
+      "brief_date_sources": {
+        "2026-10-27": "麻醉AI科研简报",
+        "2026-10-26": "麻醉AI科研简报",
+        "2026-10-28": "麻醉AI科研简报",
+        "2026-10-29": "麻醉AI科研简报",
+        "2026-10-30": "麻醉AI科研简报",
+        "2026-10-31": "麻醉AI科研简报",
+        "2026-11-01": "麻醉AI科研简报",
+        "2026-11-02": "麻醉AI科研简报",
+        "2026-11-03": "麻醉AI科研简报",
+        "2026-11-05": "麻醉AI科研简报",
+        "2026-11-06": "麻醉AI科研简报",
+        "2026-11-07": "麻醉AI科研简报",
+        "2026-11-08": "麻醉AI科研简报",
+        "2026-11-09": "麻醉AI科研简报",
+        "2026-11-10": "麻醉AI科研简报",
+        "2026-11-11": "麻醉AI科研简报",
+        "2026-11-12": "麻醉AI科研简报",
+        "2026-11-13": "麻醉AI科研简报",
+        "2026-11-14": "麻醉AI科研简报",
+        "2026-11-15": "麻醉AI科研简报",
+        "2026-11-16": "麻醉AI科研简报",
+        "2026-11-17": "麻醉AI科研简报",
+        "2026-11-18": "麻醉AI科研简报",
+        "2026-11-19": "麻醉AI科研简报",
+        "2026-11-23": "麻醉AI科研简报 ∪ 独立检索",
+        "2026-11-24": "独立检索（官方来源复核）",
+        "2026-11-25": "独立检索（官方来源复核）",
+        "2026-11-26": "独立检索（官方来源复核）",
+        "2026-11-27": "独立检索（官方来源复核）",
+        "2026-11-28": "独立检索（官方来源复核）",
+        "2026-11-29": "麻醉AI科研简报 ∪ 独立检索（官方来源复核）",
+        "2026-11-30": "独立检索（官方来源复核）；当日简报待对齐",
+        "2026-12-01": "独立检索（官方来源复核）",
+        "2026-12-02": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
+        "2026-12-03": "麻醉AI科研简报提及 ∪ 独立检索（官方来源复核）",
+        "2026-12-04": "独立检索（官方来源复核）；当日简报待生成/待对齐",
+        "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（学会官网复核）",
+        "2026-12-06": "麻醉AI科研简报 ∪ 独立检索",
+        "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
+        "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-09": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-15": "麻醉AI科研简报"
+      },
+      "needs_review": false,
+      "deadline_timezone": "Europe/Copenhagen",
+      "verification_scope": "ESAIC官方摘要页与2027摘要指南；实际核验日2026-12-06。",
+      "opportunity_type": "results_showcase"
+    },
+    {
+      "id": "ijcai2027-ai-health",
+      "title": "IJCAI 2027 · AI and Health Special Track",
+      "organizer": "IJCAI",
+      "category": "conference",
+      "topic": "临床智能体；联邦学习；医学时序；多模态AI",
+      "date": null,
+      "event": "2027-08-07—13 京都；08-15—17 中国横琴卫星活动",
+      "deadline": "2027-01-11T23:59:00-12:00",
+      "deadlineInstant": "2027-01-12T11:59:00Z",
+      "deadline_timezone": "AoE (UTC-12)",
+      "deadlineLabel": "2027年1月11日23:59 AoE（北京时间1月12日19:59）",
+      "format": "正式论文，正文7页及参考文献2页",
+      "description": "AI and Health专题征集具有方法学创新的临床决策、智能体、联邦学习及生理时序等研究。录用收入会议论文集。每篇100美元投稿费，符合Primary Paper Initiative者免除。该专题不直接接收Demo。",
+      "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
+      "sources": [
+        {
+          "label": "官方专题征稿",
+          "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/"
+        },
+        {
+          "label": "投稿入口",
+          "url": "https://chairingtool.com/conferences/ijcai27/ai-and-health?role=author"
+        }
+      ],
+      "status": "open",
+      "verifiedOn": "2026-12-16",
+      "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。",
+      "needs_review": false,
+      "brief_dates": [
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "brief_date_sources": {
+        "2026-12-14": "麻醉AI科研简报",
+        "2026-12-15": "麻醉AI科研简报"
+      }
+    }
+  ],
+  "referenced_papers": [
+    {
+      "id": "pubmed-43161117",
+      "pmid": "43161117",
+      "doi": "10.1016/j.bja.2026.08.102",
+      "title": "A practical framework for in-house artificial intelligence rostering in anaesthesia and intensive care.",
+      "title_zh": "麻醉与重症科自建AI排班框架",
+      "journal": "British Journal of Anaesthesia",
+      "date": "2026-12-09",
+      "topic": "工作流",
+      "study_type": "实践框架",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161117/",
+      "status": "PubMed 题录核验，未核实效果；未精读",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-10",
+      "dateKind": "在线发表",
+      "description": "讨论科室内部排班工具。未核实工时或安全结局。",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161117/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.bja.2026.08.102"
+        }
+      ],
+      "verifiedOn": "2026-12-16",
+      "verification_scope": "PubMed 题录核验，未核实效果",
+      "needs_review": true,
+      "source_type": "麻醉AI科研简报",
+      "brief_dates": [
+        "2026-12-15"
+      ],
+      "brief_date_sources": {
+        "2026-12-15": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "pubmed-43161440",
+      "pmid": "43161440",
+      "doi": "10.1038/s41591-026-04765-0",
+      "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
+      "title_zh": "罕见病诊断推理大模型辅助医师的随机试验",
+      "journal": "Nature Medicine",
+      "date": "2026-12-09",
+      "topic": "人机协同",
+      "study_type": "随机试验",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161440/",
+      "status": "PubMed 题录核验，未核实效果；未精读",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-10",
+      "dateKind": "在线发表",
+      "description": "在罕见病诊断中评估模型辅助医师的设计。并非麻醉场景，未核实效果量。",
+      "sources": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161440/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1038/s41591-026-04765-0"
+        }
+      ],
+      "verifiedOn": "2026-12-16",
+      "verification_scope": "PubMed 题录核验，未核实效果",
+      "needs_review": true,
+      "source_type": "麻醉AI科研简报",
+      "brief_dates": [
+        "2026-12-15"
+      ],
+      "brief_date_sources": {
+        "2026-12-15": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "legacy-7",
+      "title": "AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial",
+      "title_zh": "规则辅助术前评估：600 例非劣效随机试验",
+      "journal": "BMC Anesthesiology",
+      "date": "2026-09-23",
+      "topic": "术前评估与分诊 / 临床落地与验证 / 临床部署、监管与人机协作",
+      "study_type": "随机对照试验",
+      "source_url": "https://link.springer.com/article/10.1186/s12871-026-04280-2",
+      "status": "历史来源曾核验·需检查时效",
+      "origin": "原站目录恢复；站点核验目录",
+      "description": "600 例患者随机接受常规评估或小程序辅助评估，并由住院医师审核。研究比较 ASA 分类一致性、文书质量和评估时间。\n\n标题称 AI-assisted，但方法明确使用确定性规则系统。ASA 一致性为 93.3% 与 91.7%，研究并未证明机器学习模型优于医师。单中心、开放设计，结局也不是术后并发症。",
+      "link_kind": "original",
+      "categories": [
+        "术前评估与分诊",
+        "临床落地与验证",
+        "临床部署、监管与人机协作"
+      ],
+      "archive": true,
+      "archive_review_required": false,
+      "archive_id": "paper_e6391b343a99",
+      "brief_dates": [
+        "2026-12-15"
+      ],
+      "pmid": "43173365",
+      "doi": "10.1186/s12871-026-04280-2",
+      "verifiedOn": "2026-10-08",
+      "verification": "出版商全文",
+      "sources": [
+        {
+          "label": "出版商原文与方法",
+          "url": "https://link.springer.com/article/10.1186/s12871-026-04280-2"
+        },
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173365/"
+        }
+      ],
+      "dateKind": "早期在线发表",
+      "stage": "临床干预试验",
+      "domains": [
+        "麻醉",
+        "围术期"
+      ],
+      "methods": [
+        "规则系统",
+        "微信小程序",
+        "ASA"
+      ],
+      "site_catalog_id": "preop-rule",
+      "provenance": [],
+      "brief_date_sources": {
+        "2026-12-15": "麻醉AI科研简报"
+      },
+      "pubmedCheckedOn": "2026-12-16"
+    },
+    {
+      "id": "doi-10-1038-s41551-026-01847-9",
+      "doi": "10.1038/s41551-026-01847-9",
+      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care",
+      "title_zh": "面向主动、个体化与反事实引导术中管理的生理基础模型",
+      "journal": "Nature Biomedical Engineering",
+      "date": "2026-12-02",
+      "dateKind": "Nature Biomedical Engineering在线发表日期",
+      "topic": "生理基础模型；术中生理预测；反事实药物模拟；低血压；AKI；精准麻醉；数字孪生",
+      "categories": [
+        "精准麻醉",
+        "基础模型",
+        "强化学习与数字孪生",
+        "围术期决策支持"
+      ],
+      "study_type": "大规模术中生理基础模型开发、独立医院外部验证与回顾性反事实模拟研究",
+      "source_url": "https://www.nature.com/articles/s41551-026-01847-9",
+      "status": "已核验·每日精选",
+      "origin": "Nature Biomedical Engineering",
+      "ingested_date": "2026-12-05",
+      "description": "ORacle以超过16.8万例手术、2900万分钟连续术中生理与用药数据训练，在内部和独立医院外部验证中预测多项生命体征（Pearson r 0.70–0.87），低血压预测AUROC 0.90、AUPRC 0.46。模型将患者内在状态与药物作用分开建模，并进行血管活性药物反事实模拟；20.1%的高风险患者在模型模拟中转入较低AKI风险层。该结果属于回顾性模型模拟，不能解释为真实AKI下降，仍需前瞻性随机试验验证。",
+      "verifiedOn": "2026-12-05",
+      "verification_scope": "2026-12-05核验Nature Biomedical Engineering开放原文页面、在线发表日期、摘要、数据规模、主要预测指标和反事实模拟结论；未完成逐图与补充材料精读。",
+      "needs_review": false,
+      "selected": true,
+      "selection_source": "麻醉AI科研简报 ∪ 独立检索（Nature出版商原文核验）",
+      "sources": [
+        {
+          "label": "Nature Biomedical Engineering原文",
+          "url": "https://www.nature.com/articles/s41551-026-01847-9"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1038/s41551-026-01847-9"
+        },
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43126993/"
+        }
+      ],
+      "brief_dates": [
+        "2026-12-05",
+        "2026-12-15"
+      ],
+      "selection_dates": [
+        "2026-12-05"
+      ],
+      "brief_date_sources": {
+        "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（Nature出版商原文核验）",
+        "2026-12-15": "麻醉AI科研简报"
+      },
+      "pmid": "43126993",
+      "pubmedCheckedOn": "2026-12-16"
+    }
+  ],
+  "selection_note": "ORacle已于12月5日推荐，另列回顾；其余线索不计精选。"
+}

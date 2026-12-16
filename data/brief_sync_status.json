@@ -1,69 +1,74 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-14",
+  "brief_date": "2026-12-16",
   "overall_status": "partial",
-  "brief_status": "12月10–14日集中补查；原独立检索记录保留，12月14日交接合并精选5篇、比赛2项、会议3项。",
+  "brief_status": "独立检索精选2篇；当日简报待生成/待对齐",
   "selected_paper_ids": [
-    "arxiv-2612-07308",
-    "doi-10-1111-fcp-70120",
-    "doi-10-1038-s41598-026-81453-6",
-    "doi-10-1016-j-dajour-2026-100751",
-    "doi-10-1038-s41586-026-11510-7"
+    "pubmed-43153701",
+    "pubmed-43180947"
   ],
-  "conference_ids": [
-    "isicem2027-abstracts",
-    "sca2027-late-breaking",
-    "ijcai2027-ai-health"
+  "competition_ids": [
+    "gi-ai4h-benchmarking2026-trackb"
   ],
+  "conference_ids": [],
   "sites": {
-    "status": "partial",
-    "revision": "82968a12-6d47-4bbf-82ee-22185eb3d441",
-    "verification": "早间独立检索已同步；本次集中补查未取得Sites维护接口，补入条目尚未写入或回读。",
-    "pending_items": [
-      "12月14日集中补查条目待对齐"
-    ]
+    "status": "success",
+    "revision": "261873ed-a1d0-4155-9d71-4cf071a87d72",
+    "verification": "194篇、31项机会；全部变更字段及旧ID回读通过"
   },
   "github": {
-    "status": "success",
-    "verification": "交接、research、opportunities、history均已回读核对；人工精读摘要未修改。",
-    "missing_paper_ids": [],
-    "missing_opportunity_ids": [],
-    "missing_history_dates": [],
-    "history_reconciliation": "历史索引重新合并后回读核对；此前并行提交冲突已记录。"
+    "status": "partial",
+    "pending_items": [
+      "待回读"
+    ]
   },
   "frontend": {
     "status": "not_checked"
   },
   "brief_catchup": {
-    "window_start": "2026-12-08",
-    "window_end": "2026-12-14",
+    "window_start": "2026-12-10",
+    "window_end": "2026-12-16",
     "status": "partial",
     "pending_items": [
-      "12月7日原简报全文仍待取得",
-      "12月10–14日集中补查待Sites同步；非逐日原始简报恢复",
-      "目标期刊完整逐刊扫描未完成"
+      "12月7日全文缺失",
+      "12月10–14日仅集中补查，未取得逐日原文",
+      "12月16日简报待对齐"
     ],
-    "completed_dates": [
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
+    "merged_dates": [
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "paper_ids": [
+      "pubmed-43173300",
+      "pubmed-43159751",
+      "pubmed-43172439"
+    ],
+    "referenced_ids": [
+      "pubmed-43161117",
+      "pubmed-43161440",
+      "legacy-7",
+      "doi-10-1038-s41551-026-01847-9"
+    ],
+    "opportunity_ids": [
+      "competition_df92d1669e",
+      "isicem2027-abstracts",
+      "conference_95a23edf4a",
+      "ijcai2027-ai-health"
     ]
   },
   "counts": {
-    "site_new_papers": 1,
-    "github_new_papers": 1,
-    "modified_opportunities": 1,
-    "brief_merged_papers": 0,
-    "catchup_selected_papers": 5,
-    "catchup_new_github_papers": 1,
-    "catchup_new_github_opportunities": 1,
-    "catchup_history_dates": 5
+    "site_new_papers": 9,
+    "site_modified_papers": 6,
+    "site_new_opportunities": 1,
+    "site_modified_opportunities": 6,
+    "github_new_papers": 4,
+    "github_modified_papers": 6,
+    "github_modified_opportunities": 7
   },
   "failures": [
-    "原始预印本页和动态摘要页直读未成功，核验限于原站索引摘要；未完成全部目标期刊逐刊扫描。",
-    "集中补查的Sites同步和公开前端回读未完成。"
+    "期刊分组检索未逐刊确认；部分PubMed、出版商及动态征集页面限索引核验",
+    "中关村启迪赛道截止待复核",
+    "前台版本待验证"
   ],
   "previous_syncs": [
     {
@@ -910,10 +915,78 @@
       "failures": [
         "原始预印本页和动态摘要页直读未成功，核验限于原站索引摘要；未完成全部目标期刊逐刊扫描。"
       ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-14",
+      "overall_status": "partial",
+      "brief_status": "12月10–14日集中补查；原独立检索记录保留，12月14日交接合并精选5篇、比赛2项、会议3项。",
+      "selected_paper_ids": [
+        "arxiv-2612-07308",
+        "doi-10-1111-fcp-70120",
+        "doi-10-1038-s41598-026-81453-6",
+        "doi-10-1016-j-dajour-2026-100751",
+        "doi-10-1038-s41586-026-11510-7"
+      ],
+      "conference_ids": [
+        "isicem2027-abstracts",
+        "sca2027-late-breaking",
+        "ijcai2027-ai-health"
+      ],
+      "sites": {
+        "status": "partial",
+        "revision": "82968a12-6d47-4bbf-82ee-22185eb3d441",
+        "verification": "早间独立检索已同步；本次集中补查未取得Sites维护接口，补入条目尚未写入或回读。",
+        "pending_items": [
+          "12月14日集中补查条目待对齐"
+        ]
+      },
+      "github": {
+        "status": "success",
+        "verification": "交接、research、opportunities、history均已回读核对；人工精读摘要未修改。",
+        "missing_paper_ids": [],
+        "missing_opportunity_ids": [],
+        "missing_history_dates": [],
+        "history_reconciliation": "历史索引重新合并后回读核对；此前并行提交冲突已记录。"
+      },
+      "frontend": {
+        "status": "not_checked"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-08",
+        "window_end": "2026-12-14",
+        "status": "partial",
+        "pending_items": [
+          "12月7日原简报全文仍待取得",
+          "12月10–14日集中补查待Sites同步；非逐日原始简报恢复",
+          "目标期刊完整逐刊扫描未完成"
+        ],
+        "completed_dates": [
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-14"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 1,
+        "github_new_papers": 1,
+        "modified_opportunities": 1,
+        "brief_merged_papers": 0,
+        "catchup_selected_papers": 5,
+        "catchup_new_github_papers": 1,
+        "catchup_new_github_opportunities": 1,
+        "catchup_history_dates": 5
+      },
+      "failures": [
+        "原始预印本页和动态摘要页直读未成功，核验限于原站索引摘要；未完成全部目标期刊逐刊扫描。",
+        "集中补查的Sites同步和公开前端回读未完成。"
+      ],
+      "competition_ids": [
+        "gi-ai4h-benchmarking2026-trackb",
+        "competition_df92d1669e"
+      ]
     }
-  ],
-  "competition_ids": [
-    "gi-ai4h-benchmarking2026-trackb",
-    "competition_df92d1669e"
   ]
 }

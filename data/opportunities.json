@@ -15,9 +15,9 @@
     "description": "GI-AI4H Benchmarking Challenge面向医疗AI模型开展隐私保护评测：临床数据保留在数据持有机构，模型开发者无需获得原始数据；挑战以评测而非模型训练为目标。医院、大学、卫生部门、研究机构和企业可作为模型开发者、数据托管方或评测方案提供者参与；WHO说明免费开放。EvalAI挑战页显示Track B于2026-11-01开放，Phase 1提交窗口于2026-12-18 23:59 UTC关闭。适合关注跨机构模型评估、联邦学习与数据不出域的团队。",
     "source_url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview",
     "status": "open",
-    "verifiedOn": "2026-12-14",
+    "verifiedOn": "2026-12-16",
     "verification_scope": "WHO GI-AI4H官方页面核实挑战定位、免费参与、参与角色与隐私保护评测方式；ITU AI for Good / EvalAI挑战页检索摘要核实Track B开放日及Phase 1截止时间；技术规范未全文读取。",
-    "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。",
+    "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。 官方平台总窗口结束为12月18日23:59:59 GMT；赛道规则仍标草案，请以具体阶段要求为准。",
     "needs_review": true,
     "sources": [
       {
@@ -33,8 +33,9 @@
       "2026-12-14"
     ],
     "brief_date_sources": {
-      "2026-12-14": "麻醉AI科研简报（12月10–14日补查）"
-    }
+      "2026-12-14": "麻醉AI科研简报"
+    },
+    "eventEndInstant": "2026-12-18T23:59:59Z"
   },
   {
     "id": "conference_95a23edf4a",
@@ -52,7 +53,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-11",
+    "verifiedOn": "2026-12-16",
     "sources": [
       {
         "label": "ESAIC官方摘要页",
@@ -110,14 +111,15 @@
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-15"
     ],
     "site_catalog_id": "ea2027",
     "provenance": [
       "麻醉AI科研简报"
     ],
     "openingVerifiedOn": "2026-11-01",
-    "verificationNote": "官方指南的摘要窗口已于北京时间2026年12月11日06:59结束；Innovation Showcase经同一投稿平台专栏提交，未见单独延长。",
+    "verificationNote": "官方指南的摘要窗口已于北京时间2026年12月11日06:59结束；Innovation Showcase经同一投稿平台专栏提交，未见单独延长。 ESAIC官网确认普通摘要12月10日关闭。",
     "verification_attempted_on": "2026-12-06",
     "verification_failure": null,
     "brief_date_sources": {
@@ -161,7 +163,8 @@
       "2026-12-06": "麻醉AI科研简报 ∪ 独立检索",
       "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
       "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
-      "2026-12-09": "麻醉AI科研简报 ∪ 独立核验"
+      "2026-12-09": "麻醉AI科研简报 ∪ 独立核验",
+      "2026-12-15": "麻醉AI科研简报"
     },
     "needs_review": false,
     "deadline_timezone": "Europe/Copenhagen",
@@ -409,7 +412,7 @@
     "topic": "医学AI / 虚拟患者 / 临床智能体 / 医学教育",
     "description": "主办方2026-11-24开赛公告确认：面向全球医生和医学生，报名及初赛为11月23日至12月15日14:00（北京时间），线上接诊AI患者，国内前15名和海外前5名进入拟于12月19日举行的决赛；个人一等奖10万元，并设机构奖励。",
     "source_url": "https://vicc.tairex.cn/",
-    "status": "open",
+    "status": "closed",
     "announcement_date": "2026-11-24",
     "region": "中国·线上",
     "format": "AI虚拟患者诊疗挑战；医生与医学生参赛",
@@ -423,10 +426,10 @@
         "url": "https://vicc.tairex.cn/"
       }
     ],
-    "verifiedOn": "2026-12-04",
+    "verifiedOn": "2026-12-16",
     "verification_attempted_on": "2026-12-04",
     "verification_failure": null,
-    "verificationNote": "2026-12-04核验主办方2026-11-24开赛公告：报名与初赛均至2026-12-15 14:00（北京时间），决赛拟于12月19日。",
+    "verificationNote": "2026-12-04核验主办方2026-11-24开赛公告：报名与初赛均至2026-12-15 14:00（北京时间），决赛拟于12月19日。 开赛公告所列报名和初赛已截止。",
     "verification_scope": "赛事主办方开赛公告与报名入口",
     "needs_review": false,
     "brief_dates": [
@@ -1689,7 +1692,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-11",
+    "verifiedOn": "2026-12-16",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1721,7 +1724,9 @@
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-15",
+      "2026-12-14"
     ],
     "site_catalog_id": "shic",
     "provenance": [],
@@ -1734,9 +1739,11 @@
       "2026-12-06": "麻醉AI科研简报 ∪ 独立检索",
       "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
       "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
-      "2026-12-09": "麻醉AI科研简报 ∪ 独立核验"
+      "2026-12-09": "麻醉AI科研简报 ∪ 独立核验",
+      "2026-12-15": "麻醉AI科研简报",
+      "2026-12-14": "麻醉AI科研简报"
     },
-    "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。",
+    "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。",
     "regional_deadlines": {
       "深圳": "2026-11-15",
       "安徽": "2026-12-04",
@@ -1816,7 +1823,7 @@
     ],
     "summary": "SCA 2027年会的Late-Breaking摘要窗口已开放；常规摘要征集已关闭。",
     "takeaway": "适合符合迟报资格的心血管麻醉研究，具体资格与截止时区以投稿系统为准。",
-    "verificationNote": "官方投稿系统直接读取确认时间；具体迟报研究资格及费用仍需核查。",
+    "verificationNote": "官方投稿系统直接读取确认时间；具体迟报研究资格及费用仍需核查。 官方投稿系统核实截止为1月29日23:59 EST。",
     "sources": [
       {
         "label": "SCA年会官方页面",
@@ -1827,20 +1834,20 @@
         "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
       }
     ],
-    "verifiedOn": "2026-12-14",
+    "verifiedOn": "2026-12-16",
     "site_catalog_id": "sca2027-late-breaking",
     "category": "conference",
     "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
     "description": "SCA 2027年会的Late-Breaking摘要窗口已开放；常规摘要征集已关闭。 适合符合迟报资格的心血管麻醉研究，具体资格与截止时区以投稿系统为准。",
     "announcement_date": null,
-    "deadline_timezone": "America/New_York",
+    "deadline_timezone": "EST (UTC-5)",
     "needs_review": false,
     "deadlineInstant": "2027-01-30T04:59:00Z",
     "brief_dates": [
       "2026-12-14"
     ],
     "brief_date_sources": {
-      "2026-12-14": "麻醉AI科研简报（12月10–14日补查）"
+      "2026-12-14": "麻醉AI科研简报"
     }
   },
   {
@@ -1857,14 +1864,14 @@
     "region": "比利时·布鲁塞尔",
     "event": "2027-03-09—2027-03-12",
     "format": "科学摘要／墙报",
-    "status": "open",
+    "status": "closed",
     "topics": [
       "重症",
       "急诊"
     ],
     "summary": "主办方投稿平台的索引公告显示延期至12月15日13:00 CET。",
     "takeaway": "原日程仍可检索到12月1日旧日期；以主办方投稿平台延期公告为准。",
-    "verificationNote": "官方摘要专页索引与首页索引均列延期至12月15日13:00 CET（北京时间20:00）；动态页面直读未复现，未验证实际提交。",
+    "verificationNote": "官方摘要专页索引与首页索引均列延期至12月15日13:00 CET（北京时间20:00）；动态页面直读未复现，未验证实际提交。 官网索引确认延期至12月15日13:00 CET，现已截止。",
     "sources": [
       {
         "label": "ISICEM主办方投稿平台",
@@ -1875,7 +1882,7 @@
         "url": "https://app.isicem.org/abstracts-and-posters/abstracts"
       }
     ],
-    "verifiedOn": "2026-12-14",
+    "verifiedOn": "2026-12-16",
     "site_catalog_id": "isicem2027-abstracts",
     "category": "conference",
     "source_url": "https://app.isicem.org/",
@@ -1883,10 +1890,12 @@
     "announcement_date": null,
     "needs_review": true,
     "brief_dates": [
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "brief_date_sources": {
-      "2026-12-14": "麻醉AI科研简报（12月10–14日补查）"
+      "2026-12-14": "麻醉AI科研简报",
+      "2026-12-15": "麻醉AI科研简报"
     }
   },
   {
@@ -1915,14 +1924,16 @@
       }
     ],
     "status": "open",
-    "verifiedOn": "2026-12-14",
-    "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。",
+    "verifiedOn": "2026-12-16",
+    "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。",
     "needs_review": false,
     "brief_dates": [
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "brief_date_sources": {
-      "2026-12-14": "麻醉AI科研简报（12月10–14日补查）"
+      "2026-12-14": "麻醉AI科研简报",
+      "2026-12-15": "麻醉AI科研简报"
     }
   }
 ]
