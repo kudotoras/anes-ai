@@ -220,6 +220,51 @@
     "ingested_date": "2026-12-16"
   },
   {
+    "id": "pubmed-43190932",
+    "pmid": "43190932",
+    "doi": "10.1007/s43390-026-01612-7",
+    "title": "AI-based prediction of patient-specific 3D postoperative spinal deformity parameters in adolescent idiopathic scoliosis.",
+    "title_zh": "",
+    "journal": "Spine deformity",
+    "date": "2026-12-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43190932/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16"
+  },
+  {
+    "id": "pubmed-43191690",
+    "pmid": "43191690",
+    "doi": "10.1080/17843286.2026.2777700",
+    "title": "Redefining sepsis biomarkers: from conventional to NETs-integrated multi-biomarker approach and a proposed EHR-Based clinical decision-support framework.",
+    "title_zh": "",
+    "journal": "Acta clinica Belgica",
+    "date": "2026-12-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191690/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16"
+  },
+  {
+    "id": "pubmed-43190840",
+    "pmid": "43190840",
+    "doi": "10.1007/s11701-026-04373-7",
+    "title": "Robotics and artificial intelligence in assisted surgery and rehabilitation: historical evolution, current applications, and future directions.",
+    "title_zh": "",
+    "journal": "Journal of robotic surgery",
+    "date": "2026-12-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43190840/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16"
+  },
+  {
     "id": "pubmed-43187372",
     "pmid": "43187372",
     "doi": "10.1016/j.medine.2026.502696",
@@ -365,6 +410,36 @@
     "topic": "自动题录",
     "study_type": "未人工精读",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43188379/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16"
+  },
+  {
+    "id": "pubmed-43191626",
+    "pmid": "43191626",
+    "doi": "10.1213/ANE.0000000000008501",
+    "title": "Large Language Models Across the Perioperative Anesthesia Workflow: A Benchmarking Study Using VitalDB.",
+    "title_zh": "",
+    "journal": "Anesthesia and analgesia",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191626/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16"
+  },
+  {
+    "id": "pubmed-43191598",
+    "pmid": "43191598",
+    "doi": "10.1213/ANE.0000000000008427",
+    "title": "Routine and Repetition Are the Curriculum: Artificial Intelligence and the Making of an Anesthesiologist.",
+    "title_zh": "",
+    "journal": "Anesthesia and analgesia",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191598/",
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-16"
@@ -554,6 +629,90 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-13"
+  },
+  {
+    "id": "pubmed-43173300",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16",
+    "pmid": "43173300",
+    "doi": "10.1007/s00464-026-13630-7",
+    "title": "The SMART-OR framework for implementing artificial intelligence visual decision support technologies in the operating room",
+    "title_zh": "SMART-OR：术中视觉 AI 决策支持实施框架",
+    "journal": "Surgical Endoscopy",
+    "date": "2026-12-11",
+    "dateKind": "在线发表",
+    "topic": "术中决策支持；人因工程",
+    "study_type": "定性实施研究",
+    "description": "20次工作人员访谈和两组患者焦点小组提示，直观设计、培训、适应性、持续支持和团队认同影响实施。未检验临床结局；需关注自动化偏倚。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43173300/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173300/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s00464-026-13630-7"
+      }
+    ],
+    "status": "PubMed 题录及摘要核验；未精读",
+    "verifiedOn": "2026-12-16",
+    "verification_scope": "PubMed 题录及摘要核验",
+    "needs_review": true,
+    "source_type": "麻醉AI科研简报",
+    "brief_dates": [
+      "2026-12-15"
+    ],
+    "brief_date_sources": {
+      "2026-12-15": "麻醉AI科研简报"
+    },
+    "selected": true,
+    "selection_dates": [
+      "2026-12-15"
+    ],
+    "selection_source": "麻醉AI科研简报"
+  },
+  {
+    "id": "pubmed-43172439",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16",
+    "pmid": "43172439",
+    "doi": "10.1016/j.accpm.2026.102022",
+    "title": "Esketamine versus Dexmedetomidine for Prevention of Postoperative Delirium after Noncardiac Surgery in Elderly Patients Admitted to the Anesthesia Intensive Care Unit: A Randomized Noninferiority Trial",
+    "title_zh": "老年非心脏手术患者术后谵妄预防：艾司氯胺酮与右美托咪定",
+    "journal": "Anaesthesia Critical Care & Pain Medicine",
+    "date": "2026-12-11",
+    "dateKind": "在线发表",
+    "topic": "术后谵妄；镇静",
+    "study_type": "随机非劣效试验（非AI）",
+    "description": "224例老年麻醉ICU患者中，谵妄率分别为13.4%与24.1%，达到预设非劣效标准；艾司氯胺酮组心动过速更多。限特定术后人群，可参考其结局设计，非AI干预证据。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43172439/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172439/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.accpm.2026.102022"
+      }
+    ],
+    "status": "PubMed 题录及摘要核验；未精读",
+    "verifiedOn": "2026-12-16",
+    "verification_scope": "PubMed 题录及摘要核验",
+    "needs_review": true,
+    "source_type": "麻醉AI科研简报",
+    "brief_dates": [
+      "2026-12-15"
+    ],
+    "brief_date_sources": {
+      "2026-12-15": "麻醉AI科研简报"
+    },
+    "selected": true,
+    "selection_dates": [
+      "2026-12-15"
+    ],
+    "selection_source": "麻醉AI科研简报"
   },
   {
     "id": "pubmed-43160759",
@@ -975,6 +1134,48 @@
     "ingested_date": "2026-12-16"
   },
   {
+    "id": "pubmed-43159751",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16",
+    "pmid": "43159751",
+    "doi": "10.1093/bjsopen/zrag190",
+    "title": "Clinically deployed artificial intelligence systems in minimally invasive and robot-assisted surgery: scoping review",
+    "title_zh": "微创与机器人手术中实际部署的 AI 系统",
+    "journal": "BJS Open",
+    "date": "2026-12-09",
+    "dateKind": "Oxford 在线发表；PubMed 卷期记录另列 11 月 3 日",
+    "topic": "临床部署；术中导航",
+    "study_type": "范围综述",
+    "description": "20项研究涉及15个系统，17项仍处早期，只有1项随机试验。人因与安全监测报告不足，部署不等于临床获益。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159751/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159751/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1093/bjsopen/zrag190"
+      }
+    ],
+    "status": "Oxford 出版商索引与 PubMed 摘要核验；未精读",
+    "verifiedOn": "2026-12-16",
+    "verification_scope": "Oxford 出版商索引与 PubMed 摘要核验",
+    "needs_review": true,
+    "source_type": "麻醉AI科研简报",
+    "brief_dates": [
+      "2026-12-15"
+    ],
+    "brief_date_sources": {
+      "2026-12-15": "麻醉AI科研简报"
+    },
+    "selected": true,
+    "selection_dates": [
+      "2026-12-15"
+    ],
+    "selection_source": "麻醉AI科研简报"
+  },
+  {
     "id": "pubmed-43153638",
     "pmid": "43153638",
     "doi": "10.2196/105230",
@@ -1223,6 +1424,42 @@
     "brief_date_sources": {
       "2026-12-14": "麻醉AI科研简报（12月10–14日补查）"
     }
+  },
+  {
+    "id": "pubmed-43153701",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-16",
+    "pmid": "43153701",
+    "doi": "10.1088/2057-1976/aecb7d",
+    "title": "DMPnet: drug-physiology fusion for BIS-referenced depth-of-anesthesia trajectory prediction",
+    "title_zh": "DMPnet：融合给药与生理信号预测 BIS 轨迹",
+    "journal": "Biomedical Physics & Engineering Express",
+    "date": "2026-12-08",
+    "dateKind": "在线发表",
+    "topic": "精准麻醉；BIS；丙泊酚；瑞芬太尼",
+    "study_type": "回顾性模型比较",
+    "description": "VitalDB 294例中，融合双药输注史、心率和肌电的模型RMSE为8.52，拟合PK/PD基线为11.38；肌电增益最大。预测目标为BIS，不能推断闭环给药安全性或患者获益。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153701/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153701/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1088/2057-1976/aecb7d"
+      }
+    ],
+    "status": "PubMed 题录及摘要核验；未精读",
+    "verifiedOn": "2026-12-16",
+    "verification_scope": "PubMed 题录及摘要核验",
+    "needs_review": true,
+    "source_type": "独立检索",
+    "selected": true,
+    "selection_dates": [
+      "2026-12-16"
+    ],
+    "selection_source": "独立检索精选；当日简报待生成/待对齐"
   },
   {
     "id": "pubmed-43147239",
@@ -18212,9 +18449,7 @@
     "archive": true,
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
-    "brief_dates": [
-      "2026-12-15"
-    ],
+    "brief_dates": [],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
     "verifiedOn": "2026-10-08",
@@ -24467,167 +24702,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-43173300",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-16",
-    "pmid": "43173300",
-    "doi": "10.1007/s00464-026-13630-7",
-    "title": "The SMART-OR framework for implementing artificial intelligence visual decision support technologies in the operating room",
-    "title_zh": "SMART-OR：术中视觉 AI 决策支持实施框架",
-    "journal": "Surgical Endoscopy",
-    "date": "2026-12-11",
-    "dateKind": "在线发表",
-    "topic": "术中决策支持；人因工程",
-    "study_type": "定性实施研究",
-    "description": "20次工作人员访谈和两组患者焦点小组提示，直观设计、培训、适应性、持续支持和团队认同影响实施。未检验临床结局；需关注自动化偏倚。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43173300/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43173300/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1007/s00464-026-13630-7"
-      }
-    ],
-    "status": "PubMed 题录及摘要核验；未精读",
-    "verifiedOn": "2026-12-16",
-    "verification_scope": "PubMed 题录及摘要核验",
-    "needs_review": true,
-    "source_type": "麻醉AI科研简报",
-    "brief_dates": [
-      "2026-12-15"
-    ],
-    "brief_date_sources": {
-      "2026-12-15": "麻醉AI科研简报"
-    },
-    "selected": true,
-    "selection_dates": [
-      "2026-12-15"
-    ],
-    "selection_source": "麻醉AI科研简报"
-  },
-  {
-    "id": "pubmed-43159751",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-16",
-    "pmid": "43159751",
-    "doi": "10.1093/bjsopen/zrag190",
-    "title": "Clinically deployed artificial intelligence systems in minimally invasive and robot-assisted surgery: scoping review",
-    "title_zh": "微创与机器人手术中实际部署的 AI 系统",
-    "journal": "BJS Open",
-    "date": "2026-12-09",
-    "dateKind": "Oxford 在线发表；PubMed 卷期记录另列 11 月 3 日",
-    "topic": "临床部署；术中导航",
-    "study_type": "范围综述",
-    "description": "20项研究涉及15个系统，17项仍处早期，只有1项随机试验。人因与安全监测报告不足，部署不等于临床获益。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159751/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43159751/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1093/bjsopen/zrag190"
-      }
-    ],
-    "status": "Oxford 出版商索引与 PubMed 摘要核验；未精读",
-    "verifiedOn": "2026-12-16",
-    "verification_scope": "Oxford 出版商索引与 PubMed 摘要核验",
-    "needs_review": true,
-    "source_type": "麻醉AI科研简报",
-    "brief_dates": [
-      "2026-12-15"
-    ],
-    "brief_date_sources": {
-      "2026-12-15": "麻醉AI科研简报"
-    },
-    "selected": true,
-    "selection_dates": [
-      "2026-12-15"
-    ],
-    "selection_source": "麻醉AI科研简报"
-  },
-  {
-    "id": "pubmed-43172439",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-16",
-    "pmid": "43172439",
-    "doi": "10.1016/j.accpm.2026.102022",
-    "title": "Esketamine versus Dexmedetomidine for Prevention of Postoperative Delirium after Noncardiac Surgery in Elderly Patients Admitted to the Anesthesia Intensive Care Unit: A Randomized Noninferiority Trial",
-    "title_zh": "老年非心脏手术患者术后谵妄预防：艾司氯胺酮与右美托咪定",
-    "journal": "Anaesthesia Critical Care & Pain Medicine",
-    "date": "2026-12-11",
-    "dateKind": "在线发表",
-    "topic": "术后谵妄；镇静",
-    "study_type": "随机非劣效试验（非AI）",
-    "description": "224例老年麻醉ICU患者中，谵妄率分别为13.4%与24.1%，达到预设非劣效标准；艾司氯胺酮组心动过速更多。限特定术后人群，可参考其结局设计，非AI干预证据。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43172439/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43172439/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.accpm.2026.102022"
-      }
-    ],
-    "status": "PubMed 题录及摘要核验；未精读",
-    "verifiedOn": "2026-12-16",
-    "verification_scope": "PubMed 题录及摘要核验",
-    "needs_review": true,
-    "source_type": "麻醉AI科研简报",
-    "brief_dates": [
-      "2026-12-15"
-    ],
-    "brief_date_sources": {
-      "2026-12-15": "麻醉AI科研简报"
-    },
-    "selected": true,
-    "selection_dates": [
-      "2026-12-15"
-    ],
-    "selection_source": "麻醉AI科研简报"
-  },
-  {
-    "id": "pubmed-43153701",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-16",
-    "pmid": "43153701",
-    "doi": "10.1088/2057-1976/aecb7d",
-    "title": "DMPnet: drug-physiology fusion for BIS-referenced depth-of-anesthesia trajectory prediction",
-    "title_zh": "DMPnet：融合给药与生理信号预测 BIS 轨迹",
-    "journal": "Biomedical Physics & Engineering Express",
-    "date": "2026-12-08",
-    "dateKind": "在线发表",
-    "topic": "精准麻醉；BIS；丙泊酚；瑞芬太尼",
-    "study_type": "回顾性模型比较",
-    "description": "VitalDB 294例中，融合双药输注史、心率和肌电的模型RMSE为8.52，拟合PK/PD基线为11.38；肌电增益最大。预测目标为BIS，不能推断闭环给药安全性或患者获益。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153701/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43153701/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1088/2057-1976/aecb7d"
-      }
-    ],
-    "status": "PubMed 题录及摘要核验；未精读",
-    "verifiedOn": "2026-12-16",
-    "verification_scope": "PubMed 题录及摘要核验",
-    "needs_review": true,
-    "source_type": "独立检索",
-    "selected": true,
-    "selection_dates": [
-      "2026-12-16"
-    ],
-    "selection_source": "独立检索精选；当日简报待生成/待对齐"
   }
 ]
