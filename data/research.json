@@ -160,6 +160,21 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43196579",
+    "pmid": "43196579",
+    "doi": "10.1093/ehjacc/zuag153",
+    "title": "Artificial Intelligence in the Cardiac ICU: A Brave New World.",
+    "title_zh": "",
+    "journal": "European heart journal. Acute cardiovascular care",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43196579/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
+  },
+  {
     "id": "pubmed-43188900",
     "pmid": "43188900",
     "doi": "10.4097/kja.26762",
@@ -534,6 +549,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-16"
+  },
+  {
+    "id": "pubmed-43195372",
+    "pmid": "43195372",
+    "doi": "10.1002/pdi3.70082",
+    "title": "Artificial Intelligence-Driven and Human-Based Assessments of Infant Positioning in Neonatal Care: An Agreement Study.",
+    "title_zh": "",
+    "journal": "Pediatric discovery",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195372/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
   },
   {
     "id": "pubmed-43181050",
@@ -2500,6 +2530,21 @@
     "ingested_date": "2026-12-13"
   },
   {
+    "id": "pubmed-43195182",
+    "pmid": "43195182",
+    "doi": "10.1017/ash.2026.10978",
+    "title": "Artificial intelligence for early sepsis detection in adults: a systematic review of opportunities for clinical decision support and antimicrobial stewardship and the case for responsible use.",
+    "title_zh": "",
+    "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195182/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
+  },
+  {
     "id": "pubmed-43083744",
     "pmid": "43083744",
     "doi": "10.1097/CCE.0000000000001506",
@@ -2902,6 +2947,67 @@
     "ingested_date": "2026-12-13"
   },
   {
+    "id": "pubmed-43148248",
+    "origin": "独立检索",
+    "ingested_date": "2026-12-17",
+    "title": "A modular digital twin framework integrating respiratory mechanics and gas exchange: physiological assessment under limited clinical data in mechanically ventilated patients",
+    "title_zh": "机械通气患者呼吸力学与气体交换的模块化数字孪生",
+    "doi": "10.1016/j.cmpb.2026.109739",
+    "pmid": "43148248",
+    "journal": "Computer Methods and Programs in Biomedicine",
+    "date": "2026-12-01",
+    "dateKind": "在线发表",
+    "topic": "机械通气；数字孪生",
+    "study_type": "建模及生理一致性评估",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43148248/",
+    "status": "摘要已核验，待全文精读",
+    "description": "减少输入时，模型仍能反映生理变化趋势，但绝对值发生偏移；呼出气测量可进一步约束肺泡通气估计。未评估临床部署及工作流效果。",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "verifiedOn": "2026-12-17",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148248/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.cmpb.2026.109739"
+      }
+    ],
+    "source_type": "独立检索"
+  },
+  {
+    "id": "pubmed-43195094",
+    "pmid": "43195094",
+    "doi": "10.3389/fsurg.2026.1961057",
+    "title": "Development and clinical validation of a machine learning model for predicting surgical site infection after spine surgery based on the MIMIC-IV database.",
+    "title_zh": "",
+    "journal": "Frontiers in surgery",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195094/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
+  },
+  {
+    "id": "pubmed-43195409",
+    "pmid": "43195409",
+    "doi": "10.3389/fmed.2026.1950497",
+    "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025-2026).",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195409/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
+  },
+  {
     "id": "pubmed-42969324",
     "pmid": "42969324",
     "doi": "10.1002/rcs.70247",
@@ -3130,6 +3236,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-16"
+  },
+  {
+    "id": "pubmed-43196759",
+    "pmid": "43196759",
+    "doi": "",
+    "title": "A Four-Phase Emergency Operations Model for Sustained Underground Hospital Management During Prolonged Missile Attacks.",
+    "title_zh": "",
+    "journal": "The Israel Medical Association journal : IMAJ",
+    "date": "2026-12",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43196759/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
   },
   {
     "id": "pubmed-43113748",
@@ -18587,9 +18708,7 @@
     "archive": true,
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
-    "brief_dates": [
-      "2026-12-15"
-    ],
+    "brief_dates": [],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
     "verifiedOn": "2026-10-08",
@@ -19864,8 +19983,7 @@
     "archive_id": "paper_a174cee42f5c",
     "archive_review_required": true,
     "brief_dates": [
-      "2026-09-24",
-      "2026-12-16"
+      "2026-09-24"
     ],
     "brief_date_sources": {
       "2026-12-16": "简报摘要线索，原文待补"
@@ -23931,6 +24049,42 @@
     "ingested_date": "2026-11-13"
   },
   {
+    "id": "doi-10-1038-s44360-025-00048-z",
+    "origin": "简报摘要线索与独立核验",
+    "ingested_date": "2026-12-17",
+    "title": "A scoping review of silent trials for medical artificial intelligence",
+    "title_zh": "医疗AI静默试验范围综述",
+    "doi": "10.1038/s44360-025-00048-z",
+    "journal": "Nature Health",
+    "date": "2026-02-16",
+    "dateKind": "在线发表",
+    "topic": "临床AI验证；静默试验",
+    "study_type": "范围综述",
+    "source_url": "https://www.nature.com/articles/s44360-025-00048-z",
+    "status": "摘要已核验，待全文精读",
+    "description": "整理在目标临床场景中前瞻运行模型、但不改变照护流程的评估方法，指出实施规范仍不统一。静默测试无法直接估计临床干预获益。",
+    "verification_scope": "出版商页面索引及摘要，未精读全文",
+    "verifiedOn": "2026-12-17",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://www.nature.com/articles/s44360-025-00048-z"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s44360-025-00048-z"
+      }
+    ],
+    "source_type": "简报摘要线索与独立核验",
+    "brief_dates": [
+      "2026-12-16"
+    ],
+    "brief_date_sources": {
+      "2026-12-16": "简报摘要线索，原文待补"
+    }
+  },
+  {
     "id": "pubmed-42932504",
     "pmid": "42932504",
     "doi": "10.1056/AIpc2501270",
@@ -23944,6 +24098,37 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-10-27"
+  },
+  {
+    "id": "pubmed-41650286",
+    "origin": "独立检索",
+    "ingested_date": "2026-12-17",
+    "title": "Enhancing Anesthetic Depth Assessment via Unsupervised Machine Learning in Processed Electroencephalography Analysis: Novel Methodological Study",
+    "title_zh": "无监督聚类评估麻醉深度的连续变化",
+    "doi": "10.2196/77830",
+    "pmid": "41650286",
+    "journal": "JMIR Medical Informatics",
+    "date": "2026-02-06",
+    "dateKind": "在线发表",
+    "topic": "精准麻醉；EEG；麻醉深度",
+    "study_type": "方法学研究",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41650286/",
+    "status": "摘要已核验，待全文精读",
+    "description": "处理脑电聚类得到三种状态，隶属度可描述状态间过渡，变化与患者状态指数和频谱趋势一致。未验证基于该模型调整给药的获益。",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "verifiedOn": "2026-12-17",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41650286/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.2196/77830"
+      }
+    ],
+    "source_type": "独立检索"
   },
   {
     "id": "pubmed-41649906",
@@ -24891,103 +25076,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-43148248",
-    "origin": "独立检索",
-    "ingested_date": "2026-12-17",
-    "title": "A modular digital twin framework integrating respiratory mechanics and gas exchange: physiological assessment under limited clinical data in mechanically ventilated patients",
-    "title_zh": "机械通气患者呼吸力学与气体交换的模块化数字孪生",
-    "doi": "10.1016/j.cmpb.2026.109739",
-    "pmid": "43148248",
-    "journal": "Computer Methods and Programs in Biomedicine",
-    "date": "2026-12-01",
-    "dateKind": "在线发表",
-    "topic": "机械通气；数字孪生",
-    "study_type": "建模及生理一致性评估",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43148248/",
-    "status": "摘要已核验，待全文精读",
-    "description": "减少输入时，模型仍能反映生理变化趋势，但绝对值发生偏移；呼出气测量可进一步约束肺泡通气估计。未评估临床部署及工作流效果。",
-    "verification_scope": "PubMed题录及摘要，未精读全文",
-    "verifiedOn": "2026-12-17",
-    "needs_review": true,
-    "sources": [
-      {
-        "label": "原始来源",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43148248/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.cmpb.2026.109739"
-      }
-    ],
-    "source_type": "独立检索"
-  },
-  {
-    "id": "pubmed-41650286",
-    "origin": "独立检索",
-    "ingested_date": "2026-12-17",
-    "title": "Enhancing Anesthetic Depth Assessment via Unsupervised Machine Learning in Processed Electroencephalography Analysis: Novel Methodological Study",
-    "title_zh": "无监督聚类评估麻醉深度的连续变化",
-    "doi": "10.2196/77830",
-    "pmid": "41650286",
-    "journal": "JMIR Medical Informatics",
-    "date": "2026-02-06",
-    "dateKind": "在线发表",
-    "topic": "精准麻醉；EEG；麻醉深度",
-    "study_type": "方法学研究",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41650286/",
-    "status": "摘要已核验，待全文精读",
-    "description": "处理脑电聚类得到三种状态，隶属度可描述状态间过渡，变化与患者状态指数和频谱趋势一致。未验证基于该模型调整给药的获益。",
-    "verification_scope": "PubMed题录及摘要，未精读全文",
-    "verifiedOn": "2026-12-17",
-    "needs_review": true,
-    "sources": [
-      {
-        "label": "原始来源",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41650286/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.2196/77830"
-      }
-    ],
-    "source_type": "独立检索"
-  },
-  {
-    "id": "doi-10-1038-s44360-025-00048-z",
-    "origin": "简报摘要线索与独立核验",
-    "ingested_date": "2026-12-17",
-    "title": "A scoping review of silent trials for medical artificial intelligence",
-    "title_zh": "医疗AI静默试验范围综述",
-    "doi": "10.1038/s44360-025-00048-z",
-    "journal": "Nature Health",
-    "date": "2026-02-16",
-    "dateKind": "在线发表",
-    "topic": "临床AI验证；静默试验",
-    "study_type": "范围综述",
-    "source_url": "https://www.nature.com/articles/s44360-025-00048-z",
-    "status": "摘要已核验，待全文精读",
-    "description": "整理在目标临床场景中前瞻运行模型、但不改变照护流程的评估方法，指出实施规范仍不统一。静默测试无法直接估计临床干预获益。",
-    "verification_scope": "出版商页面索引及摘要，未精读全文",
-    "verifiedOn": "2026-12-17",
-    "needs_review": true,
-    "sources": [
-      {
-        "label": "原始来源",
-        "url": "https://www.nature.com/articles/s44360-025-00048-z"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1038/s44360-025-00048-z"
-      }
-    ],
-    "source_type": "简报摘要线索与独立核验",
-    "brief_dates": [
-      "2026-12-16"
-    ],
-    "brief_date_sources": {
-      "2026-12-16": "简报摘要线索，原文待补"
-    }
   }
 ]

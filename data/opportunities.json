@@ -354,6 +354,40 @@
     "verification_scope": "SCA官方会议页与摘要提交平台"
   },
   {
+    "id": "miccai2027-papers",
+    "title": "MICCAI 2027 · 医学图像计算与计算机辅助干预论文征集",
+    "organizer": "MICCAI Society",
+    "date": "2026-12-01",
+    "opensOn": "2027-01-04",
+    "status": "upcoming",
+    "deadline": "2027-02-25",
+    "deadlineInstant": "2027-02-26T07:59:00Z",
+    "deadline_timezone": "America/Los_Angeles",
+    "abstractDeadlineInstant": "2027-02-12T07:59:00Z",
+    "deadlineLabel": "摘要登记及审稿人注册2月11日、全文2月25日，均为2027年太平洋时间23:59（北京次日15:59）",
+    "region": "新西兰·奥克兰",
+    "format": "会议全文论文",
+    "sources": [
+      {
+        "label": "学会征稿公告",
+        "url": "https://miccai.org/2026/12/01/call-for-papers-for-miccai-2027/"
+      }
+    ],
+    "verifiedOn": "2026-12-17",
+    "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
+    "needs_review": false,
+    "category": "conference",
+    "description": "征集医学影像与计算机辅助干预研究，包括影像与非影像数据融合、多模态分析及床旁影像。",
+    "topic": "医学影像；计算机辅助干预；多模态AI",
+    "source_url": "https://miccai.org/2026/12/01/call-for-papers-for-miccai-2027/",
+    "brief_dates": [
+      "2026-12-17"
+    ],
+    "brief_date_sources": {
+      "2026-12-17": "麻醉AI科研简报"
+    }
+  },
+  {
     "id": "esicm-project-endorsement2026-call2",
     "title": "ESICM Research Second Call for Project Endorsement Applications",
     "category": "conference",
@@ -1941,40 +1975,6 @@
       "2026-12-14": "麻醉AI科研简报",
       "2026-12-15": "麻醉AI科研简报",
       "2026-12-16": "简报摘要线索，原文待补",
-      "2026-12-17": "麻醉AI科研简报"
-    }
-  },
-  {
-    "id": "miccai2027-papers",
-    "title": "MICCAI 2027 · 医学图像计算与计算机辅助干预论文征集",
-    "organizer": "MICCAI Society",
-    "date": "2026-12-01",
-    "opensOn": "2027-01-04",
-    "status": "upcoming",
-    "deadline": "2027-02-25",
-    "deadlineInstant": "2027-02-26T07:59:00Z",
-    "deadline_timezone": "America/Los_Angeles",
-    "abstractDeadlineInstant": "2027-02-12T07:59:00Z",
-    "deadlineLabel": "摘要登记及审稿人注册2月11日、全文2月25日，均为2027年太平洋时间23:59（北京次日15:59）",
-    "region": "新西兰·奥克兰",
-    "format": "会议全文论文",
-    "sources": [
-      {
-        "label": "学会征稿公告",
-        "url": "https://miccai.org/2026/12/01/call-for-papers-for-miccai-2027/"
-      }
-    ],
-    "verifiedOn": "2026-12-17",
-    "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
-    "needs_review": false,
-    "category": "conference",
-    "description": "征集医学影像与计算机辅助干预研究，包括影像与非影像数据融合、多模态分析及床旁影像。",
-    "topic": "医学影像；计算机辅助干预；多模态AI",
-    "source_url": "https://miccai.org/2026/12/01/call-for-papers-for-miccai-2027/",
-    "brief_dates": [
-      "2026-12-17"
-    ],
-    "brief_date_sources": {
       "2026-12-17": "麻醉AI科研简报"
     }
   }
