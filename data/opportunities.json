@@ -5,19 +5,19 @@
     "organizer": "ITU / WHO / WIPO Global Initiative on AI for Health；CAICT与清华大学协作",
     "journal": "GI-AI4H / ITU AI for Good",
     "date": "2026-12-18",
-    "deadline": "2026-12-18T23:59:00Z",
-    "deadlineInstant": "2026-12-18T23:59:00Z",
+    "deadline": "2026-12-18T23:59:59Z",
+    "deadlineInstant": "2026-12-18T23:59:59Z",
     "deadline_timezone": "UTC",
-    "deadlineLabel": "Phase 1提交截止：2026-12-18 23:59 UTC（北京时间12月19日07:59）",
+    "deadlineLabel": "平台总窗口至2026-12-18 23:59:59 GMT（北京时间12月19日07:59:59），分赛道要求待核",
     "category": "competition",
     "topic": "医疗AI基准评测 / 隐私保护 / 联邦评估",
     "format": "全球医疗AI模型隐私保护基准评测挑战（Track B）",
     "description": "GI-AI4H Benchmarking Challenge面向医疗AI模型开展隐私保护评测：临床数据保留在数据持有机构，模型开发者无需获得原始数据；挑战以评测而非模型训练为目标。医院、大学、卫生部门、研究机构和企业可作为模型开发者、数据托管方或评测方案提供者参与；WHO说明免费开放。EvalAI挑战页显示Track B于2026-11-01开放，Phase 1提交窗口于2026-12-18 23:59 UTC关闭。适合关注跨机构模型评估、联邦学习与数据不出域的团队。",
     "source_url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview",
     "status": "open",
-    "verifiedOn": "2026-12-16",
+    "verifiedOn": "2026-12-17",
     "verification_scope": "WHO GI-AI4H官方页面核实挑战定位、免费参与、参与角色与隐私保护评测方式；ITU AI for Good / EvalAI挑战页检索摘要核实Track B开放日及Phase 1截止时间；技术规范未全文读取。",
-    "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。 官方平台总窗口结束为12月18日23:59:59 GMT；赛道规则仍标草案，请以具体阶段要求为准。",
+    "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。 官方平台总窗口结束为12月18日23:59:59 GMT；赛道规则仍标草案，请以具体阶段要求为准。 官方平台索引显示总窗口至12月18日23:59:59 GMT，赛道细则仍需确认。",
     "needs_review": true,
     "sources": [
       {
@@ -1359,8 +1359,8 @@
         "url": "https://www.holdings.cas.cn/tzgg2015/202609/t20260916_8283567.html"
       }
     ],
-    "verifiedOn": "2026-11-02",
-    "verificationNote": "2026-11-02 北京科委公告起点赛全年征集，独立于已截止企业领域赛。",
+    "verifiedOn": "2026-12-17",
+    "verificationNote": "2026-11-02 北京科委公告起点赛全年征集，独立于已截止企业领域赛。 北京市科委公告明确起点赛全年常态征集，无统一截止。",
     "site_catalog_id": "competition-zgc-qidian-2026",
     "brief_dates": [
       "2026-10-31",
@@ -1692,7 +1692,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-16",
+    "verifiedOn": "2026-12-17",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1725,8 +1725,9 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
+      "2026-12-14",
       "2026-12-15",
-      "2026-12-14"
+      "2026-12-17"
     ],
     "site_catalog_id": "shic",
     "provenance": [],
@@ -1741,9 +1742,10 @@
       "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
       "2026-12-09": "麻醉AI科研简报 ∪ 独立核验",
       "2026-12-15": "麻醉AI科研简报",
-      "2026-12-14": "麻醉AI科研简报"
+      "2026-12-14": "麻醉AI科研简报",
+      "2026-12-17": "麻醉AI科研简报"
     },
-    "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。",
+    "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。 官网索引确认第九届赛事，未确认北京赛区截止。",
     "regional_deadlines": {
       "深圳": "2026-11-15",
       "安徽": "2026-12-04",
@@ -1823,7 +1825,7 @@
     ],
     "summary": "SCA 2027年会的Late-Breaking摘要窗口已开放；常规摘要征集已关闭。",
     "takeaway": "适合符合迟报资格的心血管麻醉研究，具体资格与截止时区以投稿系统为准。",
-    "verificationNote": "官方投稿系统直接读取确认时间；具体迟报研究资格及费用仍需核查。 官方投稿系统核实截止为1月29日23:59 EST。",
+    "verificationNote": "官方投稿系统直接读取确认时间；具体迟报研究资格及费用仍需核查。 官方投稿系统核实截止为1月29日23:59 EST。 官方系统确认迟报摘要截止1月29日23:59 EST。",
     "sources": [
       {
         "label": "SCA年会官方页面",
@@ -1834,7 +1836,7 @@
         "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
       }
     ],
-    "verifiedOn": "2026-12-16",
+    "verifiedOn": "2026-12-17",
     "site_catalog_id": "sca2027-late-breaking",
     "category": "conference",
     "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
@@ -1844,10 +1846,12 @@
     "needs_review": false,
     "deadlineInstant": "2027-01-30T04:59:00Z",
     "brief_dates": [
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-16"
     ],
     "brief_date_sources": {
-      "2026-12-14": "麻醉AI科研简报"
+      "2026-12-14": "麻醉AI科研简报",
+      "2026-12-16": "简报摘要线索，原文待补"
     }
   },
   {
@@ -1924,16 +1928,54 @@
       }
     ],
     "status": "open",
-    "verifiedOn": "2026-12-16",
-    "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。",
+    "verifiedOn": "2026-12-17",
+    "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
     "needs_review": false,
     "brief_dates": [
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
     ],
     "brief_date_sources": {
       "2026-12-14": "麻醉AI科研简报",
-      "2026-12-15": "麻醉AI科研简报"
+      "2026-12-15": "麻醉AI科研简报",
+      "2026-12-16": "简报摘要线索，原文待补",
+      "2026-12-17": "麻醉AI科研简报"
+    }
+  },
+  {
+    "id": "miccai2027-papers",
+    "title": "MICCAI 2027 · 医学图像计算与计算机辅助干预论文征集",
+    "organizer": "MICCAI Society",
+    "date": "2026-12-01",
+    "opensOn": "2027-01-04",
+    "status": "upcoming",
+    "deadline": "2027-02-25",
+    "deadlineInstant": "2027-02-26T07:59:00Z",
+    "deadline_timezone": "America/Los_Angeles",
+    "abstractDeadlineInstant": "2027-02-12T07:59:00Z",
+    "deadlineLabel": "摘要登记及审稿人注册2月11日、全文2月25日，均为2027年太平洋时间23:59（北京次日15:59）",
+    "region": "新西兰·奥克兰",
+    "format": "会议全文论文",
+    "sources": [
+      {
+        "label": "学会征稿公告",
+        "url": "https://miccai.org/2026/12/01/call-for-papers-for-miccai-2027/"
+      }
+    ],
+    "verifiedOn": "2026-12-17",
+    "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
+    "needs_review": false,
+    "category": "conference",
+    "description": "征集医学影像与计算机辅助干预研究，包括影像与非影像数据融合、多模态分析及床旁影像。",
+    "topic": "医学影像；计算机辅助干预；多模态AI",
+    "source_url": "https://miccai.org/2026/12/01/call-for-papers-for-miccai-2027/",
+    "brief_dates": [
+      "2026-12-17"
+    ],
+    "brief_date_sources": {
+      "2026-12-17": "麻醉AI科研简报"
     }
   }
 ]

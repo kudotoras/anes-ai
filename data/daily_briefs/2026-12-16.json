@@ -116,7 +116,172 @@
       "eventEndInstant": "2026-12-18T23:59:59Z"
     }
   ],
-  "conferences": [],
-  "referenced_papers": [],
-  "selection_note": "仅2篇符合精选条件；当日简报待生成/待对齐。"
+  "conferences": [
+    {
+      "id": "ijcai2027-ai-health",
+      "title": "IJCAI 2027 · AI and Health Special Track",
+      "organizer": "IJCAI",
+      "category": "conference",
+      "topic": "临床智能体；联邦学习；医学时序；多模态AI",
+      "date": null,
+      "event": "2027-08-07—13 京都；08-15—17 中国横琴卫星活动",
+      "deadline": "2027-01-11T23:59:00-12:00",
+      "deadlineInstant": "2027-01-12T11:59:00Z",
+      "deadline_timezone": "AoE (UTC-12)",
+      "deadlineLabel": "2027年1月11日23:59 AoE（北京时间1月12日19:59）",
+      "format": "正式论文，正文7页及参考文献2页",
+      "description": "AI and Health专题征集具有方法学创新的临床决策、智能体、联邦学习及生理时序等研究。录用收入会议论文集。每篇100美元投稿费，符合Primary Paper Initiative者免除。该专题不直接接收Demo。",
+      "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
+      "sources": [
+        {
+          "label": "官方专题征稿",
+          "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/"
+        },
+        {
+          "label": "投稿入口",
+          "url": "https://chairingtool.com/conferences/ijcai27/ai-and-health?role=author"
+        }
+      ],
+      "status": "open",
+      "verifiedOn": "2026-12-17",
+      "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
+      "needs_review": false,
+      "brief_dates": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "brief_date_sources": {
+        "2026-12-14": "麻醉AI科研简报",
+        "2026-12-15": "麻醉AI科研简报",
+        "2026-12-16": "简报摘要线索，原文待补",
+        "2026-12-17": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "sca2027-late-breaking",
+      "section": "conferences",
+      "opportunity_type": "conference_poster",
+      "title": "SCA 2027 心血管麻醉年会 · Late-Breaking Abstracts",
+      "organizer": "Society of Cardiovascular Anesthesiologists",
+      "date": null,
+      "opensOn": "2026-12-10",
+      "deadline": "2027-01-29T23:59:00-05:00",
+      "deadlineLabel": "2027年1月29日23:59 EST（北京时间1月30日12:59）",
+      "region": "美国·拉斯维加斯",
+      "event": "2027-04-08—2027-04-11",
+      "format": "Late-Breaking 摘要",
+      "status": "open",
+      "topics": [
+        "心血管麻醉",
+        "围术期",
+        "重症"
+      ],
+      "summary": "SCA 2027年会的Late-Breaking摘要窗口已开放；常规摘要征集已关闭。",
+      "takeaway": "适合符合迟报资格的心血管麻醉研究，具体资格与截止时区以投稿系统为准。",
+      "verificationNote": "官方投稿系统直接读取确认时间；具体迟报研究资格及费用仍需核查。 官方投稿系统核实截止为1月29日23:59 EST。 官方系统确认迟报摘要截止1月29日23:59 EST。",
+      "sources": [
+        {
+          "label": "SCA年会官方页面",
+          "url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/"
+        },
+        {
+          "label": "官方投稿系统",
+          "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
+        }
+      ],
+      "verifiedOn": "2026-12-17",
+      "site_catalog_id": "sca2027-late-breaking",
+      "category": "conference",
+      "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
+      "description": "SCA 2027年会的Late-Breaking摘要窗口已开放；常规摘要征集已关闭。 适合符合迟报资格的心血管麻醉研究，具体资格与截止时区以投稿系统为准。",
+      "announcement_date": null,
+      "deadline_timezone": "EST (UTC-5)",
+      "needs_review": false,
+      "deadlineInstant": "2027-01-30T04:59:00Z",
+      "brief_dates": [
+        "2026-12-14",
+        "2026-12-16"
+      ],
+      "brief_date_sources": {
+        "2026-12-14": "麻醉AI科研简报",
+        "2026-12-16": "简报摘要线索，原文待补"
+      }
+    }
+  ],
+  "referenced_papers": [
+    {
+      "id": "doi-10-1038-s44360-025-00048-z",
+      "origin": "简报摘要线索与独立核验",
+      "ingested_date": "2026-12-17",
+      "title": "A scoping review of silent trials for medical artificial intelligence",
+      "title_zh": "医疗AI静默试验范围综述",
+      "doi": "10.1038/s44360-025-00048-z",
+      "journal": "Nature Health",
+      "date": "2026-02-16",
+      "dateKind": "在线发表",
+      "topic": "临床AI验证；静默试验",
+      "study_type": "范围综述",
+      "source_url": "https://www.nature.com/articles/s44360-025-00048-z",
+      "status": "摘要已核验，待全文精读",
+      "description": "整理在目标临床场景中前瞻运行模型、但不改变照护流程的评估方法，指出实施规范仍不统一。静默测试无法直接估计临床干预获益。",
+      "verification_scope": "出版商页面索引及摘要，未精读全文",
+      "verifiedOn": "2026-12-17",
+      "needs_review": true,
+      "sources": [
+        {
+          "label": "原始来源",
+          "url": "https://www.nature.com/articles/s44360-025-00048-z"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1038/s44360-025-00048-z"
+        }
+      ],
+      "source_type": "简报摘要线索与独立核验",
+      "brief_dates": [
+        "2026-12-16"
+      ],
+      "brief_date_sources": {
+        "2026-12-16": "简报摘要线索，原文待补"
+      },
+      "selected": false
+    },
+    {
+      "id": "paper_a174cee42f5c",
+      "title": "A five-phase evaluation framework for diagnostic and predictive medical artificial intelligence",
+      "title_zh": "",
+      "journal": "npj Digital Medicine",
+      "date": "2026-09-03",
+      "doi": "10.1038/s41746-026-03155-7",
+      "topic": "临床部署、监管与人机协作",
+      "categories": [
+        "临床部署、监管与人机协作"
+      ],
+      "study_type": "历史文献",
+      "description": "早期9月简报提及预测/诊断AI五阶段评价框架。",
+      "source_url": "https://www.nature.com/articles/s41746-026-03155-7",
+      "lookup_url": "https://www.nature.com/articles/s41746-026-03155-7",
+      "link_kind": "original",
+      "status": "历史简报归档·待人工复核",
+      "origin": "历史简报归档",
+      "archive": true,
+      "archive_id": "paper_a174cee42f5c",
+      "archive_review_required": true,
+      "brief_dates": [
+        "2026-09-24",
+        "2026-12-16"
+      ],
+      "brief_date_sources": {
+        "2026-12-16": "简报摘要线索，原文待补"
+      },
+      "verification_scope": "PubMed题录及摘要，未精读全文",
+      "verifiedOn": "2026-12-17",
+      "needs_review": true,
+      "selected": false
+    }
+  ],
+  "selection_note": "仅2篇符合精选条件；当日简报待生成/待对齐。",
+  "brief_recovery": "仅恢复简报摘要所列方法学及会议线索，原文待补；保留独立检索精选。"
 }

@@ -1,79 +1,63 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-16",
+  "brief_date": "2026-12-17",
   "overall_status": "partial",
-  "brief_status": "独立检索精选2篇；当日简报待生成/待对齐",
-  "selected_paper_ids": [
-    "pubmed-43153701",
-    "pubmed-43180947"
+  "brief_status": "12月17日完整简报新增精选0篇，ORacle仅回顾；独立检索仅补完整库。",
+  "selected_paper_ids": [],
+  "referenced_paper_ids": [
+    "doi-10-1038-s41551-026-01847-9"
   ],
   "competition_ids": [
-    "gi-ai4h-benchmarking2026-trackb"
+    "competition_df92d1669e"
   ],
-  "conference_ids": [],
+  "conference_ids": [
+    "miccai2027-papers",
+    "ijcai2027-ai-health"
+  ],
   "sites": {
     "status": "success",
-    "revision": "261873ed-a1d0-4155-9d71-4cf071a87d72",
-    "verification": "194篇、31项机会；全部变更字段及旧ID回读通过"
+    "revision": "d63b7145-c130-4b4e-947a-ac7781ea5e25",
+    "verification": "199篇文献、32项机会；12项变更逐字段及旧ID回读通过。"
   },
   "github": {
-    "status": "success",
-    "readback_commit": "33d74b1b792b80eb5ddd6db10a97d8a7384c8665",
-    "data_commit": "f83d24468e8f81cdc7adf1178889ed26581c9cd3",
-    "verification": "已回读6份数据；自动刷新另增5篇，恢复历史索引后回读1289篇、48个历史日期。"
-  },
-  "frontend": {
     "status": "partial",
-    "verification": "两入口同指GitHub Pages，公开数据1289篇、42项机会，15/16日交接分别3/2篇；公开历史索引45期，未含恢复的3期。",
     "pending_items": [
-      "自动导入会重建历史索引并覆盖legacy-7简报日期，后续复查。"
+      "待回读"
     ]
   },
+  "frontend": {
+    "status": "partial"
+  },
   "brief_catchup": {
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-16",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-17",
     "status": "partial",
+    "completed_dates": [
+      "2026-12-15",
+      "2026-12-17"
+    ],
     "pending_items": [
-      "12月7日全文缺失",
-      "12月10–14日仅集中补查，未取得逐日原文",
-      "12月16日简报待对齐"
+      "12月16日仅获摘要，补入两篇方法学线索与两项会议引用，全文待补。",
+      "12月10–14日为集中补查；12月7日全文仍缺。"
     ],
-    "merged_dates": [
-      "2026-12-14",
-      "2026-12-15"
-    ],
-    "paper_ids": [
-      "pubmed-43173300",
-      "pubmed-43159751",
-      "pubmed-43172439"
-    ],
-    "referenced_ids": [
-      "pubmed-43161117",
-      "pubmed-43161440",
-      "legacy-7",
-      "doi-10-1038-s41551-026-01847-9"
-    ],
-    "opportunity_ids": [
-      "competition_df92d1669e",
-      "isicem2027-abstracts",
-      "conference_95a23edf4a",
-      "ijcai2027-ai-health"
+    "partial_reference_ids": [
+      "doi-10-1038-s44360-025-00048-z",
+      "paper_a174cee42f5c"
     ]
   },
   "counts": {
-    "site_new_papers": 9,
-    "site_modified_papers": 6,
+    "site_new_papers": 5,
+    "site_modified_papers": 1,
     "site_new_opportunities": 1,
-    "site_modified_opportunities": 6,
-    "github_new_papers": 4,
-    "github_modified_papers": 6,
-    "github_modified_opportunities": 7,
-    "github_auto_new": 5
+    "site_modified_opportunities": 5,
+    "github_new_papers": 3,
+    "github_modified_papers": 4,
+    "github_new_opportunities": 1,
+    "github_modified_opportunities": 5
   },
   "failures": [
-    "期刊分组检索未逐刊确认；部分PubMed、出版商及动态征集页面限索引核验",
-    "中关村起点赛具体截止待复核",
-    "公开历史索引及旧文简报标记待对齐"
+    "分组检索未逐刊确认，部分PubMed原页无法直接读取；VitalDB大模型基准、胸腔镜决策支持及肾脏重症数字孪生暂保留自动题录。",
+    "智慧医疗北京赛区截止及GI-AI4H分轨细则待核。"
   ],
   "previous_syncs": [
     {
@@ -991,6 +975,84 @@
       "competition_ids": [
         "gi-ai4h-benchmarking2026-trackb",
         "competition_df92d1669e"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-16",
+      "overall_status": "partial",
+      "brief_status": "独立检索精选2篇；当日简报待生成/待对齐",
+      "selected_paper_ids": [
+        "pubmed-43153701",
+        "pubmed-43180947"
+      ],
+      "competition_ids": [
+        "gi-ai4h-benchmarking2026-trackb"
+      ],
+      "conference_ids": [],
+      "sites": {
+        "status": "success",
+        "revision": "261873ed-a1d0-4155-9d71-4cf071a87d72",
+        "verification": "194篇、31项机会；全部变更字段及旧ID回读通过"
+      },
+      "github": {
+        "status": "success",
+        "readback_commit": "33d74b1b792b80eb5ddd6db10a97d8a7384c8665",
+        "data_commit": "f83d24468e8f81cdc7adf1178889ed26581c9cd3",
+        "verification": "已回读6份数据；自动刷新另增5篇，恢复历史索引后回读1289篇、48个历史日期。"
+      },
+      "frontend": {
+        "status": "partial",
+        "verification": "两入口同指GitHub Pages，公开数据1289篇、42项机会，15/16日交接分别3/2篇；公开历史索引45期，未含恢复的3期。",
+        "pending_items": [
+          "自动导入会重建历史索引并覆盖legacy-7简报日期，后续复查。"
+        ]
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-10",
+        "window_end": "2026-12-16",
+        "status": "partial",
+        "pending_items": [
+          "12月7日全文缺失",
+          "12月10–14日仅集中补查，未取得逐日原文",
+          "12月16日简报待对齐"
+        ],
+        "merged_dates": [
+          "2026-12-14",
+          "2026-12-15"
+        ],
+        "paper_ids": [
+          "pubmed-43173300",
+          "pubmed-43159751",
+          "pubmed-43172439"
+        ],
+        "referenced_ids": [
+          "pubmed-43161117",
+          "pubmed-43161440",
+          "legacy-7",
+          "doi-10-1038-s41551-026-01847-9"
+        ],
+        "opportunity_ids": [
+          "competition_df92d1669e",
+          "isicem2027-abstracts",
+          "conference_95a23edf4a",
+          "ijcai2027-ai-health"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 9,
+        "site_modified_papers": 6,
+        "site_new_opportunities": 1,
+        "site_modified_opportunities": 6,
+        "github_new_papers": 4,
+        "github_modified_papers": 6,
+        "github_modified_opportunities": 7,
+        "github_auto_new": 5
+      },
+      "failures": [
+        "期刊分组检索未逐刊确认；部分PubMed、出版商及动态征集页面限索引核验",
+        "中关村起点赛具体截止待复核",
+        "公开历史索引及旧文简报标记待对齐"
       ]
     }
   ]
