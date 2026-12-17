@@ -175,6 +175,36 @@
     "ingested_date": "2026-12-17"
   },
   {
+    "id": "pubmed-43198021",
+    "pmid": "43198021",
+    "doi": "10.2196/98203",
+    "title": "Predicting High Symptom Burden at Discharge After Esophagectomy Using Interpretable Machine Learning: Multicenter Development and Internal-External Validation Study.",
+    "title_zh": "",
+    "journal": "JMIR medical informatics",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198021/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
+  },
+  {
+    "id": "pubmed-43197189",
+    "pmid": "43197189",
+    "doi": "10.1007/s00106-026-01842-1",
+    "title": "[Precision in head and neck oncology-from molecular diagnostics to multimodal therapy].",
+    "title_zh": "",
+    "journal": "HNO",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43197189/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
+  },
+  {
     "id": "pubmed-43188900",
     "pmid": "43188900",
     "doi": "10.4097/kja.26762",
@@ -3003,6 +3033,21 @@
     "topic": "自动题录",
     "study_type": "未人工精读",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195409/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-17"
+  },
+  {
+    "id": "pubmed-43197440",
+    "pmid": "43197440",
+    "doi": "10.1001/jamanetworkopen.2026.49524",
+    "title": "Automated Insulin Delivery Systems in Pregnant Women With Type 1 Diabetes: A Meta-Analysis.",
+    "title_zh": "",
+    "journal": "JAMA network open",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43197440/",
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-17"
@@ -18708,9 +18753,7 @@
     "archive": true,
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
-    "brief_dates": [
-      "2026-12-15"
-    ],
+    "brief_dates": [],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
     "verifiedOn": "2026-10-08",
@@ -19985,8 +20028,7 @@
     "archive_id": "paper_a174cee42f5c",
     "archive_review_required": true,
     "brief_dates": [
-      "2026-09-24",
-      "2026-12-16"
+      "2026-09-24"
     ],
     "brief_date_sources": {
       "2026-12-16": "简报摘要线索，原文待补"
