@@ -20,13 +20,17 @@
     "verification": "199篇文献、32项机会；12项变更逐字段及旧ID回读通过。"
   },
   "github": {
-    "status": "partial",
-    "pending_items": [
-      "待回读"
-    ]
+    "status": "success",
+    "readback_commit": "30d9db33aa3b2886a8426162fb575530f5efdfd8",
+    "data_commit": "9f534a1c67ae3921a486b763e017e714b99347a9",
+    "verification": "6份文件回读通过。自动导入后恢复4期历史索引和2个简报日期字段，回读1309篇、43项、49期。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "partial",
+    "verification": "两入口同指公开主站，已核验1309篇、43项及17日零新增精选交接。公开历史索引仍为45期。",
+    "pending_items": [
+      "12月14–17日索引、两条旧文简报日期及最终台账待前台刷新。"
+    ]
   },
   "brief_catchup": {
     "window_start": "2026-12-11",
@@ -53,7 +57,8 @@
     "github_new_papers": 3,
     "github_modified_papers": 4,
     "github_new_opportunities": 1,
-    "github_modified_opportunities": 5
+    "github_modified_opportunities": 5,
+    "github_auto_new": 6
   },
   "failures": [
     "分组检索未逐刊确认，部分PubMed原页无法直接读取；VitalDB大模型基准、胸腔镜决策支持及肾脏重症数字孪生暂保留自动题录。",
