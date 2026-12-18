@@ -19283,9 +19283,7 @@
     "archive": true,
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
-    "brief_dates": [
-      "2026-12-15"
-    ],
+    "brief_dates": [],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
     "verifiedOn": "2026-10-08",
@@ -20575,8 +20573,7 @@
     "archive_id": "paper_a174cee42f5c",
     "archive_review_required": true,
     "brief_dates": [
-      "2026-09-24",
-      "2026-12-16"
+      "2026-09-24"
     ],
     "brief_date_sources": {
       "2026-12-16": "简报摘要线索，原文待补"
