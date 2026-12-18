@@ -2,20 +2,23 @@
   "schema_version": 1,
   "brief_date": "2026-12-18",
   "overall_status": "partial",
-  "brief_status": "独立检索精选；当日简报待生成/待对齐",
+  "brief_status": "12月18日完整简报：2篇观点文章，另保留3篇独立检索记录。",
   "selected_paper_ids": [
-    "pubmed-43191626",
-    "pubmed-43150694",
-    "pubmed-43195182"
+    "doi-10-1038-s41746-026-03480-x",
+    "pubmed-43173130"
   ],
   "competition_ids": [
     "gi-ai4h-benchmarking2026-trackb"
   ],
-  "conference_ids": [],
+  "conference_ids": [
+    "cas2027-abstracts",
+    "iars2027-late-breaking",
+    "wcpm2027-posters"
+  ],
   "sites": {
     "status": "success",
-    "revision": "acd2f7cf-a7a3-4d6c-9d44-cc490aa29f94",
-    "verification": "206篇、32项，7篇新增及6项复核均与回读一致，旧ID齐全。"
+    "revision": "fa14bb55-1500-4fd6-90a9-7eb7b24377c2",
+    "verification": "208篇、35项；两批次均已逐条回读。"
   },
   "github": {
     "status": "partial",
@@ -32,21 +35,24 @@
     "status": "partial",
     "completed_dates": [
       "2026-12-15",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "pending_items": [
-      "12月18日简报待生成/待对齐",
       "12月16日已合并可恢复线索，仍缺全文。",
       "12月10–14日为集中补查；12月7日全文仍缺。"
     ]
   },
   "counts": {
-    "site_new_papers": 7,
+    "site_new_papers": 9,
+    "site_new_opportunities": 3,
     "site_modified_opportunities": 6,
-    "github_new_papers": 3,
+    "github_new_papers": 5,
     "github_modified_papers": 6,
+    "github_new_opportunities": 3,
     "github_modified_opportunities": 6,
-    "brief_new_papers": 0
+    "github_auto_new": 21,
+    "brief_new_papers": 2
   },
   "failures": [
     "首次期刊检查列表被拒，限定到已核实期刊后重试成功；分组检索未覆盖逐刊核查。",

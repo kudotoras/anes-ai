@@ -1,8 +1,236 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-18",
-  "source": "独立检索精选；当日简报待生成/待对齐",
+  "source": "麻醉AI科研简报",
   "papers": [
+    {
+      "id": "doi-10-1038-s41746-026-03480-x",
+      "doi": "10.1038/s41746-026-03480-x",
+      "title": "Understanding medical AI by point of entry into care",
+      "title_zh": "按医疗AI进入诊疗流程的环节设计评价",
+      "journal": "npj Digital Medicine",
+      "date": "2026-12-10",
+      "dateKind": "在线发表",
+      "topic": "医疗AI；工作流；人机协作",
+      "study_type": "评论",
+      "source_url": "https://www.nature.com/articles/s41746-026-03480-x",
+      "status": "已核验·出版商题录及公开内容，未精读全文",
+      "description": "作者按谁接收输出、输出怎样影响照护路径来区分AI应用，提出据此确定参与者、证据和监督要求。属于概念框架，没有患者队列或临床效果比较。",
+      "verification_scope": "出版商题录及公开内容，未精读全文",
+      "verifiedOn": "2026-12-18",
+      "needs_review": false,
+      "sources": [
+        {
+          "label": "原始来源",
+          "url": "https://www.nature.com/articles/s41746-026-03480-x"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1038/s41746-026-03480-x"
+        }
+      ],
+      "source_type": "麻醉AI科研简报",
+      "selected": true,
+      "selection_dates": [
+        "2026-12-18"
+      ],
+      "selection_source": "麻醉AI科研简报",
+      "ingested_date": "2026-12-18",
+      "site_catalog_id": "doi-10-1038-s41746-026-03480-x",
+      "brief_dates": [
+        "2026-12-18"
+      ],
+      "brief_date_sources": {
+        "2026-12-18": "麻醉AI科研简报"
+      },
+      "full_text_review_pending": true
+    },
+    {
+      "id": "pubmed-43173130",
+      "doi": "10.1016/j.bja.2026.09.042",
+      "pmid": "43173130",
+      "title": "Beyond pressure and flow: the potential role of EEG monitoring in perioperative haemodynamic management",
+      "title_zh": "脑电监测在围术期血流动力学管理中的潜在作用",
+      "journal": "British Journal of Anaesthesia",
+      "date": "2026-12-11",
+      "dateKind": "在线发表",
+      "topic": "精准麻醉；EEG；血流动力学",
+      "study_type": "读者来信",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43173130/",
+      "status": "已核验·PubMed题录、文章类型及关键词，无摘要，未精读全文",
+      "description": "来信讨论血压与血流之外脑电监测的潜在价值，涉及脑灌注、自主调节与多模态监测。仅有题录及关键词，不能据此将脑电指标当作脑灌注替代终点。",
+      "verification_scope": "PubMed题录、文章类型及关键词，无摘要，未精读全文",
+      "verifiedOn": "2026-12-18",
+      "needs_review": false,
+      "sources": [
+        {
+          "label": "原始来源",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173130/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.bja.2026.09.042"
+        }
+      ],
+      "source_type": "麻醉AI科研简报",
+      "selected": true,
+      "selection_dates": [
+        "2026-12-18"
+      ],
+      "selection_source": "麻醉AI科研简报",
+      "ingested_date": "2026-12-18",
+      "site_catalog_id": "pubmed-43173130",
+      "brief_dates": [
+        "2026-12-18"
+      ],
+      "brief_date_sources": {
+        "2026-12-18": "麻醉AI科研简报"
+      },
+      "full_text_review_pending": true
+    }
+  ],
+  "competitions": [
+    {
+      "id": "gi-ai4h-benchmarking2026-trackb",
+      "title": "GI-AI4H Benchmarking Challenge · Track B / Phase 1",
+      "organizer": "ITU / WHO / WIPO Global Initiative on AI for Health；CAICT与清华大学协作",
+      "journal": "GI-AI4H / ITU AI for Good",
+      "date": "2026-12-18",
+      "deadline": "2026-12-18T23:59:59Z",
+      "deadlineInstant": "2026-12-18T23:59:59Z",
+      "deadline_timezone": "UTC",
+      "deadlineLabel": "平台总窗口至2026-12-18 23:59:59 GMT（北京时间12月19日07:59:59），分赛道要求待核",
+      "category": "competition",
+      "topic": "医疗AI基准评测 / 隐私保护 / 联邦评估",
+      "format": "全球医疗AI模型隐私保护基准评测挑战（Track B）",
+      "description": "GI-AI4H Benchmarking Challenge面向医疗AI模型开展隐私保护评测：临床数据保留在数据持有机构，模型开发者无需获得原始数据；挑战以评测而非模型训练为目标。医院、大学、卫生部门、研究机构和企业可作为模型开发者、数据托管方或评测方案提供者参与；WHO说明免费开放。EvalAI挑战页显示Track B于2026-11-01开放，Phase 1提交窗口于2026-12-18 23:59 UTC关闭。适合关注跨机构模型评估、联邦学习与数据不出域的团队。",
+      "source_url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview",
+      "status": "open",
+      "verifiedOn": "2026-12-18",
+      "verification_scope": "WHO GI-AI4H官方页面核实挑战定位、免费参与、参与角色与隐私保护评测方式；ITU AI for Good / EvalAI挑战页检索摘要核实Track B开放日及Phase 1截止时间；技术规范未全文读取。",
+      "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。 官方平台总窗口结束为12月18日23:59:59 GMT；赛道规则仍标草案，请以具体阶段要求为准。 官方平台索引显示总窗口至12月18日23:59:59 GMT，赛道细则仍需确认。",
+      "needs_review": true,
+      "sources": [
+        {
+          "label": "WHO GI-AI4H官方挑战说明（免费参与、数据隐私保护、参与角色）",
+          "url": "https://www.who.int/news-room/events/detail/2026/09/16/default-calendar/third-meeting-of-the-global-initiative-on-ai-for-health"
+        },
+        {
+          "label": "ITU AI for Good / EvalAI GI-AI4H Benchmarking Challenge（Track B与Phase 1日期）",
+          "url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview"
+        }
+      ],
+      "brief_dates": [
+        "2026-12-14",
+        "2026-12-18"
+      ],
+      "brief_date_sources": {
+        "2026-12-14": "麻醉AI科研简报",
+        "2026-12-18": "麻醉AI科研简报"
+      },
+      "eventEndInstant": "2026-12-18T23:59:59Z"
+    }
+  ],
+  "conferences": [
+    {
+      "id": "cas2027-abstracts",
+      "title": "CAS 2027 · 年会摘要及墙报",
+      "organizer": "Canadian Anesthesiologists’ Society",
+      "date": null,
+      "deadline": "2027-01-18",
+      "deadlineLabel": "首轮2026-12-20，普通轮2027-01-18，任选一轮；时刻和时区未明示",
+      "region": "加拿大",
+      "format": "摘要、病例、技术展位",
+      "status": "open",
+      "deadline_timezone": null,
+      "earlyDeadline": "2026-12-20",
+      "sources": [
+        {
+          "label": "官方征稿",
+          "url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts"
+        }
+      ],
+      "verifiedOn": "2026-12-18",
+      "verificationNote": "主办方核验：首轮2026-12-20，普通轮2027-01-18，任选一轮；时刻和时区未明示",
+      "needs_review": true,
+      "category": "conference",
+      "topic": "麻醉；围术期",
+      "description": "投稿免费，接受非会员；摘要录用者须注册并现场展示。首轮便于提前获知结果；普通轮仍可投稿。",
+      "source_url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts",
+      "brief_dates": [
+        "2026-12-18"
+      ],
+      "brief_date_sources": {
+        "2026-12-18": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "iars2027-late-breaking",
+      "title": "IARS & SOCCA 2027 · Late-Breaking 摘要",
+      "organizer": "IARS & SOCCA",
+      "date": null,
+      "deadline": "2027-01-19",
+      "deadlineLabel": "2027-01-19，时刻和时区未明示",
+      "region": "美国·芝加哥",
+      "format": "现场墙报",
+      "status": "open",
+      "deadline_timezone": null,
+      "event": "2027-04-30—05-02",
+      "sources": [
+        {
+          "label": "官方征稿",
+          "url": "https://meetings.iars.org/abstracts/submissions/"
+        }
+      ],
+      "verifiedOn": "2026-12-18",
+      "verificationNote": "主办方核验：2027-01-19，时刻和时区未明示",
+      "needs_review": true,
+      "category": "conference",
+      "topic": "麻醉；围术期",
+      "description": "须说明高影响力新数据为何在常规截止前尚不完整或未知；不接收疑难病例。仅限现场墙报，不能作为普通摘要延期。",
+      "source_url": "https://meetings.iars.org/abstracts/submissions/",
+      "brief_dates": [
+        "2026-12-18"
+      ],
+      "brief_date_sources": {
+        "2026-12-18": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "wcpm2027-posters",
+      "title": "首届世界围术期医学大会 · 墙报摘要",
+      "organizer": "S.C.A.R.E. / ASA",
+      "date": "2026-12-14",
+      "deadline": "2027-02-15",
+      "deadlineLabel": "2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
+      "region": "哥伦比亚·卡利",
+      "format": "墙报",
+      "status": "open",
+      "deadline_timezone": "America/Bogota",
+      "deadlineInstant": "2027-02-16T04:59:00Z",
+      "sources": [
+        {
+          "label": "官方征稿",
+          "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
+        }
+      ],
+      "verifiedOn": "2026-12-18",
+      "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
+      "needs_review": false,
+      "category": "conference",
+      "topic": "麻醉；围术期",
+      "description": "征集围术期研究摘要，会议于2027年8月26日至28日举行。注意展示作者的后续注册要求。",
+      "source_url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html",
+      "brief_dates": [
+        "2026-12-18"
+      ],
+      "brief_date_sources": {
+        "2026-12-18": "麻醉AI科研简报"
+      }
+    }
+  ],
+  "selection_note": "本期2篇观点文章；独立检索另存完整库。",
+  "independent_papers": [
     {
       "id": "pubmed-43191626",
       "pmid": "43191626",
@@ -116,46 +344,50 @@
       "selection_source": "独立检索精选；当日简报待生成/待对齐"
     }
   ],
-  "competitions": [
+  "referenced_conferences": [
     {
-      "id": "gi-ai4h-benchmarking2026-trackb",
-      "title": "GI-AI4H Benchmarking Challenge · Track B / Phase 1",
-      "organizer": "ITU / WHO / WIPO Global Initiative on AI for Health；CAICT与清华大学协作",
-      "journal": "GI-AI4H / ITU AI for Good",
-      "date": "2026-12-18",
-      "deadline": "2026-12-18T23:59:59Z",
-      "deadlineInstant": "2026-12-18T23:59:59Z",
-      "deadline_timezone": "UTC",
-      "deadlineLabel": "平台总窗口至2026-12-18 23:59:59 GMT（北京时间12月19日07:59:59），分赛道要求待核",
-      "category": "competition",
-      "topic": "医疗AI基准评测 / 隐私保护 / 联邦评估",
-      "format": "全球医疗AI模型隐私保护基准评测挑战（Track B）",
-      "description": "GI-AI4H Benchmarking Challenge面向医疗AI模型开展隐私保护评测：临床数据保留在数据持有机构，模型开发者无需获得原始数据；挑战以评测而非模型训练为目标。医院、大学、卫生部门、研究机构和企业可作为模型开发者、数据托管方或评测方案提供者参与；WHO说明免费开放。EvalAI挑战页显示Track B于2026-11-01开放，Phase 1提交窗口于2026-12-18 23:59 UTC关闭。适合关注跨机构模型评估、联邦学习与数据不出域的团队。",
-      "source_url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview",
-      "status": "open",
-      "verifiedOn": "2026-12-18",
-      "verification_scope": "WHO GI-AI4H官方页面核实挑战定位、免费参与、参与角色与隐私保护评测方式；ITU AI for Good / EvalAI挑战页检索摘要核实Track B开放日及Phase 1截止时间；技术规范未全文读取。",
-      "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。 官方平台总窗口结束为12月18日23:59:59 GMT；赛道规则仍标草案，请以具体阶段要求为准。 官方平台索引显示总窗口至12月18日23:59:59 GMT，赛道细则仍需确认。",
-      "needs_review": true,
+      "id": "ijcai2027-ai-health",
+      "title": "IJCAI 2027 · AI and Health Special Track",
+      "organizer": "IJCAI",
+      "category": "conference",
+      "topic": "临床智能体；联邦学习；医学时序；多模态AI",
+      "date": null,
+      "event": "2027-08-07—13 京都；08-15—17 中国横琴卫星活动",
+      "deadline": "2027-01-11T23:59:00-12:00",
+      "deadlineInstant": "2027-01-12T11:59:00Z",
+      "deadline_timezone": "AoE (UTC-12)",
+      "deadlineLabel": "2027年1月11日23:59 AoE（北京时间1月12日19:59）",
+      "format": "正式论文，正文7页及参考文献2页",
+      "description": "AI and Health专题征集具有方法学创新的临床决策、智能体、联邦学习及生理时序等研究。录用收入会议论文集。每篇100美元投稿费，符合Primary Paper Initiative者免除。该专题不直接接收Demo。",
+      "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
       "sources": [
         {
-          "label": "WHO GI-AI4H官方挑战说明（免费参与、数据隐私保护、参与角色）",
-          "url": "https://www.who.int/news-room/events/detail/2026/09/16/default-calendar/third-meeting-of-the-global-initiative-on-ai-for-health"
+          "label": "官方专题征稿",
+          "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/"
         },
         {
-          "label": "ITU AI for Good / EvalAI GI-AI4H Benchmarking Challenge（Track B与Phase 1日期）",
-          "url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview"
+          "label": "投稿入口",
+          "url": "https://chairingtool.com/conferences/ijcai27/ai-and-health?role=author"
         }
       ],
+      "status": "open",
+      "verifiedOn": "2026-12-18",
+      "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
+      "needs_review": false,
       "brief_dates": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "brief_date_sources": {
-        "2026-12-14": "麻醉AI科研简报"
-      },
-      "eventEndInstant": "2026-12-18T23:59:59Z"
+        "2026-12-14": "麻醉AI科研简报",
+        "2026-12-15": "麻醉AI科研简报",
+        "2026-12-16": "简报摘要线索，原文待补",
+        "2026-12-17": "麻醉AI科研简报",
+        "2026-12-18": "麻醉AI科研简报"
+      }
     }
-  ],
-  "conferences": [],
-  "selection_note": "独立检索精选；当日简报待生成/待对齐"
+  ]
 }
