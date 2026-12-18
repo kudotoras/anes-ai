@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "brief_date": "2026-12-18",
+  "source": "独立检索精选；当日简报待生成/待对齐",
+  "papers": [
+    {
+      "id": "pubmed-43191626",
+      "pmid": "43191626",
+      "doi": "10.1213/ANE.0000000000008501",
+      "title": "Large Language Models Across the Perioperative Anesthesia Workflow: A Benchmarking Study Using VitalDB.",
+      "title_zh": "VitalDB围术期麻醉工作流中的大语言模型基准评估",
+      "journal": "Anesthesia & Analgesia",
+      "date": "2026-12-14",
+      "topic": "术前评估；术中报警；临床工作流",
+      "study_type": "回顾性基准研究",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191626/",
+      "status": "摘要已核验·未精读",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-16",
+      "dateKind": "在线发表",
+      "description": "4个模型在150例术前病例中准确复现ASA分级的比例为55.3%至66.0%；在34例全麻患者的681个报警片段中，对临床相关性的判断与规则标签一致性较低（κ 0.11至0.24）。规则标签并非独立临床裁决，术中样本小。",
+      "verification_scope": "Crossref出版商题录及摘要；PubMed直读失败，未精读全文",
+      "verifiedOn": "2026-12-18",
+      "needs_review": true,
+      "sources": [
+        {
+          "label": "原始来源",
+          "url": "https://www.ovid.com/10.1213/ANE.0000000000008501"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1213/ane.0000000000008501"
+        },
+        {
+          "label": "Crossref出版商记录",
+          "url": "https://api.crossref.org/works/10.1213/ane.0000000000008501"
+        }
+      ],
+      "source_type": "独立检索",
+      "selected": true,
+      "selection_dates": [
+        "2026-12-18"
+      ],
+      "selection_source": "独立检索精选；当日简报待生成/待对齐"
+    },
+    {
+      "id": "pubmed-43150694",
+      "origin": "独立检索",
+      "ingested_date": "2026-12-18",
+      "title": "Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial",
+      "title_zh": "瑞马唑仑与丙泊酚麻醉下脑电频谱差异",
+      "doi": "10.4097/kja.26191",
+      "pmid": "43150694",
+      "journal": "Korean Journal of Anesthesiology",
+      "date": "2026-12-08",
+      "dateKind": "在线发表",
+      "topic": "精准麻醉；EEG；瑞芬太尼",
+      "study_type": "单中心随机试验（非AI）",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150694/",
+      "status": "摘要已核验·未精读",
+      "description": "77名腹腔镜胆囊切除患者中，瑞马唑仑组与丙泊酚组SEF95分别为17.2与12.7 Hz。药物差异可能影响脑电指标跨药物泛化；频谱亚型仅为探索性结果。",
+      "verification_scope": "PubMed题录及摘要，未精读全文",
+      "verifiedOn": "2026-12-18",
+      "needs_review": true,
+      "sources": [
+        {
+          "label": "原始来源",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43150694/"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.4097/kja.26191"
+        }
+      ],
+      "source_type": "独立检索",
+      "selected": true,
+      "selection_dates": [
+        "2026-12-18"
+      ],
+      "selection_source": "独立检索精选；当日简报待生成/待对齐"
+    },
+    {
+      "id": "pubmed-43195182",
+      "pmid": "43195182",
+      "doi": "10.1017/ash.2026.10978",
+      "title": "Artificial intelligence for early sepsis detection in adults: a systematic review of opportunities for clinical decision support and antimicrobial stewardship and the case for responsible use.",
+      "title_zh": "成人脓毒症AI早期识别及抗菌药物管理证据",
+      "journal": "Antimicrobial Stewardship & Healthcare Epidemiology",
+      "date": "2026-12-02",
+      "topic": "脓毒症；外部验证",
+      "study_type": "系统综述",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195182/",
+      "status": "摘要已核验·未精读",
+      "origin": "PubMed",
+      "ingested_date": "2026-12-17",
+      "dateKind": "在线发表",
+      "description": "17项研究中仅3项使用独立数据集。提前预警模型内部AUROC为0.91至0.96，独立数据集降至0.61至0.85。12项研究偏倚风险高，抗菌药物使用是否改善仍不确定。",
+      "verification_scope": "出版商页面索引与摘要，未精读全文",
+      "verifiedOn": "2026-12-18",
+      "needs_review": true,
+      "sources": [
+        {
+          "label": "原始来源",
+          "url": "https://www.cambridge.org/core/journals/antimicrobial-stewardship-and-healthcare-epidemiology/article/artificial-intelligence-for-early-sepsis-detection-in-adults-a-systematic-review-of-opportunities-for-clinical-decision-support-and-antimicrobial-stewardship-and-the-case-for-responsible-use/45D519BFE4031DAB3DEA1D95D2280AF0"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1017/ash.2026.10978"
+        }
+      ],
+      "source_type": "独立检索",
+      "selected": true,
+      "selection_dates": [
+        "2026-12-18"
+      ],
+      "selection_source": "独立检索精选；当日简报待生成/待对齐"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "gi-ai4h-benchmarking2026-trackb",
+      "title": "GI-AI4H Benchmarking Challenge · Track B / Phase 1",
+      "organizer": "ITU / WHO / WIPO Global Initiative on AI for Health；CAICT与清华大学协作",
+      "journal": "GI-AI4H / ITU AI for Good",
+      "date": "2026-12-18",
+      "deadline": "2026-12-18T23:59:59Z",
+      "deadlineInstant": "2026-12-18T23:59:59Z",
+      "deadline_timezone": "UTC",
+      "deadlineLabel": "平台总窗口至2026-12-18 23:59:59 GMT（北京时间12月19日07:59:59），分赛道要求待核",
+      "category": "competition",
+      "topic": "医疗AI基准评测 / 隐私保护 / 联邦评估",
+      "format": "全球医疗AI模型隐私保护基准评测挑战（Track B）",
+      "description": "GI-AI4H Benchmarking Challenge面向医疗AI模型开展隐私保护评测：临床数据保留在数据持有机构，模型开发者无需获得原始数据；挑战以评测而非模型训练为目标。医院、大学、卫生部门、研究机构和企业可作为模型开发者、数据托管方或评测方案提供者参与；WHO说明免费开放。EvalAI挑战页显示Track B于2026-11-01开放，Phase 1提交窗口于2026-12-18 23:59 UTC关闭。适合关注跨机构模型评估、联邦学习与数据不出域的团队。",
+      "source_url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview",
+      "status": "open",
+      "verifiedOn": "2026-12-18",
+      "verification_scope": "WHO GI-AI4H官方页面核实挑战定位、免费参与、参与角色与隐私保护评测方式；ITU AI for Good / EvalAI挑战页检索摘要核实Track B开放日及Phase 1截止时间；技术规范未全文读取。",
+      "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。 官方平台总窗口结束为12月18日23:59:59 GMT；赛道规则仍标草案，请以具体阶段要求为准。 官方平台索引显示总窗口至12月18日23:59:59 GMT，赛道细则仍需确认。",
+      "needs_review": true,
+      "sources": [
+        {
+          "label": "WHO GI-AI4H官方挑战说明（免费参与、数据隐私保护、参与角色）",
+          "url": "https://www.who.int/news-room/events/detail/2026/09/16/default-calendar/third-meeting-of-the-global-initiative-on-ai-for-health"
+        },
+        {
+          "label": "ITU AI for Good / EvalAI GI-AI4H Benchmarking Challenge（Track B与Phase 1日期）",
+          "url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview"
+        }
+      ],
+      "brief_dates": [
+        "2026-12-14"
+      ],
+      "brief_date_sources": {
+        "2026-12-14": "麻醉AI科研简报"
+      },
+      "eventEndInstant": "2026-12-18T23:59:59Z"
+    }
+  ],
+  "conferences": [],
+  "selection_note": "独立检索精选；当日简报待生成/待对齐"
+}

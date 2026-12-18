@@ -540,15 +540,40 @@
     "pmid": "43191626",
     "doi": "10.1213/ANE.0000000000008501",
     "title": "Large Language Models Across the Perioperative Anesthesia Workflow: A Benchmarking Study Using VitalDB.",
-    "title_zh": "",
-    "journal": "Anesthesia and analgesia",
+    "title_zh": "VitalDB围术期麻醉工作流中的大语言模型基准评估",
+    "journal": "Anesthesia & Analgesia",
     "date": "2026-12-14",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "术前评估；术中报警；临床工作流",
+    "study_type": "回顾性基准研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191626/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-16"
+    "ingested_date": "2026-12-16",
+    "dateKind": "在线发表",
+    "description": "4个模型在150例术前病例中准确复现ASA分级的比例为55.3%至66.0%；在34例全麻患者的681个报警片段中，对临床相关性的判断与规则标签一致性较低（κ 0.11至0.24）。规则标签并非独立临床裁决，术中样本小。",
+    "verification_scope": "Crossref出版商题录及摘要；PubMed直读失败，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://www.ovid.com/10.1213/ANE.0000000000008501"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1213/ane.0000000000008501"
+      },
+      {
+        "label": "Crossref出版商记录",
+        "url": "https://api.crossref.org/works/10.1213/ane.0000000000008501"
+      }
+    ],
+    "source_type": "独立检索",
+    "selected": true,
+    "selection_dates": [
+      "2026-12-18"
+    ],
+    "selection_source": "独立检索精选；当日简报待生成/待对齐"
   },
   {
     "id": "pubmed-43191598",
@@ -2564,15 +2589,36 @@
     "pmid": "43195182",
     "doi": "10.1017/ash.2026.10978",
     "title": "Artificial intelligence for early sepsis detection in adults: a systematic review of opportunities for clinical decision support and antimicrobial stewardship and the case for responsible use.",
-    "title_zh": "",
-    "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+    "title_zh": "成人脓毒症AI早期识别及抗菌药物管理证据",
+    "journal": "Antimicrobial Stewardship & Healthcare Epidemiology",
     "date": "2026-12-02",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "脓毒症；外部验证",
+    "study_type": "系统综述",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195182/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-17"
+    "ingested_date": "2026-12-17",
+    "dateKind": "在线发表",
+    "description": "17项研究中仅3项使用独立数据集。提前预警模型内部AUROC为0.91至0.96，独立数据集降至0.61至0.85。12项研究偏倚风险高，抗菌药物使用是否改善仍不确定。",
+    "verification_scope": "出版商页面索引与摘要，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://www.cambridge.org/core/journals/antimicrobial-stewardship-and-healthcare-epidemiology/article/artificial-intelligence-for-early-sepsis-detection-in-adults-a-systematic-review-of-opportunities-for-clinical-decision-support-and-antimicrobial-stewardship-and-the-case-for-responsible-use/45D519BFE4031DAB3DEA1D95D2280AF0"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1017/ash.2026.10978"
+      }
+    ],
+    "source_type": "独立检索",
+    "selected": true,
+    "selection_dates": [
+      "2026-12-18"
+    ],
+    "selection_source": "独立检索精选；当日简报待生成/待对齐"
   },
   {
     "id": "pubmed-43083744",
@@ -2815,15 +2861,31 @@
     "pmid": "43119835",
     "doi": "10.1016/j.bja.2026.11.010",
     "title": "Transparent and reproducible models can lack physiological understanding.",
-    "title_zh": "",
-    "journal": "British journal of anaesthesia",
+    "title_zh": "透明可复现模型仍可能缺乏生理理解",
+    "journal": "British Journal of Anaesthesia",
     "date": "2026-12-01",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "生理合理性；模型评价",
+    "study_type": "读者来信",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119835/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录已核验·待阅读全文",
     "origin": "PubMed",
-    "ingested_date": "2026-12-03"
+    "ingested_date": "2026-12-03",
+    "dateKind": "在线发表",
+    "description": "来信涉及VitalDB、二氧化碳监测及机器学习模型的生理合理性。仅核实书目信息和关键词，不推断效应。",
+    "verification_scope": "PubMed题录与关键词，无摘要，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43119835/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bja.2026.11.010"
+      }
+    ],
+    "source_type": "独立检索"
   },
   {
     "id": "pubmed-42685180",
@@ -3012,15 +3074,31 @@
     "pmid": "43195094",
     "doi": "10.3389/fsurg.2026.1961057",
     "title": "Development and clinical validation of a machine learning model for predicting surgical site infection after spine surgery based on the MIMIC-IV database.",
-    "title_zh": "",
-    "journal": "Frontiers in surgery",
+    "title_zh": "脊柱术后手术部位感染风险的机器学习预测",
+    "journal": "Frontiers in Surgery",
     "date": "2026-12-01",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "术后感染；外部验证",
+    "study_type": "回顾性开发与外部验证",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195094/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-17"
+    "ingested_date": "2026-12-17",
+    "dateKind": "在线发表",
+    "description": "模型在7326例开发队列和294例外部队列中评估，外部ROC-AUC为0.791，PR-AUC为0.291。外部仅27例感染，部分风险区间校准仍有偏差。",
+    "verification_scope": "出版商页面索引与摘要，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1961057/full"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.3389/fsurg.2026.1961057"
+      }
+    ],
+    "source_type": "独立检索"
   },
   {
     "id": "pubmed-43195409",
@@ -18753,7 +18831,9 @@
     "archive": true,
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
-    "brief_dates": [],
+    "brief_dates": [
+      "2026-12-15"
+    ],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
     "verifiedOn": "2026-10-08",
@@ -20028,7 +20108,8 @@
     "archive_id": "paper_a174cee42f5c",
     "archive_review_required": true,
     "brief_dates": [
-      "2026-09-24"
+      "2026-09-24",
+      "2026-12-16"
     ],
     "brief_date_sources": {
       "2026-12-16": "简报摘要线索，原文待补"
@@ -25121,5 +25202,107 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-43150694",
+    "origin": "独立检索",
+    "ingested_date": "2026-12-18",
+    "title": "Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial",
+    "title_zh": "瑞马唑仑与丙泊酚麻醉下脑电频谱差异",
+    "doi": "10.4097/kja.26191",
+    "pmid": "43150694",
+    "journal": "Korean Journal of Anesthesiology",
+    "date": "2026-12-08",
+    "dateKind": "在线发表",
+    "topic": "精准麻醉；EEG；瑞芬太尼",
+    "study_type": "单中心随机试验（非AI）",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150694/",
+    "status": "摘要已核验·未精读",
+    "description": "77名腹腔镜胆囊切除患者中，瑞马唑仑组与丙泊酚组SEF95分别为17.2与12.7 Hz。药物差异可能影响脑电指标跨药物泛化；频谱亚型仅为探索性结果。",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150694/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.4097/kja.26191"
+      }
+    ],
+    "source_type": "独立检索",
+    "selected": true,
+    "selection_dates": [
+      "2026-12-18"
+    ],
+    "selection_source": "独立检索精选；当日简报待生成/待对齐"
+  },
+  {
+    "id": "pubmed-43170842",
+    "origin": "独立检索",
+    "ingested_date": "2026-12-18",
+    "title": "Processed electroencephalography monitoring for sedation management in the intensive care unit: a scoping review",
+    "title_zh": "处理脑电辅助ICU镇静管理",
+    "doi": "10.1007/s12630-026-03243-y",
+    "pmid": "43170842",
+    "journal": "Canadian Journal of Anesthesia",
+    "date": "2026-12-11",
+    "dateKind": "在线发表",
+    "topic": "精准麻醉；镇静；BIS",
+    "study_type": "范围综述",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170842/",
+    "status": "摘要已核验·未精读",
+    "description": "43项研究中79%研究BIS；深镇静时处理脑电与临床量表的相关性不一。对谵妄、ICU住院时间和死亡的影响尚不一致。",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43170842/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s12630-026-03243-y"
+      }
+    ],
+    "source_type": "独立检索"
+  },
+  {
+    "id": "pubmed-41433183",
+    "origin": "独立检索",
+    "ingested_date": "2026-12-18",
+    "title": "Multi-Agent Learning for Precise and Collaborative Control of Anesthetics in TIVA",
+    "title_zh": "全凭静脉麻醉双药协同控制的多智能体学习",
+    "doi": "10.1109/jbhi.2025.3647549",
+    "pmid": "41433183",
+    "journal": "IEEE Journal of Biomedical and Health Informatics",
+    "date": "2026-07",
+    "dateKind": "刊期（仅年月）",
+    "topic": "精准麻醉；丙泊酚；瑞芬太尼；闭环控制",
+    "study_type": "仿真方法研究",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41433183/",
+    "status": "摘要已核验·未精读",
+    "description": "AnesMADRL用反事实方法分配两种药物的作用贡献，在随机森林模拟环境内连续调整剂量，报告用药效率改善。对照来自模拟评估，尚不能推断真实患者的用药安全性。",
+    "verification_scope": "PubMed摘要及Crossref刊期，在线首发日未确认，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41433183/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/jbhi.2025.3647549"
+      },
+      {
+        "label": "Crossref出版商记录",
+        "url": "https://api.crossref.org/works/10.1109/jbhi.2025.3647549"
+      }
+    ],
+    "source_type": "独立检索"
   }
 ]

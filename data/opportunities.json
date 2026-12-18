@@ -15,7 +15,7 @@
     "description": "GI-AI4H Benchmarking Challenge面向医疗AI模型开展隐私保护评测：临床数据保留在数据持有机构，模型开发者无需获得原始数据；挑战以评测而非模型训练为目标。医院、大学、卫生部门、研究机构和企业可作为模型开发者、数据托管方或评测方案提供者参与；WHO说明免费开放。EvalAI挑战页显示Track B于2026-11-01开放，Phase 1提交窗口于2026-12-18 23:59 UTC关闭。适合关注跨机构模型评估、联邦学习与数据不出域的团队。",
     "source_url": "https://competition.aiforgood.itu.int/web/challenges/challenge-page/493/overview",
     "status": "open",
-    "verifiedOn": "2026-12-17",
+    "verifiedOn": "2026-12-18",
     "verification_scope": "WHO GI-AI4H官方页面核实挑战定位、免费参与、参与角色与隐私保护评测方式；ITU AI for Good / EvalAI挑战页检索摘要核实Track B开放日及Phase 1截止时间；技术规范未全文读取。",
     "verificationNote": "ITU官方挑战页索引确认Phase 1截止；WHO正式说明确认评测而非训练及免费参与，技术任务仍待核。 官方平台总窗口结束为12月18日23:59:59 GMT；赛道规则仍标草案，请以具体阶段要求为准。 官方平台索引显示总窗口至12月18日23:59:59 GMT，赛道细则仍需确认。",
     "needs_review": true,
@@ -373,7 +373,7 @@
         "url": "https://miccai.org/2026/12/01/call-for-papers-for-miccai-2027/"
       }
     ],
-    "verifiedOn": "2026-12-17",
+    "verifiedOn": "2026-12-18",
     "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
     "needs_review": false,
     "category": "conference",
@@ -1393,7 +1393,7 @@
         "url": "https://www.holdings.cas.cn/tzgg2015/202609/t20260916_8283567.html"
       }
     ],
-    "verifiedOn": "2026-12-17",
+    "verifiedOn": "2026-12-18",
     "verificationNote": "2026-11-02 北京科委公告起点赛全年征集，独立于已截止企业领域赛。 北京市科委公告明确起点赛全年常态征集，无统一截止。",
     "site_catalog_id": "competition-zgc-qidian-2026",
     "brief_dates": [
@@ -1726,7 +1726,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-17",
+    "verifiedOn": "2026-12-18",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1870,7 +1870,7 @@
         "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
       }
     ],
-    "verifiedOn": "2026-12-17",
+    "verifiedOn": "2026-12-18",
     "site_catalog_id": "sca2027-late-breaking",
     "category": "conference",
     "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
@@ -1962,7 +1962,7 @@
       }
     ],
     "status": "open",
-    "verifiedOn": "2026-12-17",
+    "verifiedOn": "2026-12-18",
     "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
     "needs_review": false,
     "brief_dates": [
