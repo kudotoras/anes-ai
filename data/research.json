@@ -1117,6 +1117,49 @@
     "source_type": "独立检索"
   },
   {
+    "id": "pubmed-43173130",
+    "doi": "10.1016/j.bja.2026.09.042",
+    "pmid": "43173130",
+    "title": "Beyond pressure and flow: the potential role of EEG monitoring in perioperative haemodynamic management",
+    "title_zh": "脑电监测在围术期血流动力学管理中的潜在作用",
+    "journal": "British Journal of Anaesthesia",
+    "date": "2026-12-11",
+    "dateKind": "在线发表",
+    "topic": "精准麻醉；EEG；血流动力学",
+    "study_type": "读者来信",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43173130/",
+    "status": "已核验·PubMed题录、文章类型及关键词，无摘要，未精读全文",
+    "description": "来信讨论血压与血流之外脑电监测的潜在价值，涉及脑灌注、自主调节与多模态监测。仅有题录及关键词，不能据此将脑电指标当作脑灌注替代终点。",
+    "verification_scope": "PubMed题录、文章类型及关键词，无摘要，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": false,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173130/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bja.2026.09.042"
+      }
+    ],
+    "source_type": "麻醉AI科研简报",
+    "selected": true,
+    "selection_dates": [
+      "2026-12-18"
+    ],
+    "selection_source": "麻醉AI科研简报",
+    "ingested_date": "2026-12-18",
+    "site_catalog_id": "pubmed-43173130",
+    "brief_dates": [
+      "2026-12-18"
+    ],
+    "brief_date_sources": {
+      "2026-12-18": "麻醉AI科研简报"
+    },
+    "full_text_review_pending": true
+  },
+  {
     "id": "pubmed-43160759",
     "pmid": "43160759",
     "doi": "10.5582/bst.2026.01249",
@@ -1385,6 +1428,48 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "doi-10-1038-s41746-026-03480-x",
+    "doi": "10.1038/s41746-026-03480-x",
+    "title": "Understanding medical AI by point of entry into care",
+    "title_zh": "按医疗AI进入诊疗流程的环节设计评价",
+    "journal": "npj Digital Medicine",
+    "date": "2026-12-10",
+    "dateKind": "在线发表",
+    "topic": "医疗AI；工作流；人机协作",
+    "study_type": "评论",
+    "source_url": "https://www.nature.com/articles/s41746-026-03480-x",
+    "status": "已核验·出版商题录及公开内容，未精读全文",
+    "description": "作者按谁接收输出、输出怎样影响照护路径来区分AI应用，提出据此确定参与者、证据和监督要求。属于概念框架，没有患者队列或临床效果比较。",
+    "verification_scope": "出版商题录及公开内容，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": false,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://www.nature.com/articles/s41746-026-03480-x"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s41746-026-03480-x"
+      }
+    ],
+    "source_type": "麻醉AI科研简报",
+    "selected": true,
+    "selection_dates": [
+      "2026-12-18"
+    ],
+    "selection_source": "麻醉AI科研简报",
+    "ingested_date": "2026-12-18",
+    "site_catalog_id": "doi-10-1038-s41746-026-03480-x",
+    "brief_dates": [
+      "2026-12-18"
+    ],
+    "brief_date_sources": {
+      "2026-12-18": "麻醉AI科研简报"
+    },
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-43161175",
@@ -19198,9 +19283,7 @@
     "archive": true,
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
-    "brief_dates": [
-      "2026-12-15"
-    ],
+    "brief_dates": [],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
     "verifiedOn": "2026-10-08",
@@ -20490,8 +20573,7 @@
     "archive_id": "paper_a174cee42f5c",
     "archive_review_required": true,
     "brief_dates": [
-      "2026-09-24",
-      "2026-12-16"
+      "2026-09-24"
     ],
     "brief_date_sources": {
       "2026-12-16": "简报摘要线索，原文待补"
@@ -25619,90 +25701,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "doi-10-1038-s41746-026-03480-x",
-    "doi": "10.1038/s41746-026-03480-x",
-    "title": "Understanding medical AI by point of entry into care",
-    "title_zh": "按医疗AI进入诊疗流程的环节设计评价",
-    "journal": "npj Digital Medicine",
-    "date": "2026-12-10",
-    "dateKind": "在线发表",
-    "topic": "医疗AI；工作流；人机协作",
-    "study_type": "评论",
-    "source_url": "https://www.nature.com/articles/s41746-026-03480-x",
-    "status": "已核验·出版商题录及公开内容，未精读全文",
-    "description": "作者按谁接收输出、输出怎样影响照护路径来区分AI应用，提出据此确定参与者、证据和监督要求。属于概念框架，没有患者队列或临床效果比较。",
-    "verification_scope": "出版商题录及公开内容，未精读全文",
-    "verifiedOn": "2026-12-18",
-    "needs_review": false,
-    "sources": [
-      {
-        "label": "原始来源",
-        "url": "https://www.nature.com/articles/s41746-026-03480-x"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1038/s41746-026-03480-x"
-      }
-    ],
-    "source_type": "麻醉AI科研简报",
-    "selected": true,
-    "selection_dates": [
-      "2026-12-18"
-    ],
-    "selection_source": "麻醉AI科研简报",
-    "ingested_date": "2026-12-18",
-    "site_catalog_id": "doi-10-1038-s41746-026-03480-x",
-    "brief_dates": [
-      "2026-12-18"
-    ],
-    "brief_date_sources": {
-      "2026-12-18": "麻醉AI科研简报"
-    },
-    "full_text_review_pending": true
-  },
-  {
-    "id": "pubmed-43173130",
-    "doi": "10.1016/j.bja.2026.09.042",
-    "pmid": "43173130",
-    "title": "Beyond pressure and flow: the potential role of EEG monitoring in perioperative haemodynamic management",
-    "title_zh": "脑电监测在围术期血流动力学管理中的潜在作用",
-    "journal": "British Journal of Anaesthesia",
-    "date": "2026-12-11",
-    "dateKind": "在线发表",
-    "topic": "精准麻醉；EEG；血流动力学",
-    "study_type": "读者来信",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43173130/",
-    "status": "已核验·PubMed题录、文章类型及关键词，无摘要，未精读全文",
-    "description": "来信讨论血压与血流之外脑电监测的潜在价值，涉及脑灌注、自主调节与多模态监测。仅有题录及关键词，不能据此将脑电指标当作脑灌注替代终点。",
-    "verification_scope": "PubMed题录、文章类型及关键词，无摘要，未精读全文",
-    "verifiedOn": "2026-12-18",
-    "needs_review": false,
-    "sources": [
-      {
-        "label": "原始来源",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43173130/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.bja.2026.09.042"
-      }
-    ],
-    "source_type": "麻醉AI科研简报",
-    "selected": true,
-    "selection_dates": [
-      "2026-12-18"
-    ],
-    "selection_source": "麻醉AI科研简报",
-    "ingested_date": "2026-12-18",
-    "site_catalog_id": "pubmed-43173130",
-    "brief_dates": [
-      "2026-12-18"
-    ],
-    "brief_date_sources": {
-      "2026-12-18": "麻醉AI科研简报"
-    },
-    "full_text_review_pending": true
   }
 ]

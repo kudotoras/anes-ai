@@ -40,6 +40,38 @@
     "eventEndInstant": "2026-12-18T23:59:59Z"
   },
   {
+    "id": "wcpm2027-posters",
+    "title": "首届世界围术期医学大会 · 墙报摘要",
+    "organizer": "S.C.A.R.E. / ASA",
+    "date": "2026-12-14",
+    "deadline": "2027-02-15",
+    "deadlineLabel": "2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
+    "region": "哥伦比亚·卡利",
+    "format": "墙报",
+    "status": "open",
+    "deadline_timezone": "America/Bogota",
+    "deadlineInstant": "2027-02-16T04:59:00Z",
+    "sources": [
+      {
+        "label": "官方征稿",
+        "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
+      }
+    ],
+    "verifiedOn": "2026-12-18",
+    "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
+    "needs_review": false,
+    "category": "conference",
+    "topic": "麻醉；围术期",
+    "description": "征集围术期研究摘要，会议于2027年8月26日至28日举行。注意展示作者的后续注册要求。",
+    "source_url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html",
+    "brief_dates": [
+      "2026-12-18"
+    ],
+    "brief_date_sources": {
+      "2026-12-18": "麻醉AI科研简报"
+    }
+  },
+  {
     "id": "conference_95a23edf4a",
     "title": "Euroanaesthesia 2027 · 摘要征集与Innovation Showcase",
     "organizer": "European Society of Anaesthesiology and Intensive Care（ESAIC）",
@@ -2039,38 +2071,6 @@
     "topic": "麻醉；围术期",
     "description": "须说明高影响力新数据为何在常规截止前尚不完整或未知；不接收疑难病例。仅限现场墙报，不能作为普通摘要延期。",
     "source_url": "https://meetings.iars.org/abstracts/submissions/",
-    "brief_dates": [
-      "2026-12-18"
-    ],
-    "brief_date_sources": {
-      "2026-12-18": "麻醉AI科研简报"
-    }
-  },
-  {
-    "id": "wcpm2027-posters",
-    "title": "首届世界围术期医学大会 · 墙报摘要",
-    "organizer": "S.C.A.R.E. / ASA",
-    "date": "2026-12-14",
-    "deadline": "2027-02-15",
-    "deadlineLabel": "2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
-    "region": "哥伦比亚·卡利",
-    "format": "墙报",
-    "status": "open",
-    "deadline_timezone": "America/Bogota",
-    "deadlineInstant": "2027-02-16T04:59:00Z",
-    "sources": [
-      {
-        "label": "官方征稿",
-        "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
-      }
-    ],
-    "verifiedOn": "2026-12-18",
-    "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
-    "needs_review": false,
-    "category": "conference",
-    "topic": "麻醉；围术期",
-    "description": "征集围术期研究摘要，会议于2027年8月26日至28日举行。注意展示作者的后续注册要求。",
-    "source_url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html",
     "brief_dates": [
       "2026-12-18"
     ],
