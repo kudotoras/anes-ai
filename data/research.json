@@ -160,6 +160,66 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43203202",
+    "pmid": "43203202",
+    "doi": "10.23736/S0021-9509.26.13678-7",
+    "title": "Artificial intelligence and machine learning in chronic venous disease and venous leg ulcers.",
+    "title_zh": "",
+    "journal": "The Journal of cardiovascular surgery",
+    "date": "2026-12-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43203202/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43203332",
+    "pmid": "43203332",
+    "doi": "10.1007/s00256-026-05466-y",
+    "title": "Preoperative CT assessment of muscle health and early outcomes after robotic total hip arthroplasty.",
+    "title_zh": "",
+    "journal": "Skeletal radiology",
+    "date": "2026-12-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43203332/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43204598",
+    "pmid": "43204598",
+    "doi": "10.1371/journal.pone.0364632",
+    "title": "Development and evaluation of a nurse-led clinical decision support system for early mobilization in critically ill adults: A quasi-experimental study protocol.",
+    "title_zh": "",
+    "journal": "PloS one",
+    "date": "2026-12-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43204598/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43204877",
+    "pmid": "43204877",
+    "doi": "10.2196/105066",
+    "title": "Extended Dwell Catheters in Hospitalized Children: Protocol for a Systematic Review.",
+    "title_zh": "",
+    "journal": "JMIR research protocols",
+    "date": "2026-12-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43204877/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
     "id": "pubmed-43196579",
     "pmid": "43196579",
     "doi": "10.1093/ehjacc/zuag153",
@@ -203,6 +263,81 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-17"
+  },
+  {
+    "id": "pubmed-43198700",
+    "pmid": "43198700",
+    "doi": "10.1016/j.accpm.2026.102030",
+    "title": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
+    "title_zh": "",
+    "journal": "Anaesthesia, critical care & pain medicine",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43199745",
+    "pmid": "43199745",
+    "doi": "10.1007/s43390-026-01600-x",
+    "title": "Patient-specific physics-based modeling to assess instrumentation-related mechanical risks in adolescent idiopathic scoliosis surgery.",
+    "title_zh": "",
+    "journal": "Spine deformity",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199745/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43200680",
+    "pmid": "43200680",
+    "doi": "10.1002/jmri.70618",
+    "title": "Self-Supervised Learning for Accelerated MRI: A Critical Review of Paradigms, Trustworthiness, and Translational Challenges.",
+    "title_zh": "",
+    "journal": "Journal of magnetic resonance imaging : JMRI",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200680/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43199395",
+    "pmid": "43199395",
+    "doi": "10.1177/03000605261516306",
+    "title": "Interpretable survival machine learning for time to intensive care unit death in vertebral fracture complicated by acute kidney injury: Development and external validation.",
+    "title_zh": "",
+    "journal": "The Journal of international medical research",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199395/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43199534",
+    "pmid": "43199534",
+    "doi": "10.1038/s41551-026-01841-1",
+    "title": "Current validation practice undermines surgical AI development.",
+    "title_zh": "",
+    "journal": "Nature biomedical engineering",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199534/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
   },
   {
     "id": "pubmed-43188900",
@@ -621,6 +756,36 @@
     "ingested_date": "2026-12-17"
   },
   {
+    "id": "pubmed-43203041",
+    "pmid": "43203041",
+    "doi": "10.1590/1516-3180.2026.3759.17092026",
+    "title": "Comparison of predictive indices for extubation success in older adults: a systematic review with meta-analysis.",
+    "title_zh": "",
+    "journal": "Sao Paulo medical journal = Revista paulista de medicina",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43203041/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43198100",
+    "pmid": "43198100",
+    "doi": "10.1097/ANC.0000000000001458",
+    "title": "Artificial Intelligence-Based Assessment of Pain and Physiological Stress in Neonates: A Preterm-Focused Scoping Review.",
+    "title_zh": "",
+    "journal": "Advances in neonatal care : official journal of the National Association of Neonatal Nurses",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198100/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
     "id": "pubmed-43181050",
     "pmid": "43181050",
     "doi": "10.1177/08850666261512737",
@@ -685,6 +850,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-14"
+  },
+  {
+    "id": "pubmed-43198150",
+    "pmid": "43198150",
+    "doi": "10.1016/j.artmed.2026.103601",
+    "title": "The utilization of artificial intelligence in the diagnosis and treatment of pulmonary embolism: A coexistence of benefits and risks.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-12-13",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198150/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
   },
   {
     "id": "pubmed-43179323",
@@ -760,6 +940,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-16"
+  },
+  {
+    "id": "pubmed-43202044",
+    "pmid": "43202044",
+    "doi": "10.2147/JPR.S629905",
+    "title": "Personalized Anesthesia Management in Orthopedic Surgery: A Comprehensive Narrative Review of Individualized Approaches and Impact on Surgical Outcomes.",
+    "title_zh": "",
+    "journal": "Journal of pain research",
+    "date": "2026-12-12",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43202044/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
   },
   {
     "id": "pubmed-43173265",
@@ -889,6 +1084,37 @@
       "2026-12-15"
     ],
     "selection_source": "麻醉AI科研简报"
+  },
+  {
+    "id": "pubmed-43170842",
+    "origin": "独立检索",
+    "ingested_date": "2026-12-18",
+    "title": "Processed electroencephalography monitoring for sedation management in the intensive care unit: a scoping review",
+    "title_zh": "处理脑电辅助ICU镇静管理",
+    "doi": "10.1007/s12630-026-03243-y",
+    "pmid": "43170842",
+    "journal": "Canadian Journal of Anesthesia",
+    "date": "2026-12-11",
+    "dateKind": "在线发表",
+    "topic": "精准麻醉；镇静；BIS",
+    "study_type": "范围综述",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170842/",
+    "status": "摘要已核验·未精读",
+    "description": "43项研究中79%研究BIS；深镇静时处理脑电与临床量表的相关性不一。对谵妄、ICU住院时间和死亡的影响尚不一致。",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43170842/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s12630-026-03243-y"
+      }
+    ],
+    "source_type": "独立检索"
   },
   {
     "id": "pubmed-43160759",
@@ -1144,6 +1370,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-16"
+  },
+  {
+    "id": "pubmed-43198431",
+    "pmid": "43198431",
+    "doi": "10.1016/j.amjoto.2026.105021",
+    "title": "Racial differences in post-rhinoplasty and artificial intelligence-generated nasal anthropometrics.",
+    "title_zh": "",
+    "journal": "American journal of otolaryngology",
+    "date": "2026-12-10",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198431/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
   },
   {
     "id": "pubmed-43161175",
@@ -1653,6 +1894,57 @@
     "selection_source": "独立检索精选；当日简报待生成/待对齐"
   },
   {
+    "id": "pubmed-43150694",
+    "origin": "独立检索",
+    "ingested_date": "2026-12-18",
+    "title": "Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial",
+    "title_zh": "瑞马唑仑与丙泊酚麻醉下脑电频谱差异",
+    "doi": "10.4097/kja.26191",
+    "pmid": "43150694",
+    "journal": "Korean Journal of Anesthesiology",
+    "date": "2026-12-08",
+    "dateKind": "在线发表",
+    "topic": "精准麻醉；EEG；瑞芬太尼",
+    "study_type": "单中心随机试验（非AI）",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150694/",
+    "status": "摘要已核验·未精读",
+    "description": "77名腹腔镜胆囊切除患者中，瑞马唑仑组与丙泊酚组SEF95分别为17.2与12.7 Hz。药物差异可能影响脑电指标跨药物泛化；频谱亚型仅为探索性结果。",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150694/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.4097/kja.26191"
+      }
+    ],
+    "source_type": "独立检索",
+    "selected": true,
+    "selection_dates": [
+      "2026-12-18"
+    ],
+    "selection_source": "独立检索精选；当日简报待生成/待对齐"
+  },
+  {
+    "id": "pubmed-43200901",
+    "pmid": "43200901",
+    "doi": "10.21203/rs.3.rs-11720290/v1",
+    "title": "Intraocular lens position estimation using full crystalline lens shape and machine learning algorithms.",
+    "title_zh": "",
+    "journal": "Research square",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200901/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
     "id": "pubmed-43147239",
     "pmid": "43147239",
     "doi": "10.1007/s00134-026-08679-w",
@@ -1915,6 +2207,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-08"
+  },
+  {
+    "id": "pubmed-43198259",
+    "pmid": "43198259",
+    "doi": "10.1016/j.cmpb.2026.109749",
+    "title": "Enhancing orthopedic implant analytics with machine learning: predictive modeling and subgroup discovery from EBRA migration data.",
+    "title_zh": "",
+    "journal": "Computer methods and programs in biomedicine",
+    "date": "2026-12-06",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198259/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
   },
   {
     "id": "pubmed-43142416",
@@ -2619,6 +2926,51 @@
       "2026-12-18"
     ],
     "selection_source": "独立检索精选；当日简报待生成/待对齐"
+  },
+  {
+    "id": "pubmed-43198236",
+    "pmid": "43198236",
+    "doi": "10.1016/j.media.2026.104403",
+    "title": "Generating synthetic computed tomography for radiotherapy: SynthRAD2025 challenge report.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198236/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43201634",
+    "pmid": "43201634",
+    "doi": "10.3389/fmicb.2026.2013619",
+    "title": "Identification of gut microbiota-associated molecular signatures in sepsis-associated acute respiratory distress syndrome through integrative transcriptomics and machine learning.",
+    "title_zh": "",
+    "journal": "Frontiers in microbiology",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43201634/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43200971",
+    "pmid": "43200971",
+    "doi": "10.3389/fendo.2026.2031952",
+    "title": "An interpretable landmark-based nonlinear glucose model for ICU-acquired level 2 hypoglycemia in adults with diabetes: development and dual external validation.",
+    "title_zh": "",
+    "journal": "Frontiers in endocrinology",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200971/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
   },
   {
     "id": "pubmed-43083744",
@@ -4082,6 +4434,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-13"
+  },
+  {
+    "id": "pubmed-43200939",
+    "pmid": "43200939",
+    "doi": "10.17245/jdapm.2026.26.138",
+    "title": "Development and design rationale of a clinical decision support system for safe dental local anesthesia optimized for Japanese clinical practice.",
+    "title_zh": "",
+    "journal": "Journal of dental anesthesia and pain medicine",
+    "date": "2026-11-27",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200939/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
   },
   {
     "id": "pubmed-43098584",
@@ -18831,9 +19198,7 @@
     "archive": true,
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
-    "brief_dates": [
-      "2026-12-15"
-    ],
+    "brief_dates": [],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
     "verifiedOn": "2026-10-08",
@@ -19963,6 +20328,21 @@
     "ingested_date": "2026-12-01"
   },
   {
+    "id": "pubmed-43199472",
+    "pmid": "43199472",
+    "doi": "10.1038/s41746-026-03202-3",
+    "title": "Multimodal artificial intelligence integrating peritumoral MRI and clinical data stratifies meningioma recurrence risk after radiotherapy.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-07",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199472/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-18"
+  },
+  {
     "id": "pubmed-42700560",
     "pmid": "42700560",
     "doi": "10.1016/j.jclinane.2026.112308",
@@ -20108,8 +20488,7 @@
     "archive_id": "paper_a174cee42f5c",
     "archive_review_required": true,
     "brief_dates": [
-      "2026-09-24",
-      "2026-12-16"
+      "2026-09-24"
     ],
     "brief_date_sources": {
       "2026-12-16": "简报摘要线索，原文待补"
@@ -22846,6 +23225,41 @@
     "ingested_date": "2026-11-03"
   },
   {
+    "id": "pubmed-41433183",
+    "origin": "独立检索",
+    "ingested_date": "2026-12-18",
+    "title": "Multi-Agent Learning for Precise and Collaborative Control of Anesthetics in TIVA",
+    "title_zh": "全凭静脉麻醉双药协同控制的多智能体学习",
+    "doi": "10.1109/jbhi.2025.3647549",
+    "pmid": "41433183",
+    "journal": "IEEE Journal of Biomedical and Health Informatics",
+    "date": "2026-07",
+    "dateKind": "刊期（仅年月）",
+    "topic": "精准麻醉；丙泊酚；瑞芬太尼；闭环控制",
+    "study_type": "仿真方法研究",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41433183/",
+    "status": "摘要已核验·未精读",
+    "description": "AnesMADRL用反事实方法分配两种药物的作用贡献，在随机森林模拟环境内连续调整剂量，报告用药效率改善。对照来自模拟评估，尚不能推断真实患者的用药安全性。",
+    "verification_scope": "PubMed摘要及Crossref刊期，在线首发日未确认，未精读全文",
+    "verifiedOn": "2026-12-18",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "原始来源",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41433183/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/jbhi.2025.3647549"
+      },
+      {
+        "label": "Crossref出版商记录",
+        "url": "https://api.crossref.org/works/10.1109/jbhi.2025.3647549"
+      }
+    ],
+    "source_type": "独立检索"
+  },
+  {
     "id": "pubmed-43054546",
     "pmid": "43054546",
     "doi": "10.5812/aapm-176180",
@@ -25202,107 +25616,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-43150694",
-    "origin": "独立检索",
-    "ingested_date": "2026-12-18",
-    "title": "Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial",
-    "title_zh": "瑞马唑仑与丙泊酚麻醉下脑电频谱差异",
-    "doi": "10.4097/kja.26191",
-    "pmid": "43150694",
-    "journal": "Korean Journal of Anesthesiology",
-    "date": "2026-12-08",
-    "dateKind": "在线发表",
-    "topic": "精准麻醉；EEG；瑞芬太尼",
-    "study_type": "单中心随机试验（非AI）",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150694/",
-    "status": "摘要已核验·未精读",
-    "description": "77名腹腔镜胆囊切除患者中，瑞马唑仑组与丙泊酚组SEF95分别为17.2与12.7 Hz。药物差异可能影响脑电指标跨药物泛化；频谱亚型仅为探索性结果。",
-    "verification_scope": "PubMed题录及摘要，未精读全文",
-    "verifiedOn": "2026-12-18",
-    "needs_review": true,
-    "sources": [
-      {
-        "label": "原始来源",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43150694/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.4097/kja.26191"
-      }
-    ],
-    "source_type": "独立检索",
-    "selected": true,
-    "selection_dates": [
-      "2026-12-18"
-    ],
-    "selection_source": "独立检索精选；当日简报待生成/待对齐"
-  },
-  {
-    "id": "pubmed-43170842",
-    "origin": "独立检索",
-    "ingested_date": "2026-12-18",
-    "title": "Processed electroencephalography monitoring for sedation management in the intensive care unit: a scoping review",
-    "title_zh": "处理脑电辅助ICU镇静管理",
-    "doi": "10.1007/s12630-026-03243-y",
-    "pmid": "43170842",
-    "journal": "Canadian Journal of Anesthesia",
-    "date": "2026-12-11",
-    "dateKind": "在线发表",
-    "topic": "精准麻醉；镇静；BIS",
-    "study_type": "范围综述",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170842/",
-    "status": "摘要已核验·未精读",
-    "description": "43项研究中79%研究BIS；深镇静时处理脑电与临床量表的相关性不一。对谵妄、ICU住院时间和死亡的影响尚不一致。",
-    "verification_scope": "PubMed题录及摘要，未精读全文",
-    "verifiedOn": "2026-12-18",
-    "needs_review": true,
-    "sources": [
-      {
-        "label": "原始来源",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43170842/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1007/s12630-026-03243-y"
-      }
-    ],
-    "source_type": "独立检索"
-  },
-  {
-    "id": "pubmed-41433183",
-    "origin": "独立检索",
-    "ingested_date": "2026-12-18",
-    "title": "Multi-Agent Learning for Precise and Collaborative Control of Anesthetics in TIVA",
-    "title_zh": "全凭静脉麻醉双药协同控制的多智能体学习",
-    "doi": "10.1109/jbhi.2025.3647549",
-    "pmid": "41433183",
-    "journal": "IEEE Journal of Biomedical and Health Informatics",
-    "date": "2026-07",
-    "dateKind": "刊期（仅年月）",
-    "topic": "精准麻醉；丙泊酚；瑞芬太尼；闭环控制",
-    "study_type": "仿真方法研究",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41433183/",
-    "status": "摘要已核验·未精读",
-    "description": "AnesMADRL用反事实方法分配两种药物的作用贡献，在随机森林模拟环境内连续调整剂量，报告用药效率改善。对照来自模拟评估，尚不能推断真实患者的用药安全性。",
-    "verification_scope": "PubMed摘要及Crossref刊期，在线首发日未确认，未精读全文",
-    "verifiedOn": "2026-12-18",
-    "needs_review": true,
-    "sources": [
-      {
-        "label": "原始来源",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41433183/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1109/jbhi.2025.3647549"
-      },
-      {
-        "label": "Crossref出版商记录",
-        "url": "https://api.crossref.org/works/10.1109/jbhi.2025.3647549"
-      }
-    ],
-    "source_type": "独立检索"
   }
 ]
