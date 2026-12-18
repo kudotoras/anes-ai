@@ -21,13 +21,17 @@
     "verification": "208篇、35项；两批次均已逐条回读。"
   },
   "github": {
-    "status": "partial",
-    "pending_items": [
-      "待回读"
-    ]
+    "status": "success",
+    "readback_commit": "b9631c825bf17345ddd4e6289adfdba62e6a6f4b",
+    "data_commit": "87a5e6d326a26c655af8451f67641cab647ed1ef",
+    "verification": "日交接及目录已回读。自动导入后恢复5期历史索引和两条旧文简报日期，仓库现有50期。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "partial",
+    "verification": "两入口同指公开主站。12月18日交接2篇，征稿3项；公开历史索引45期。",
+    "pending_items": [
+      "12月14–18日索引、两条旧文简报日期及最终台账待前台刷新。"
+    ]
   },
   "brief_catchup": {
     "window_start": "2026-12-12",
