@@ -23,15 +23,16 @@
     "verification": "219篇、38项，分两批逐条回读。"
   },
   "github": {
-    "status": "partial",
-    "pending_items": [
-      "回读"
-    ]
+    "status": "success",
+    "data_commit": "9cfea60434597de9a84675f0b198dfbcb8e59ff4",
+    "readback_commit": "9cfea60434597de9a84675f0b198dfbcb8e59ff4",
+    "verification": "五个文件已逐项回读。自动抓取后保留新增23条，复原6期索引和2条简报日期。"
   },
   "frontend": {
     "status": "partial",
+    "verification": "主站1366篇、49项，交接精选3篇，历史索引45期。",
     "pending_items": [
-      "公开目录刷新"
+      "12月14日至19日索引、两条旧文日期和最终台账待刷新"
     ]
   },
   "brief_catchup": {
