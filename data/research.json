@@ -270,6 +270,66 @@
     "full_text_review_pending": true
   },
   {
+    "id": "pubmed-43211673",
+    "pmid": "43211673",
+    "doi": "10.1055/a-3015-2735",
+    "title": "Artificial Intelligence: Can We Predict the Optimal Alignment for Each Patient?",
+    "title_zh": "",
+    "journal": "The journal of knee surgery",
+    "date": "2026-12-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43211673/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
+  },
+  {
+    "id": "pubmed-43211870",
+    "pmid": "43211870",
+    "doi": "10.1016/j.jtcvs.2026.11.017",
+    "title": "A novel perioperative mortality calculator for newborn surgery: an AATS Quality Gateway Congenital Initiative.",
+    "title_zh": "",
+    "journal": "The Journal of thoracic and cardiovascular surgery",
+    "date": "2026-12-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43211870/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
+  },
+  {
+    "id": "pubmed-43212216",
+    "pmid": "43212216",
+    "doi": "10.1016/j.jss.2026.10.073",
+    "title": "Machine Learning-Based Prediction of Sepsis and Associated In-Hospital Mortality in Trauma Patients: A Nationwide Retrospective Cohort Study for Model Development and Validation.",
+    "title_zh": "",
+    "journal": "The Journal of surgical research",
+    "date": "2026-12-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43212216/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
+  },
+  {
+    "id": "pubmed-43212322",
+    "pmid": "43212322",
+    "doi": "10.1007/s00345-026-06987-w",
+    "title": "Managing urolithiasis in pregnancy: can machine learning refine our surgical strategy? An EAU endourology VISION AI study.",
+    "title_zh": "",
+    "journal": "World journal of urology",
+    "date": "2026-12-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43212322/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
+  },
+  {
     "id": "pubmed-43203202",
     "pmid": "43203202",
     "doi": "10.23736/S0021-9509.26.13678-7",
@@ -422,6 +482,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-19"
+  },
+  {
+    "id": "pubmed-43212456",
+    "pmid": "43212456",
+    "doi": "10.1186/s12879-026-14857-4",
+    "title": "Early detection of sepsis in emergency department and prehospital settings using artificial intelligence: a scoping review.",
+    "title_zh": "",
+    "journal": "BMC infectious diseases",
+    "date": "2026-12-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43212456/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
   },
   {
     "id": "pubmed-43196579",
@@ -605,6 +680,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-19"
+  },
+  {
+    "id": "pubmed-43211619",
+    "pmid": "43211619",
+    "doi": "10.1016/j.ijmedinf.2026.106858",
+    "title": "Explainable multimodal machine learning for early prediction of ventilator-associated pneumonia in intensive care units: A systematic review.",
+    "title_zh": "",
+    "journal": "International journal of medical informatics",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43211619/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
   },
   {
     "id": "pubmed-43188900",
@@ -1100,6 +1190,21 @@
     "site_catalog_id": "pubmed-43208606",
     "selected": false,
     "full_text_review_pending": true
+  },
+  {
+    "id": "pubmed-43211447",
+    "pmid": "43211447",
+    "doi": "10.1016/j.artmed.2026.103599",
+    "title": "ELLME: Small language models for Portuguese medical reasoning with expanded benchmarks and alignment optimization.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43211447/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
   },
   {
     "id": "pubmed-43181050",
@@ -2427,6 +2532,39 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43124953",
+    "ingested_date": "2026-12-20",
+    "doi": "10.1021/acs.analchem.6c05093",
+    "pmid": "43124953",
+    "title": "End-Tidal Propofol Monitor Based on Deep Ultraviolet Fluorescence Spectroscopy Using Physics-Based Real-Time Correction and Deconvolution Models",
+    "title_zh": "呼气末丙泊酚逐呼吸监测的实时校正",
+    "date": "2026-12-08",
+    "dateKind": "正式刊期",
+    "journal": "Analytical Chemistry",
+    "topic": "精准麻醉；丙泊酚",
+    "study_type": "仪器开发与可行性研究",
+    "description": "10 Hz设备结合实时校正实现逐呼吸测量，检测灵敏度达0.3 ppb。属于监测方法研究，未验证自动给药或临床获益。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43124953/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43124953/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1021/acs.analchem.6c05093"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43124953",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-43147239",
@@ -5334,6 +5472,39 @@
     "needs_review": false,
     "source_type": "独立检索",
     "site_catalog_id": "pubmed-43098779",
+    "selected": false,
+    "full_text_review_pending": true
+  },
+  {
+    "id": "pubmed-43099922",
+    "ingested_date": "2026-12-20",
+    "doi": "10.1080/07853890.2026.2760066",
+    "pmid": "43099922",
+    "title": "A pre-procedural machine learning model to predict hypoxemia risk in pediatric flexible bronchoscopy",
+    "title_zh": "儿童软式支气管镜检查前低氧风险预测",
+    "date": "2026-11-26",
+    "dateKind": "在线发表",
+    "journal": "Annals of Medicine",
+    "topic": "围术期；气道",
+    "study_type": "回顾性内部验证",
+    "description": "1693名患儿中，八变量逻辑回归在678人留出集的AUROC为0.827，Brier分数为0.106。随机留出测试不能替代多中心外部验证。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43099922/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43099922/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/07853890.2026.2760066"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43099922",
     "selected": false,
     "full_text_review_pending": true
   },
@@ -9173,6 +9344,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-13"
+  },
+  {
+    "id": "pubmed-43212040",
+    "pmid": "43212040",
+    "doi": "10.1016/j.landig.2026.101114",
+    "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study.",
+    "title_zh": "",
+    "journal": "The Lancet. Digital health",
+    "date": "2026-11-10",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43212040/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
   },
   {
     "id": "pubmed-43001843",
@@ -20781,6 +20967,21 @@
     }
   },
   {
+    "id": "pubmed-43212257",
+    "pmid": "43212257",
+    "doi": "10.1038/s41746-026-03238-5",
+    "title": "Deep learning predicts gene rearrangements from histopathology in large B-cell lymphoma.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-12",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43212257/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-20"
+  },
+  {
     "id": "pubmed-43098645",
     "pmid": "43098645",
     "doi": "10.1053/j.semvascsurg.2026.09.002",
@@ -22260,6 +22461,39 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-01"
+  },
+  {
+    "id": "pubmed-42617035",
+    "ingested_date": "2026-12-20",
+    "doi": "10.1097/ALN.0000000000006338",
+    "pmid": "42617035",
+    "title": "Hypotension Prediction Index versus Mean Arterial Pressure Alarm for Preventing Intraoperative Hypotension in Elective Noncardiac Surgery: A Randomized Controlled Trial",
+    "title_zh": "术中低血压预防：平均动脉压报警与HPI比较",
+    "date": "2026-08-19",
+    "dateKind": "在线发表",
+    "journal": "Anesthesiology",
+    "topic": "精准麻醉；血流动力学",
+    "study_type": "单中心随机非劣效试验",
+    "description": "143人纳入分析。以低于65 mmHg的血压曲线下面积衡量，MAP低于72 mmHg报警不劣于HPI高于85报警。比较限于所设阈值及单中心择期手术人群。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42617035/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42617035/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1097/ALN.0000000000006338"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-42617035",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-42673898",
@@ -26452,104 +26686,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-43124953",
-    "ingested_date": "2026-12-20",
-    "doi": "10.1021/acs.analchem.6c05093",
-    "pmid": "43124953",
-    "title": "End-Tidal Propofol Monitor Based on Deep Ultraviolet Fluorescence Spectroscopy Using Physics-Based Real-Time Correction and Deconvolution Models",
-    "title_zh": "呼气末丙泊酚逐呼吸监测的实时校正",
-    "date": "2026-12-08",
-    "dateKind": "正式刊期",
-    "journal": "Analytical Chemistry",
-    "topic": "精准麻醉；丙泊酚",
-    "study_type": "仪器开发与可行性研究",
-    "description": "10 Hz设备结合实时校正实现逐呼吸测量，检测灵敏度达0.3 ppb。属于监测方法研究，未验证自动给药或临床获益。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43124953/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43124953/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1021/acs.analchem.6c05093"
-      }
-    ],
-    "verifiedOn": "2026-12-20",
-    "verification_scope": "PubMed题录及摘要",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "source_type": "独立检索",
-    "site_catalog_id": "pubmed-43124953",
-    "selected": false,
-    "full_text_review_pending": true
-  },
-  {
-    "id": "pubmed-42617035",
-    "ingested_date": "2026-12-20",
-    "doi": "10.1097/ALN.0000000000006338",
-    "pmid": "42617035",
-    "title": "Hypotension Prediction Index versus Mean Arterial Pressure Alarm for Preventing Intraoperative Hypotension in Elective Noncardiac Surgery: A Randomized Controlled Trial",
-    "title_zh": "术中低血压预防：平均动脉压报警与HPI比较",
-    "date": "2026-08-19",
-    "dateKind": "在线发表",
-    "journal": "Anesthesiology",
-    "topic": "精准麻醉；血流动力学",
-    "study_type": "单中心随机非劣效试验",
-    "description": "143人纳入分析。以低于65 mmHg的血压曲线下面积衡量，MAP低于72 mmHg报警不劣于HPI高于85报警。比较限于所设阈值及单中心择期手术人群。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42617035/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42617035/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1097/ALN.0000000000006338"
-      }
-    ],
-    "verifiedOn": "2026-12-20",
-    "verification_scope": "PubMed题录及摘要",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "source_type": "独立检索",
-    "site_catalog_id": "pubmed-42617035",
-    "selected": false,
-    "full_text_review_pending": true
-  },
-  {
-    "id": "pubmed-43099922",
-    "ingested_date": "2026-12-20",
-    "doi": "10.1080/07853890.2026.2760066",
-    "pmid": "43099922",
-    "title": "A pre-procedural machine learning model to predict hypoxemia risk in pediatric flexible bronchoscopy",
-    "title_zh": "儿童软式支气管镜检查前低氧风险预测",
-    "date": "2026-11-26",
-    "dateKind": "在线发表",
-    "journal": "Annals of Medicine",
-    "topic": "围术期；气道",
-    "study_type": "回顾性内部验证",
-    "description": "1693名患儿中，八变量逻辑回归在678人留出集的AUROC为0.827，Brier分数为0.106。随机留出测试不能替代多中心外部验证。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43099922/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43099922/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1080/07853890.2026.2760066"
-      }
-    ],
-    "verifiedOn": "2026-12-20",
-    "verification_scope": "PubMed题录及摘要",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "source_type": "独立检索",
-    "site_catalog_id": "pubmed-43099922",
-    "selected": false,
-    "full_text_review_pending": true
   }
 ]
