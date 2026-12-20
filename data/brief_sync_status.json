@@ -23,15 +23,12 @@
   "github": {
     "status": "success",
     "data_commit": "77dbdaf24bdf0ecccbd2810f6f84926b59955dd7",
-    "readback_commit": "aa6f0a9cf3265598b323125462c3ac14c3061d88",
+    "readback_commit": "531e8f99508d8f744cb55dc2991c20489bd288d3",
     "verification": "自动抓取后核验1378篇、49项，原记录均保留；历史索引与导入数据均52期。"
   },
   "frontend": {
-    "status": "failed",
-    "verification": "首次Pages发布失败，公开入口仍为12月19日。",
-    "pending_items": [
-      "复查正常数据提交后的公开主站"
-    ]
+    "status": "success",
+    "verification": "首次Pages发布失败，后续提交已恢复；两入口同指公开主站，回读1378篇、49项、52期及12月20日交接，补看未重复精选。"
   },
   "brief_catchup": {
     "window_start": "2026-12-14",
