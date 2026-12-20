@@ -1,61 +1,57 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-19",
+  "brief_date": "2026-12-20",
   "overall_status": "partial",
-  "brief_status": "完整简报；3篇已核至摘要",
-  "selected_paper_ids": [
-    "pubmed-43153701",
-    "pubmed-43199534",
-    "doi-10-1038-s41746-026-03708-w"
+  "brief_status": "完整简报：新增精选0篇，补看1篇，另提及2篇。",
+  "selected_paper_ids": [],
+  "referenced_paper_ids": [
+    "pubmed-42549798",
+    "doi-10-1038-s41551-026-01847-9",
+    "pubmed-43153701"
   ],
   "competition_ids": [
-    "competition_df92d1669e",
-    "gi-ai4h-benchmarking2026-trackb"
+    "competition_df92d1669e"
   ],
   "conference_ids": [
-    "anzca2027-asm",
-    "tas2027-late-breaking",
     "cas2027-abstracts"
   ],
   "sites": {
     "status": "success",
-    "revision": "4e3c7707-881c-47f6-8a30-cdb055210de0",
-    "verification": "219篇、38项，分两批逐条回读。"
+    "revision": "3fc9cf7b-7ddb-46f4-b662-1d6be68cfcfc",
+    "verification": "227篇、38项，已逐条回读。"
   },
   "github": {
-    "status": "success",
-    "data_commit": "9cfea60434597de9a84675f0b198dfbcb8e59ff4",
-    "readback_commit": "9cfea60434597de9a84675f0b198dfbcb8e59ff4",
-    "verification": "五个文件已逐项回读。自动抓取后保留新增23条，复原6期索引和2条简报日期。"
+    "status": "partial",
+    "pending_items": [
+      "回读"
+    ]
   },
   "frontend": {
     "status": "partial",
-    "verification": "主站1366篇、49项，交接精选3篇，历史索引45期。",
     "pending_items": [
-      "12月14日至19日索引、两条旧文日期和最终台账待刷新"
+      "检查公开目录"
     ]
   },
   "brief_catchup": {
-    "window_start": "2026-12-13",
-    "window_end": "2026-12-19",
+    "window_start": "2026-12-14",
+    "window_end": "2026-12-20",
     "status": "partial",
     "pending_items": [
-      "12月16日原文缺失，已保留可恢复条目；12月10–14日为集中补查。"
+      "12月16日未取得完整原文，保留已恢复的文献及会议。"
     ]
   },
   "counts": {
-    "site_new_papers": 11,
-    "site_modified_papers": 1,
-    "site_new_opportunities": 3,
-    "site_modified_opportunities": 9,
-    "github_new_papers": 5,
-    "github_modified_papers": 9,
-    "github_new_opportunities": 3,
+    "site_new_papers": 8,
+    "site_modified_papers": 3,
+    "site_new_opportunities": 0,
+    "site_modified_opportunities": 11,
+    "github_new_papers": 3,
+    "github_modified_papers": 10,
+    "github_new_opportunities": 0,
     "github_modified_opportunities": 11
   },
   "pending_items": [
-    "北京赛区、GI分赛道、ESICM第二日期",
-    "三篇独立题录待核结果"
+    "两篇题录待核内容；北京赛区截止、ESICM第二日期及CAS时区待核。"
   ],
   "previous_syncs": [
     {
@@ -1184,6 +1180,66 @@
         "首次期刊检查列表被拒，限定到已核实期刊后重试成功；分组检索未覆盖逐刊核查。",
         "部分PubMed原页无法直接读取，VitalDB基准以出版商Crossref摘要核验；胸腔镜决策支持与肾脏重症数字孪生仍为题录。",
         "智慧医疗北京赛区截止及GI-AI4H分轨细则待核。"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-19",
+      "overall_status": "partial",
+      "brief_status": "完整简报；3篇已核至摘要",
+      "selected_paper_ids": [
+        "pubmed-43153701",
+        "pubmed-43199534",
+        "doi-10-1038-s41746-026-03708-w"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e",
+        "gi-ai4h-benchmarking2026-trackb"
+      ],
+      "conference_ids": [
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "cas2027-abstracts"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "4e3c7707-881c-47f6-8a30-cdb055210de0",
+        "verification": "219篇、38项，分两批逐条回读。"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "9cfea60434597de9a84675f0b198dfbcb8e59ff4",
+        "readback_commit": "9cfea60434597de9a84675f0b198dfbcb8e59ff4",
+        "verification": "五个文件已逐项回读。自动抓取后保留新增23条，复原6期索引和2条简报日期。"
+      },
+      "frontend": {
+        "status": "partial",
+        "verification": "主站1366篇、49项，交接精选3篇，历史索引45期。",
+        "pending_items": [
+          "12月14日至19日索引、两条旧文日期和最终台账待刷新"
+        ]
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-13",
+        "window_end": "2026-12-19",
+        "status": "partial",
+        "pending_items": [
+          "12月16日原文缺失，已保留可恢复条目；12月10–14日为集中补查。"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 11,
+        "site_modified_papers": 1,
+        "site_new_opportunities": 3,
+        "site_modified_opportunities": 9,
+        "github_new_papers": 5,
+        "github_modified_papers": 9,
+        "github_new_opportunities": 3,
+        "github_modified_opportunities": 11
+      },
+      "pending_items": [
+        "北京赛区、GI分赛道、ESICM第二日期",
+        "三篇独立题录待核结果"
       ]
     }
   ]

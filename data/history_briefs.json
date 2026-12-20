@@ -987,5 +987,223 @@
     "competition_count": 2,
     "conference_count": 5,
     "source_url": "data/daily_briefs/2026-11-19.json"
+  },
+  {
+    "date": "2026-12-14",
+    "record_status": "独立检索精选 ∪ 麻醉AI科研简报（12月10–14日补查）",
+    "paper_ids": [
+      "arxiv-2612-07308",
+      "doi-10-1111-fcp-70120",
+      "doi-10-1038-s41598-026-81453-6",
+      "doi-10-1016-j-dajour-2026-100751",
+      "doi-10-1038-s41586-026-11510-7"
+    ],
+    "selected_paper_ids": [
+      "arxiv-2612-07308",
+      "doi-10-1111-fcp-70120",
+      "doi-10-1038-s41598-026-81453-6",
+      "doi-10-1016-j-dajour-2026-100751",
+      "doi-10-1038-s41586-026-11510-7"
+    ],
+    "referenced_paper_ids": [],
+    "paper_count": 5,
+    "selected_paper_count": 5,
+    "competition_ids": [
+      "gi-ai4h-benchmarking2026-trackb",
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "isicem2027-abstracts",
+      "sca2027-late-breaking",
+      "ijcai2027-ai-health"
+    ],
+    "competition_count": 2,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-14.json"
+  },
+  {
+    "date": "2026-12-15",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [
+      "pubmed-43173300",
+      "pubmed-43159751",
+      "pubmed-43172439"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43173300",
+      "pubmed-43159751",
+      "pubmed-43172439"
+    ],
+    "referenced_paper_ids": [
+      "pubmed-43161117",
+      "pubmed-43161440",
+      "legacy-7",
+      "doi-10-1038-s41551-026-01847-9"
+    ],
+    "paper_count": 3,
+    "selected_paper_count": 3,
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "isicem2027-abstracts",
+      "conference_95a23edf4a",
+      "ijcai2027-ai-health"
+    ],
+    "competition_count": 1,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-15.json"
+  },
+  {
+    "date": "2026-12-16",
+    "record_status": "独立检索精选；当日简报待生成/待对齐",
+    "paper_ids": [
+      "pubmed-43153701",
+      "pubmed-43180947"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43153701",
+      "pubmed-43180947"
+    ],
+    "referenced_paper_ids": [
+      "doi-10-1038-s44360-025-00048-z",
+      "paper_a174cee42f5c"
+    ],
+    "paper_count": 2,
+    "selected_paper_count": 2,
+    "competition_ids": [
+      "gi-ai4h-benchmarking2026-trackb"
+    ],
+    "conference_ids": [
+      "ijcai2027-ai-health",
+      "sca2027-late-breaking"
+    ],
+    "competition_count": 1,
+    "conference_count": 2,
+    "source_url": "data/daily_briefs/2026-12-16.json"
+  },
+  {
+    "date": "2026-12-17",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [],
+    "selected_paper_ids": [],
+    "referenced_paper_ids": [
+      "doi-10-1038-s41551-026-01847-9"
+    ],
+    "paper_count": 0,
+    "selected_paper_count": 0,
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "miccai2027-papers",
+      "ijcai2027-ai-health"
+    ],
+    "competition_count": 1,
+    "conference_count": 2,
+    "source_url": "data/daily_briefs/2026-12-17.json"
+  },
+  {
+    "date": "2026-12-18",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [
+      "doi-10-1038-s41746-026-03480-x",
+      "pubmed-43173130"
+    ],
+    "selected_paper_ids": [
+      "doi-10-1038-s41746-026-03480-x",
+      "pubmed-43173130"
+    ],
+    "referenced_paper_ids": [],
+    "paper_count": 2,
+    "selected_paper_count": 2,
+    "competition_ids": [
+      "gi-ai4h-benchmarking2026-trackb"
+    ],
+    "conference_ids": [
+      "cas2027-abstracts",
+      "iars2027-late-breaking",
+      "wcpm2027-posters"
+    ],
+    "competition_count": 1,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-18.json",
+    "independent_paper_ids": [
+      "pubmed-43191626",
+      "pubmed-43150694",
+      "pubmed-43195182"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [
+      "pubmed-43153701",
+      "pubmed-43199534",
+      "doi-10-1038-s41746-026-03708-w"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43153701",
+      "pubmed-43199534",
+      "doi-10-1038-s41746-026-03708-w"
+    ],
+    "paper_count": 3,
+    "selected_paper_count": 3,
+    "competition_ids": [
+      "competition_df92d1669e",
+      "gi-ai4h-benchmarking2026-trackb"
+    ],
+    "conference_ids": [
+      "anzca2027-asm",
+      "tas2027-late-breaking",
+      "cas2027-abstracts"
+    ],
+    "competition_count": 2,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2026-12-19.json",
+    "independent_paper_ids": [
+      "pubmed-43039805",
+      "pubmed-43107167",
+      "pubmed-43181050",
+      "pubmed-43098779",
+      "pubmed-42642270",
+      "pubmed-43153196",
+      "pubmed-43198700",
+      "pubmed-43202044",
+      "doi-10-1016-j-pcorm-2026-100691"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [
+      "pubmed-42549798"
+    ],
+    "selected_paper_ids": [],
+    "paper_count": 1,
+    "selected_paper_count": 0,
+    "referenced_paper_ids": [
+      "doi-10-1038-s41551-026-01847-9",
+      "pubmed-43153701"
+    ],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "cas2027-abstracts"
+    ],
+    "competition_count": 1,
+    "conference_count": 1,
+    "source_url": "data/daily_briefs/2026-12-20.json",
+    "independent_paper_ids": [
+      "pubmed-43208936",
+      "pubmed-43124953",
+      "pubmed-42617035",
+      "pubmed-43099922",
+      "pubmed-43207713",
+      "pubmed-43208606",
+      "pubmed-43207548",
+      "pubmed-43205930"
+    ]
   }
 ]

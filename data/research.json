@@ -206,30 +206,68 @@
     "pmid": "43207548",
     "doi": "10.5090/jcs.26.222",
     "title": "Intraoperative Artificial Intelligence in Lung Cancer Surgery: Current Advances and Future Directions.",
-    "title_zh": "",
-    "journal": "Journal of chest surgery",
+    "title_zh": "肺癌手术中的术中人工智能应用",
+    "journal": "Journal of Chest Surgery",
     "date": "2026-12-18",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "围术期；胸科手术",
+    "study_type": "综述题录",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43207548/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录已核对·内容待核实",
     "origin": "PubMed",
-    "ingested_date": "2026-12-19"
+    "ingested_date": "2026-12-19",
+    "dateKind": "在线发表",
+    "description": "出版商题录涉及术中人工智能应用和发展方向。未核实具体方法及临床结果。",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207548/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.5090/jcs.26.222"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "出版商Crossref题录，内容待核",
+    "needs_review": true,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43207548",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-43208936",
     "pmid": "43208936",
     "doi": "10.1002/pan.70373",
     "title": "Age-Dependent Neural Dynamics: Clinical Implications for EEG-Based Monitoring Depth of Anesthesia in Pediatric Population.",
-    "title_zh": "",
-    "journal": "Paediatric anaesthesia",
+    "title_zh": "儿童脑电发育与麻醉深度监测",
+    "journal": "Pediatric Anesthesia",
     "date": "2026-12-18",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉；儿童脑电",
+    "study_type": "综述",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43208936/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-19"
+    "ingested_date": "2026-12-19",
+    "dateKind": "在线发表",
+    "description": "综述指出，儿童脑电随年龄变化，单一指数难以覆盖不同发育阶段。尚不能证明年龄适配算法改善临床结局。",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208936/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1002/pan.70373"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "出版商Crossref摘要",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43208936",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-43203202",
@@ -341,15 +379,34 @@
     "pmid": "43205930",
     "doi": "10.1111/anae.70493",
     "title": "Machine learning for predicting postoperative cardiac complications after non-cardiac surgery: a reply.",
-    "title_zh": "",
+    "title_zh": "非心脏手术后心脏并发症预测：作者回复",
     "journal": "Anaesthesia",
     "date": "2026-12-17",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "围术期；心脏并发症",
+    "study_type": "通信",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43205930/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录已核对·内容待核实",
     "origin": "PubMed",
-    "ingested_date": "2026-12-19"
+    "ingested_date": "2026-12-19",
+    "dateKind": "在线发表",
+    "description": "作者就术后心脏并发症预测研究作出回复。未核实回复全文，不作为独立临床试验。",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43205930/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1111/anae.70493"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "出版商Crossref题录，内容待核",
+    "needs_review": true,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43205930",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-43205579",
@@ -1015,15 +1072,34 @@
     "pmid": "43208606",
     "doi": "10.7717/peerj.22052",
     "title": "A stable and reproducible interpretable machine learning framework for early prediction of sepsis-associated acute kidney injury in emergency intensive care unit patients: a single-center retrospective cohort study.",
-    "title_zh": "",
+    "title_zh": "急诊重症患者脓毒症相关急性肾损伤预测",
     "journal": "PeerJ",
     "date": "2026-12-14",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "重症；脓毒症",
+    "study_type": "单中心回顾性研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43208606/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-19"
+    "ingested_date": "2026-12-19",
+    "dateKind": "在线发表",
+    "description": "XGBoost的AUROC为0.855，95%置信区间为0.715至0.995。区间较宽，重复训练和自助法仍属内部验证。",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208606/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.7717/peerj.22052"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "出版商Crossref摘要",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43208606",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-43181050",
@@ -2293,10 +2369,12 @@
     "site_catalog_id": "pubmed-43153701",
     "full_text_review_pending": true,
     "brief_dates": [
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "brief_date_sources": {
-      "2026-12-19": "麻醉AI科研简报"
+      "2026-12-19": "麻醉AI科研简报",
+      "2026-12-20": "麻醉AI科研简报"
     }
   },
   {
@@ -3101,15 +3179,34 @@
     "pmid": "43207713",
     "doi": "10.3389/fcvm.2026.1971681",
     "title": "Machine learning prediction of myocardial injury after on-pump CABG: external validation and exploratory assessment of perioperative factors.",
-    "title_zh": "",
-    "journal": "Frontiers in cardiovascular medicine",
+    "title_zh": "体外循环冠脉搭桥术后心肌损伤的预测与外部验证",
+    "journal": "Frontiers in Cardiovascular Medicine",
     "date": "2026-12-03",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "围术期；心肌损伤",
+    "study_type": "预测模型外部验证",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43207713/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-19"
+    "ingested_date": "2026-12-19",
+    "dateKind": "在线发表",
+    "description": "锁定模型在外部数据上的AUROC为0.718，区分度中等。用药相关性分析不能证明羟考酮具有独立保护作用。",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207713/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.3389/fcvm.2026.1971681"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "出版商Crossref摘要",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43207713",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-43125966",
@@ -3259,7 +3356,8 @@
     "brief_dates": [
       "2026-12-05",
       "2026-12-15",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-20"
     ],
     "selection_dates": [
       "2026-12-05"
@@ -3267,7 +3365,8 @@
     "brief_date_sources": {
       "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（Nature出版商原文核验）",
       "2026-12-15": "麻醉AI科研简报",
-      "2026-12-17": "麻醉AI科研简报"
+      "2026-12-17": "麻醉AI科研简报",
+      "2026-12-20": "麻醉AI科研简报"
     },
     "pmid": "43126993",
     "pubmedCheckedOn": "2026-12-16"
@@ -19775,7 +19874,9 @@
     "archive": true,
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
-    "brief_dates": [],
+    "brief_dates": [
+      "2026-12-15"
+    ],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
     "verifiedOn": "2026-10-08",
@@ -21125,7 +21226,8 @@
     "archive_id": "paper_a174cee42f5c",
     "archive_review_required": true,
     "brief_dates": [
-      "2026-09-24"
+      "2026-09-24",
+      "2026-12-16"
     ],
     "brief_date_sources": {
       "2026-12-16": "麻醉AI科研简报"
@@ -23092,8 +23194,8 @@
     "origin": "PubMed",
     "ingested_date": "2026-12-04",
     "description": "研究纳入2001—2022年超过200家医院的203434次ICU入院。结构化数据模型AUROC为0.92，eICU八家机构外部验证AUROC为0.84–0.92；在同时有文本和影像的患者中加入临床笔记与胸片后，AUROC由0.87升至0.89。 对麻醉数字孪生的启示是把时序生理、文本和影像分层验证，并同时报告AUROC、AUPRC与Brier分数。局限是回顾性数据库研究、24小时单一预测时点、模态缺失造成选择性子样本，尚未证明能改善临床决策或结局。",
-    "verifiedOn": "2026-12-04",
-    "verification_scope": "2026-12-04核验PubMed题录、Anesthesiology正式卷期与PMC全文；样本、效应量及外部验证来自原始摘要/全文。",
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "2026-12-04核验PubMed题录、Anesthesiology正式卷期与PMC全文；样本、效应量及外部验证来自原始摘要/全文。 2026-12-20复核PubMed和PMC题录。",
     "needs_review": false,
     "selected": true,
     "selection_source": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
@@ -23112,13 +23214,15 @@
       }
     ],
     "brief_dates": [
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-20"
     ],
     "selection_dates": [
       "2026-12-04"
     ],
     "brief_date_sources": {
-      "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐"
+      "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
+      "2026-12-20": "麻醉AI科研简报"
     }
   },
   {
@@ -26348,5 +26452,104 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-43124953",
+    "ingested_date": "2026-12-20",
+    "doi": "10.1021/acs.analchem.6c05093",
+    "pmid": "43124953",
+    "title": "End-Tidal Propofol Monitor Based on Deep Ultraviolet Fluorescence Spectroscopy Using Physics-Based Real-Time Correction and Deconvolution Models",
+    "title_zh": "呼气末丙泊酚逐呼吸监测的实时校正",
+    "date": "2026-12-08",
+    "dateKind": "正式刊期",
+    "journal": "Analytical Chemistry",
+    "topic": "精准麻醉；丙泊酚",
+    "study_type": "仪器开发与可行性研究",
+    "description": "10 Hz设备结合实时校正实现逐呼吸测量，检测灵敏度达0.3 ppb。属于监测方法研究，未验证自动给药或临床获益。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43124953/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43124953/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1021/acs.analchem.6c05093"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43124953",
+    "selected": false,
+    "full_text_review_pending": true
+  },
+  {
+    "id": "pubmed-42617035",
+    "ingested_date": "2026-12-20",
+    "doi": "10.1097/ALN.0000000000006338",
+    "pmid": "42617035",
+    "title": "Hypotension Prediction Index versus Mean Arterial Pressure Alarm for Preventing Intraoperative Hypotension in Elective Noncardiac Surgery: A Randomized Controlled Trial",
+    "title_zh": "术中低血压预防：平均动脉压报警与HPI比较",
+    "date": "2026-08-19",
+    "dateKind": "在线发表",
+    "journal": "Anesthesiology",
+    "topic": "精准麻醉；血流动力学",
+    "study_type": "单中心随机非劣效试验",
+    "description": "143人纳入分析。以低于65 mmHg的血压曲线下面积衡量，MAP低于72 mmHg报警不劣于HPI高于85报警。比较限于所设阈值及单中心择期手术人群。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42617035/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42617035/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1097/ALN.0000000000006338"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-42617035",
+    "selected": false,
+    "full_text_review_pending": true
+  },
+  {
+    "id": "pubmed-43099922",
+    "ingested_date": "2026-12-20",
+    "doi": "10.1080/07853890.2026.2760066",
+    "pmid": "43099922",
+    "title": "A pre-procedural machine learning model to predict hypoxemia risk in pediatric flexible bronchoscopy",
+    "title_zh": "儿童软式支气管镜检查前低氧风险预测",
+    "date": "2026-11-26",
+    "dateKind": "在线发表",
+    "journal": "Annals of Medicine",
+    "topic": "围术期；气道",
+    "study_type": "回顾性内部验证",
+    "description": "1693名患儿中，八变量逻辑回归在678人留出集的AUROC为0.827，Brier分数为0.106。随机留出测试不能替代多中心外部验证。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43099922/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43099922/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/07853890.2026.2760066"
+      }
+    ],
+    "verifiedOn": "2026-12-20",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43099922",
+    "selected": false,
+    "full_text_review_pending": true
   }
 ]
