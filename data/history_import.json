@@ -3355,6 +3355,42 @@
         "pubmed-43207548",
         "pubmed-43205930"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "record_status": "麻醉AI科研简报",
+      "paper_ids": [
+        "doi-10-1038-s41598-026-81766-6",
+        "doi-10-1038-s41746-026-03568-4"
+      ],
+      "selected_paper_ids": [
+        "doi-10-1038-s41598-026-81766-6",
+        "doi-10-1038-s41746-026-03568-4"
+      ],
+      "paper_count": 2,
+      "selected_paper_count": 2,
+      "referenced_paper_ids": [
+        "doi-10-1038-s41591-026-04795-8"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "cas2027-abstracts",
+        "tas2027-late-breaking",
+        "wcpm2027-posters"
+      ],
+      "competition_count": 1,
+      "conference_count": 3,
+      "source_url": "data/daily_briefs/2026-12-21.json",
+      "independent_paper_ids": [
+        "pubmed-42687012",
+        "pubmed-42697443",
+        "pubmed-43030444",
+        "pubmed-43212456",
+        "pubmed-43211619",
+        "pubmed-43212216"
+      ]
     }
   ]
 }
