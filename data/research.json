@@ -160,6 +160,21 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43216976",
+    "pmid": "43216976",
+    "doi": "10.1097/MCC.0000000000001458",
+    "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+    "title_zh": "",
+    "journal": "Current opinion in critical care",
+    "date": "2026-12-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43216976/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-21"
+  },
+  {
     "id": "doi-10-1038-s41746-026-03708-w",
     "ingested_date": "2026-12-19",
     "doi": "10.1038/s41746-026-03708-w",
@@ -754,6 +769,63 @@
     "full_text_review_pending": true
   },
   {
+    "id": "doi-10-1038-s41598-026-81766-6",
+    "ingested_date": "2026-12-21",
+    "doi": "10.1038/s41598-026-81766-6",
+    "title": "A multimodal large language model framework for early sepsis detection in ICU patients using EHR text, vital signs, and laboratory biomarkers",
+    "title_zh": "临床文本、生命体征和检验指标联合识别ICU脓毒症",
+    "date": "2026-12-16",
+    "dateKind": "在线发表",
+    "journal": "Scientific Reports",
+    "topic": "脓毒症；多模态预测",
+    "study_type": "多数据库回顾性模型研究",
+    "description": "研究整合三个数据库超过14.8万次ICU入院记录。SepsisMamba-LLM在MIMIC-IV的AUROC为0.967，AUPRC为0.814。误报窗口为估算值，尚需前瞻性验证实际报警负担及临床获益。",
+    "source_url": "https://www.nature.com/articles/s41598-026-81766-6",
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.nature.com/articles/s41598-026-81766-6"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1038/s41598-026-81766-6"
+      }
+    ],
+    "verifiedOn": "2026-12-21",
+    "verification_scope": "期刊题录与出版商提交的Crossref摘要；未精读全文",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "麻醉AI科研简报",
+    "site_catalog_id": "doi-10-1038-s41598-026-81766-6",
+    "selected": true,
+    "full_text_review_pending": true,
+    "brief_dates": [
+      "2026-12-21"
+    ],
+    "brief_date_sources": {
+      "2026-12-21": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-21"
+    ],
+    "selection_source": "麻醉AI科研简报"
+  },
+  {
+    "id": "pubmed-43213842",
+    "pmid": "43213842",
+    "doi": "10.1038/s42256-026-01350-5",
+    "title": "Cumulative agentic skill creation through autonomous development and evolution.",
+    "title_zh": "",
+    "journal": "Nature machine intelligence",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43213842/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-21"
+  },
+  {
     "id": "pubmed-43188900",
     "pmid": "43188900",
     "doi": "10.4097/kja.26762",
@@ -932,6 +1004,63 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-19"
+  },
+  {
+    "id": "doi-10-1038-s41746-026-03568-4",
+    "ingested_date": "2026-12-21",
+    "doi": "10.1038/s41746-026-03568-4",
+    "title": "Ambient AI scribes in preference-sensitive surgery: a scoping review and provisional governance proposal",
+    "title_zh": "外科偏好敏感决策中的环境式AI文书：证据与治理",
+    "date": "2026-12-15",
+    "dateKind": "在线发表",
+    "journal": "npj Digital Medicine",
+    "topic": "临床文书；知情同意",
+    "study_type": "范围综述与治理建议",
+    "description": "综述纳入25项实证研究及2份指南。工作流收益有限且不一致，部分研究发现遗漏和虚构内容。仅2项研究满足全部适用评价标准，治理建议尚未形成共识。",
+    "source_url": "https://www.nature.com/articles/s41746-026-03568-4",
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.nature.com/articles/s41746-026-03568-4"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1038/s41746-026-03568-4"
+      }
+    ],
+    "verifiedOn": "2026-12-21",
+    "verification_scope": "期刊题录与出版商提交的Crossref摘要；未精读全文",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "麻醉AI科研简报",
+    "site_catalog_id": "doi-10-1038-s41746-026-03568-4",
+    "selected": true,
+    "full_text_review_pending": true,
+    "brief_dates": [
+      "2026-12-21"
+    ],
+    "brief_date_sources": {
+      "2026-12-21": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-21"
+    ],
+    "selection_source": "麻醉AI科研简报"
+  },
+  {
+    "id": "pubmed-43217489",
+    "pmid": "43217489",
+    "doi": "10.2147/NDT.S665584",
+    "title": "Prescription Opioids and Benzodiazepines in Older Adults: A Narrative Review of Adverse Drug Reactions, Misuse, Addiction Risk, and Strategies for Prevention.",
+    "title_zh": "",
+    "journal": "Neuropsychiatric disease and treatment",
+    "date": "2026-12-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217489/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-21"
   },
   {
     "id": "pubmed-43187372",
@@ -2224,6 +2353,21 @@
     "selection_source": "麻醉AI科研简报"
   },
   {
+    "id": "pubmed-43214303",
+    "pmid": "43214303",
+    "doi": "10.5492/wjccm.125980",
+    "title": "Artificial intelligence in neurocritical care medical rounds.",
+    "title_zh": "",
+    "journal": "World journal of critical care medicine",
+    "date": "2026-12-09",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43214303/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-21"
+  },
+  {
     "id": "pubmed-43153638",
     "pmid": "43153638",
     "doi": "10.2196/105230",
@@ -3258,6 +3402,21 @@
     }
   },
   {
+    "id": "pubmed-43213798",
+    "pmid": "43213798",
+    "doi": "10.3389/fmed.2026.1983223",
+    "title": "Predictive value of sarcopenia-related indicators and bone mineral density for vertebral refracture after PKP: a multicenter exploratory machine learning study.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-04",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43213798/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-21"
+  },
+  {
     "id": "pubmed-43130582",
     "pmid": "43130582",
     "doi": "10.1002/advs.79063",
@@ -3402,6 +3561,44 @@
     "site_catalog_id": "pubmed-43207713",
     "selected": false,
     "full_text_review_pending": true
+  },
+  {
+    "id": "doi-10-1038-s41591-026-04795-8",
+    "ingested_date": "2026-12-21",
+    "doi": "10.1038/s41591-026-04795-8",
+    "title": "Is medicine ready for agentic AI?",
+    "title_zh": "医疗系统准备好使用自主智能体了吗？",
+    "date": "2026-12-03",
+    "dateKind": "在线发表",
+    "journal": "Nature Medicine",
+    "topic": "智能体；临床监督",
+    "study_type": "新闻特写与专家访谈",
+    "description": "报道讨论自主AI进入医院工作流程后，临床监督、安全和责任分配面临的问题。非原创疗效研究，仅作背景阅读。",
+    "source_url": "https://www.nature.com/articles/s41591-026-04795-8",
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.nature.com/articles/s41591-026-04795-8"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1038/s41591-026-04795-8"
+      }
+    ],
+    "verifiedOn": "2026-12-21",
+    "verification_scope": "出版商题录及公开导语",
+    "status": "补充阅读·出版商导语已核验",
+    "needs_review": false,
+    "source_type": "麻醉AI科研简报",
+    "site_catalog_id": "doi-10-1038-s41591-026-04795-8",
+    "selected": false,
+    "full_text_review_pending": true,
+    "brief_dates": [
+      "2026-12-21"
+    ],
+    "brief_date_sources": {
+      "2026-12-21": "麻醉AI科研简报"
+    }
   },
   {
     "id": "pubmed-43125966",
@@ -3716,6 +3913,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43217117",
+    "pmid": "43217117",
+    "doi": "10.1177/20552076261514647",
+    "title": "An interpretable machine learning model for predicting in-hospital mortality in sepsis patients complicated by venous thromboembolism: A multicenter retrospective study.",
+    "title_zh": "",
+    "journal": "Digital health",
+    "date": "2026-12-02",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217117/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-21"
   },
   {
     "id": "pubmed-43083744",
@@ -9418,6 +9630,21 @@
     "ingested_date": "2026-12-20"
   },
   {
+    "id": "pubmed-43217093",
+    "pmid": "43217093",
+    "doi": "10.1177/20552076261503885",
+    "title": "Early prediction of bronchopulmonary dysplasia in preterm infants using NICU data and interpretable machine learning.",
+    "title_zh": "",
+    "journal": "Digital health",
+    "date": "2026-11-10",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217093/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-21"
+  },
+  {
     "id": "pubmed-43001843",
     "pmid": "43001843",
     "doi": "10.4081/aiua.2026.16295",
@@ -13678,6 +13905,39 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-27"
+  },
+  {
+    "id": "pubmed-43030444",
+    "ingested_date": "2026-12-21",
+    "doi": "10.3390/jcm15218300",
+    "pmid": "43030444",
+    "title": "Propofol Target-Controlled Infusion with the Eleveld Model in Opioid-Sparing and Opioid-Free Anaesthesia: A Narrative Review",
+    "title_zh": "少阿片及无阿片麻醉中的Eleveld丙泊酚靶控输注",
+    "date": "2026-10-25",
+    "dateKind": "在线发表",
+    "journal": "Journal of Clinical Medicine",
+    "topic": "精准麻醉；丙泊酚；TCI",
+    "study_type": "叙述性综述",
+    "description": "不同辅助用药对丙泊酚需求与脑电指标的影响不一致，简单的合并用药标记难以描述全部差异。非系统综述，不能据此确定统一的剂量修正系数。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43030444/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43030444/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.3390/jcm15218300"
+      }
+    ],
+    "verifiedOn": "2026-12-21",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-43030444",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-42907224",
@@ -21449,6 +21709,39 @@
     "ingested_date": "2026-12-16"
   },
   {
+    "id": "pubmed-42697443",
+    "ingested_date": "2026-12-21",
+    "doi": "10.1016/j.ejps.2026.107659",
+    "pmid": "42697443",
+    "title": "Systematic evaluation of propofol population pharmacokinetic models and development of a literature-supported new meta-model for critically ill preterm and term neonates",
+    "title_zh": "重症早产儿与足月儿丙泊酚群体药代模型比较",
+    "date": "2026-09-04",
+    "dateKind": "在线发表",
+    "journal": "European Journal of Pharmaceutical Sciences",
+    "topic": "精准麻醉；新生儿；丙泊酚",
+    "study_type": "模型评价与开发",
+    "description": "40名新生儿中，既有模型未能充分描述浓度变化，作者引入文献先验构建新模型。新模型仍需独立队列验证。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42697443/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42697443/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.ejps.2026.107659"
+      }
+    ],
+    "verifiedOn": "2026-12-21",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-42697443",
+    "selected": false,
+    "full_text_review_pending": true
+  },
+  {
     "id": "pubmed-42905115",
     "pmid": "42905115",
     "doi": "10.2106/JBJS.25.01324",
@@ -21575,6 +21868,39 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-14"
+  },
+  {
+    "id": "pubmed-42687012",
+    "ingested_date": "2026-12-21",
+    "doi": "10.1007/s00540-026-03887-6",
+    "pmid": "42687012",
+    "title": "The predictive performance of the Marsh model for propofol target-controlled infusion during laparoscopic surgery with liver retraction",
+    "title_zh": "腹腔镜胃切除术中肝牵拉与Marsh模型预测误差",
+    "date": "2026-09-02",
+    "dateKind": "在线发表",
+    "journal": "Journal of Anesthesia",
+    "topic": "精准麻醉；丙泊酚；TCI",
+    "study_type": "术中药代模型评价",
+    "description": "16名患者155次测量中，绝对预测误差中位数为20.4%。肝牵拉与预测误差升高10个百分点相关。样本小，校正方程只做了内部验证。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42687012/",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42687012/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s00540-026-03887-6"
+      }
+    ],
+    "verifiedOn": "2026-12-21",
+    "verification_scope": "PubMed题录及摘要",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "source_type": "独立检索",
+    "site_catalog_id": "pubmed-42687012",
+    "selected": false,
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-42960996",
@@ -26743,226 +27069,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "doi-10-1038-s41598-026-81766-6",
-    "ingested_date": "2026-12-21",
-    "doi": "10.1038/s41598-026-81766-6",
-    "title": "A multimodal large language model framework for early sepsis detection in ICU patients using EHR text, vital signs, and laboratory biomarkers",
-    "title_zh": "临床文本、生命体征和检验指标联合识别ICU脓毒症",
-    "date": "2026-12-16",
-    "dateKind": "在线发表",
-    "journal": "Scientific Reports",
-    "topic": "脓毒症；多模态预测",
-    "study_type": "多数据库回顾性模型研究",
-    "description": "研究整合三个数据库超过14.8万次ICU入院记录。SepsisMamba-LLM在MIMIC-IV的AUROC为0.967，AUPRC为0.814。误报窗口为估算值，尚需前瞻性验证实际报警负担及临床获益。",
-    "source_url": "https://www.nature.com/articles/s41598-026-81766-6",
-    "sources": [
-      {
-        "label": "期刊原文",
-        "url": "https://www.nature.com/articles/s41598-026-81766-6"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1038/s41598-026-81766-6"
-      }
-    ],
-    "verifiedOn": "2026-12-21",
-    "verification_scope": "期刊题录与出版商提交的Crossref摘要；未精读全文",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "source_type": "麻醉AI科研简报",
-    "site_catalog_id": "doi-10-1038-s41598-026-81766-6",
-    "selected": true,
-    "full_text_review_pending": true,
-    "brief_dates": [
-      "2026-12-21"
-    ],
-    "brief_date_sources": {
-      "2026-12-21": "麻醉AI科研简报"
-    },
-    "selection_dates": [
-      "2026-12-21"
-    ],
-    "selection_source": "麻醉AI科研简报"
-  },
-  {
-    "id": "doi-10-1038-s41746-026-03568-4",
-    "ingested_date": "2026-12-21",
-    "doi": "10.1038/s41746-026-03568-4",
-    "title": "Ambient AI scribes in preference-sensitive surgery: a scoping review and provisional governance proposal",
-    "title_zh": "外科偏好敏感决策中的环境式AI文书：证据与治理",
-    "date": "2026-12-15",
-    "dateKind": "在线发表",
-    "journal": "npj Digital Medicine",
-    "topic": "临床文书；知情同意",
-    "study_type": "范围综述与治理建议",
-    "description": "综述纳入25项实证研究及2份指南。工作流收益有限且不一致，部分研究发现遗漏和虚构内容。仅2项研究满足全部适用评价标准，治理建议尚未形成共识。",
-    "source_url": "https://www.nature.com/articles/s41746-026-03568-4",
-    "sources": [
-      {
-        "label": "期刊原文",
-        "url": "https://www.nature.com/articles/s41746-026-03568-4"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1038/s41746-026-03568-4"
-      }
-    ],
-    "verifiedOn": "2026-12-21",
-    "verification_scope": "期刊题录与出版商提交的Crossref摘要；未精读全文",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "source_type": "麻醉AI科研简报",
-    "site_catalog_id": "doi-10-1038-s41746-026-03568-4",
-    "selected": true,
-    "full_text_review_pending": true,
-    "brief_dates": [
-      "2026-12-21"
-    ],
-    "brief_date_sources": {
-      "2026-12-21": "麻醉AI科研简报"
-    },
-    "selection_dates": [
-      "2026-12-21"
-    ],
-    "selection_source": "麻醉AI科研简报"
-  },
-  {
-    "id": "doi-10-1038-s41591-026-04795-8",
-    "ingested_date": "2026-12-21",
-    "doi": "10.1038/s41591-026-04795-8",
-    "title": "Is medicine ready for agentic AI?",
-    "title_zh": "医疗系统准备好使用自主智能体了吗？",
-    "date": "2026-12-03",
-    "dateKind": "在线发表",
-    "journal": "Nature Medicine",
-    "topic": "智能体；临床监督",
-    "study_type": "新闻特写与专家访谈",
-    "description": "报道讨论自主AI进入医院工作流程后，临床监督、安全和责任分配面临的问题。非原创疗效研究，仅作背景阅读。",
-    "source_url": "https://www.nature.com/articles/s41591-026-04795-8",
-    "sources": [
-      {
-        "label": "期刊原文",
-        "url": "https://www.nature.com/articles/s41591-026-04795-8"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1038/s41591-026-04795-8"
-      }
-    ],
-    "verifiedOn": "2026-12-21",
-    "verification_scope": "出版商题录及公开导语",
-    "status": "补充阅读·出版商导语已核验",
-    "needs_review": false,
-    "source_type": "麻醉AI科研简报",
-    "site_catalog_id": "doi-10-1038-s41591-026-04795-8",
-    "selected": false,
-    "full_text_review_pending": true,
-    "brief_dates": [
-      "2026-12-21"
-    ],
-    "brief_date_sources": {
-      "2026-12-21": "麻醉AI科研简报"
-    }
-  },
-  {
-    "id": "pubmed-42687012",
-    "ingested_date": "2026-12-21",
-    "doi": "10.1007/s00540-026-03887-6",
-    "pmid": "42687012",
-    "title": "The predictive performance of the Marsh model for propofol target-controlled infusion during laparoscopic surgery with liver retraction",
-    "title_zh": "腹腔镜胃切除术中肝牵拉与Marsh模型预测误差",
-    "date": "2026-09-02",
-    "dateKind": "在线发表",
-    "journal": "Journal of Anesthesia",
-    "topic": "精准麻醉；丙泊酚；TCI",
-    "study_type": "术中药代模型评价",
-    "description": "16名患者155次测量中，绝对预测误差中位数为20.4%。肝牵拉与预测误差升高10个百分点相关。样本小，校正方程只做了内部验证。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42687012/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42687012/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1007/s00540-026-03887-6"
-      }
-    ],
-    "verifiedOn": "2026-12-21",
-    "verification_scope": "PubMed题录及摘要",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "source_type": "独立检索",
-    "site_catalog_id": "pubmed-42687012",
-    "selected": false,
-    "full_text_review_pending": true
-  },
-  {
-    "id": "pubmed-42697443",
-    "ingested_date": "2026-12-21",
-    "doi": "10.1016/j.ejps.2026.107659",
-    "pmid": "42697443",
-    "title": "Systematic evaluation of propofol population pharmacokinetic models and development of a literature-supported new meta-model for critically ill preterm and term neonates",
-    "title_zh": "重症早产儿与足月儿丙泊酚群体药代模型比较",
-    "date": "2026-09-04",
-    "dateKind": "在线发表",
-    "journal": "European Journal of Pharmaceutical Sciences",
-    "topic": "精准麻醉；新生儿；丙泊酚",
-    "study_type": "模型评价与开发",
-    "description": "40名新生儿中，既有模型未能充分描述浓度变化，作者引入文献先验构建新模型。新模型仍需独立队列验证。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42697443/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42697443/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.ejps.2026.107659"
-      }
-    ],
-    "verifiedOn": "2026-12-21",
-    "verification_scope": "PubMed题录及摘要",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "source_type": "独立检索",
-    "site_catalog_id": "pubmed-42697443",
-    "selected": false,
-    "full_text_review_pending": true
-  },
-  {
-    "id": "pubmed-43030444",
-    "ingested_date": "2026-12-21",
-    "doi": "10.3390/jcm15218300",
-    "pmid": "43030444",
-    "title": "Propofol Target-Controlled Infusion with the Eleveld Model in Opioid-Sparing and Opioid-Free Anaesthesia: A Narrative Review",
-    "title_zh": "少阿片及无阿片麻醉中的Eleveld丙泊酚靶控输注",
-    "date": "2026-10-25",
-    "dateKind": "在线发表",
-    "journal": "Journal of Clinical Medicine",
-    "topic": "精准麻醉；丙泊酚；TCI",
-    "study_type": "叙述性综述",
-    "description": "不同辅助用药对丙泊酚需求与脑电指标的影响不一致，简单的合并用药标记难以描述全部差异。非系统综述，不能据此确定统一的剂量修正系数。",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43030444/",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43030444/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.3390/jcm15218300"
-      }
-    ],
-    "verifiedOn": "2026-12-21",
-    "verification_scope": "PubMed题录及摘要",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "source_type": "独立检索",
-    "site_catalog_id": "pubmed-43030444",
-    "selected": false,
-    "full_text_review_pending": true
   }
 ]
