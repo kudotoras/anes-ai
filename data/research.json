@@ -607,11 +607,11 @@
     "topic": "麻醉",
     "study_type": "系统综述",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
-    "status": "题录已核对·内容待核实",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-18",
     "dateKind": "PubMed题录日期",
-    "description": "出版商元数据确认题名及综述类型，未核对全文或汇总结局。",
+    "description": "14项研究主要涉及麻醉深度和丙泊酚自动给药，仅21.4%开展外部验证。检索止于2024年8月，研究异质性大，不能据此推断常规实施效果。",
     "sources": [
       {
         "label": "PubMed",
@@ -622,13 +622,23 @@
         "url": "https://doi.org/10.1016/j.accpm.2026.102030"
       }
     ],
-    "verifiedOn": "2026-12-19",
-    "verification_scope": "Crossref题录；日期沿用PubMed目录，待核摘要",
-    "needs_review": true,
-    "source_type": "独立检索",
+    "verifiedOn": "2026-12-22",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "needs_review": false,
+    "source_type": "麻醉AI科研简报",
     "site_catalog_id": "pubmed-43198700",
     "selected": false,
-    "full_text_review_pending": true
+    "full_text_review_pending": true,
+    "brief_dates": [
+      "2026-12-22"
+    ],
+    "brief_date_sources": {
+      "2026-12-22": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-22"
+    ],
+    "selection_source": "麻醉AI科研简报"
   },
   {
     "id": "pubmed-43199745",
@@ -1245,7 +1255,7 @@
     "dateKind": "在线发表",
     "description": "4个模型在150例术前病例中准确复现ASA分级的比例为55.3%至66.0%；在34例全麻患者的681个报警片段中，对临床相关性的判断与规则标签一致性较低（κ 0.11至0.24）。规则标签并非独立临床裁决，术中样本小。",
     "verification_scope": "Crossref出版商题录及摘要；PubMed直读失败，未精读全文",
-    "verifiedOn": "2026-12-18",
+    "verifiedOn": "2026-12-22",
     "needs_review": true,
     "sources": [
       {
@@ -1266,7 +1276,14 @@
     "selection_dates": [
       "2026-12-18"
     ],
-    "selection_source": "独立检索精选；当日简报待生成/待对齐"
+    "selection_source": "独立检索精选；当日简报待生成/待对齐",
+    "site_catalog_id": "pubmed-43191626",
+    "brief_dates": [
+      "2026-12-22"
+    ],
+    "brief_date_sources": {
+      "2026-12-22": "麻醉AI科研简报"
+    }
   },
   {
     "id": "pubmed-43191598",
@@ -2357,15 +2374,37 @@
     "pmid": "43214303",
     "doi": "10.5492/wjccm.125980",
     "title": "Artificial intelligence in neurocritical care medical rounds.",
-    "title_zh": "",
+    "title_zh": "神经重症查房中的AI辅助记录",
     "journal": "World journal of critical care medicine",
     "date": "2026-12-09",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "自然语言处理",
+    "study_type": "实践综述",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43214303/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-21"
+    "ingested_date": "2026-12-21",
+    "description": "介绍结构化查房模板与AI辅助病程记录流程。流程描述未证明患者结局改善。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-22",
+    "verification_scope": "Crossref出版商题录及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43214303",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214303/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.5492/wjccm.125980"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.5492/wjccm.125980"
+      }
+    ]
   },
   {
     "id": "pubmed-43153638",
@@ -2619,10 +2658,14 @@
       {
         "label": "Broad Institute研究机构摘要",
         "url": "https://www.broadinstitute.org/publications/broad1385206"
+      },
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43154588/"
       }
     ],
-    "verifiedOn": "2026-12-14",
-    "verification_scope": "出版商索引摘要与作者机构摘要；原页直读失败，未精读全文",
+    "verifiedOn": "2026-12-22",
+    "verification_scope": "出版商索引摘要与作者机构摘要；原页直读失败，未精读全文；本次补核PubMed题录",
     "needs_review": true,
     "status": "摘要已核验·补查精选",
     "selected": true,
@@ -2630,11 +2673,14 @@
       "2026-12-14"
     ],
     "brief_dates": [
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-22"
     ],
     "brief_date_sources": {
-      "2026-12-14": "麻醉AI科研简报（12月10–14日补查）"
-    }
+      "2026-12-14": "麻醉AI科研简报（12月10–14日补查）",
+      "2026-12-22": "麻醉AI科研简报"
+    },
+    "site_catalog_id": "doi-10-1038-s41586-026-11510-7"
   },
   {
     "id": "pubmed-43153701",
@@ -2700,7 +2746,7 @@
     "status": "摘要已核验·未精读",
     "description": "77名腹腔镜胆囊切除患者中，瑞马唑仑组与丙泊酚组SEF95分别为17.2与12.7 Hz。药物差异可能影响脑电指标跨药物泛化；频谱亚型仅为探索性结果。",
     "verification_scope": "PubMed题录及摘要，未精读全文",
-    "verifiedOn": "2026-12-18",
+    "verifiedOn": "2026-12-22",
     "needs_review": true,
     "sources": [
       {
@@ -2717,7 +2763,14 @@
     "selection_dates": [
       "2026-12-18"
     ],
-    "selection_source": "独立检索精选；当日简报待生成/待对齐"
+    "selection_source": "独立检索精选；当日简报待生成/待对齐",
+    "site_catalog_id": "pubmed-43150694",
+    "brief_dates": [
+      "2026-12-22"
+    ],
+    "brief_date_sources": {
+      "2026-12-22": "麻醉AI科研简报"
+    }
   },
   {
     "id": "pubmed-43200901",
@@ -3919,15 +3972,37 @@
     "pmid": "43217117",
     "doi": "10.1177/20552076261514647",
     "title": "An interpretable machine learning model for predicting in-hospital mortality in sepsis patients complicated by venous thromboembolism: A multicenter retrospective study.",
-    "title_zh": "",
+    "title_zh": "脓毒症合并静脉血栓栓塞的院内死亡预测",
     "journal": "Digital health",
     "date": "2026-12-02",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "随机森林",
+    "study_type": "多中心回顾性研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217117/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-21"
+    "ingested_date": "2026-12-21",
+    "description": "模型经独立医院队列验证，但存在高估风险倾向。需前瞻性评估校准和床旁效用。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-22",
+    "verification_scope": "Crossref出版商题录及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43217117",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217117/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1177/20552076261514647"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1177/20552076261514647"
+      }
+    ]
   },
   {
     "id": "pubmed-43083744",
@@ -9634,15 +9709,37 @@
     "pmid": "43217093",
     "doi": "10.1177/20552076261503885",
     "title": "Early prediction of bronchopulmonary dysplasia in preterm infants using NICU data and interpretable machine learning.",
-    "title_zh": "",
+    "title_zh": "利用新生儿重症数据早期预测支气管肺发育不良",
     "journal": "Digital health",
     "date": "2026-11-10",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "可解释机器学习",
+    "study_type": "预测模型研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217093/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-21"
+    "ingested_date": "2026-12-21",
+    "description": "24小时随机森林AUROC为0.823，72小时XGBoost为0.833。全病程模型使用更多后续信息，不能直接作为早期预测表现。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-22",
+    "verification_scope": "Crossref出版商题录及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43217093",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217093/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1177/20552076261503885"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1177/20552076261503885"
+      }
+    ]
   },
   {
     "id": "pubmed-43001843",
@@ -19191,7 +19288,7 @@
   },
   {
     "id": "frontal-eeg-vulnerability-delirium-review-2026",
-    "pmid": "",
+    "pmid": "42832002",
     "doi": "10.1007/s10877-026-01507-y",
     "title": "Beyond processed depth targets: frontal EEG patterns, brain vulnerability, and postoperative delirium in older adults",
     "title_zh": "超越BIS数字：额部脑电、脑易损性与老年术后谵妄",
@@ -19212,9 +19309,10 @@
     "archive": false,
     "archive_review_required": false,
     "brief_dates": [
-      "2026-10-25"
+      "2026-10-25",
+      "2026-12-22"
     ],
-    "verifiedOn": "2026-10-25",
+    "verifiedOn": "2026-12-22",
     "verification": "出版商题录、摘要与全文方法/局限；检索截至2026-04-30，属于叙述性综述",
     "sources": [
       {
@@ -19235,7 +19333,11 @@
       "多模态监测"
     ],
     "site_catalog_id": "frontal-eeg-vulnerability-delirium-review-2026",
-    "provenance": []
+    "provenance": [],
+    "verification_scope": "出版商题录、摘要与全文方法/局限；检索截至2026-04-30，属于叙述性综述",
+    "brief_date_sources": {
+      "2026-12-22": "麻醉AI科研简报"
+    }
   },
   {
     "id": "pubmed-42926651",
@@ -27069,5 +27171,101 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-42247172",
+    "ingested_date": "2026-12-22",
+    "title": "Raw EEG as a viable alternative to engineered decompositions in anesthetic depth prediction",
+    "journal": "Journal of Anesthesia",
+    "date": "2026-06-05",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42247172/",
+    "title_zh": "原始脑电与分解特征预测麻醉深度",
+    "topic": "精准麻醉；神经网络",
+    "study_type": "模型比较",
+    "description": "原始脑电可保留分解可能丢失的时频信息，处理负担较低。预测监测指标不能证明改善临床结局。",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "doi": "10.1007/s00540-026-03793-x",
+    "pmid": "42247172",
+    "verifiedOn": "2026-12-22",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "site_catalog_id": "pubmed-42247172",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42247172/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s00540-026-03793-x"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-41698186",
+    "ingested_date": "2026-12-22",
+    "title": "Evidence for Nonlinear Behavior of Propofol Pharmacodynamics Using Temporal Analysis of Bispectral Index and Modulation of the Frontal Alpha Oscillation",
+    "journal": "Anesthesia & Analgesia",
+    "date": "2026-02-16",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41698186/",
+    "title_zh": "丙泊酚药效学的非线性响应",
+    "topic": "精准麻醉；BIS与额叶α振荡",
+    "study_type": "非随机剂量反应研究",
+    "description": "23名年轻患者接受药物扰动后，实测BIS均值38.2，低于模型预测的55.5。小样本机制研究，不能直接外推至高龄患者。",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "doi": "10.1213/ANE.0000000000007949",
+    "pmid": "41698186",
+    "verifiedOn": "2026-12-22",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "site_catalog_id": "pubmed-41698186",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41698186/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1213/ANE.0000000000007949"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-41982180",
+    "ingested_date": "2026-12-22",
+    "title": "Prospective clinical evaluation of the Eleveld pharmacokinetic and pharmacodynamic model of propofol for moderate-to-deep sedation in adults",
+    "journal": "European Journal of Anaesthesiology",
+    "date": "2026-04-15",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41982180/",
+    "title_zh": "成人中深度镇静中Eleveld模型的临床评估",
+    "topic": "精准麻醉；丙泊酚PK/PD",
+    "study_type": "前瞻性临床评估",
+    "description": "老年和肥胖受试者的效应室靶浓度倾向较低，术中调整较少。观察到的靶浓度分布不能替代个体化安全评估。",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "doi": "10.1097/EJA.0000000000002408",
+    "pmid": "41982180",
+    "verifiedOn": "2026-12-22",
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "site_catalog_id": "pubmed-41982180",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41982180/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1097/EJA.0000000000002408"
+      }
+    ]
   }
 ]

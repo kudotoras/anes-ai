@@ -1,60 +1,67 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-21",
+  "brief_date": "2026-12-22",
   "overall_status": "partial",
-  "brief_status": "2篇研究已补核出版商摘要，未满3篇；另1篇专家访谈仅作补充阅读。",
+  "brief_status": "简报5篇中2篇核验核心结果，MedLog已于12月14日推荐，今日不重复。正式精选1篇；其余保留为引用，核验范围含独立补查。",
   "selected_paper_ids": [
-    "doi-10-1038-s41598-026-81766-6",
-    "doi-10-1038-s41746-026-03568-4"
+    "pubmed-43198700"
   ],
   "referenced_paper_ids": [
-    "doi-10-1038-s41591-026-04795-8"
+    "pubmed-43150694",
+    "pubmed-43191626",
+    "doi-10-1038-s41586-026-11510-7",
+    "frontal-eeg-vulnerability-delirium-review-2026"
   ],
   "competition_ids": [
     "competition_df92d1669e"
   ],
   "conference_ids": [
+    "ijcai2027-ai-health",
+    "miccai2027-papers",
     "cas2027-abstracts",
+    "iars2027-late-breaking",
+    "wcpm2027-posters",
+    "anzca2027-asm",
     "tas2027-late-breaking",
-    "wcpm2027-posters"
+    "conference_95a23edf4a"
+  ],
+  "independent_paper_ids": [
+    "pubmed-42247172",
+    "pubmed-41698186",
+    "pubmed-41982180",
+    "pubmed-43217117",
+    "pubmed-43217093",
+    "pubmed-43214303"
   ],
   "sites": {
     "status": "success",
-    "revision": "a569f335-cd81-4a88-9f3c-af303bdc3ff3",
-    "verification": "236篇、38项，已逐条回读。"
+    "revision": "ab92ad1b-6a96-4639-a9a8-150efa423e14"
   },
   "github": {
-    "status": "success",
-    "data_commit": "223dc84bc20672cf5eae0efba5e536f21c935a7b",
-    "readback_commit": "64d357e12cb908151e7c27216b4e49d77869cfb6",
-    "verification": "六文件已回读，自动新增7条，原记录保留。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "两入口指向同一公开主站；1391篇、49项、53期，12月21日2篇精选已回读。"
+    "status": "partial"
   },
   "brief_catchup": {
-    "window_start": "2026-12-15",
-    "window_end": "2026-12-21",
+    "window_start": "2026-12-16",
+    "window_end": "2026-12-22",
     "status": "partial",
     "pending_items": [
-      "12月16日仅恢复两篇方法文献及机会线索，未取得完整原文。"
+      "12月16日仅恢复部分文献与机会线索，未取得完整原文。"
     ]
   },
-  "counts": {
-    "site_new_papers": 9,
-    "site_modified_papers": 0,
-    "site_new_opportunities": 0,
-    "site_modified_opportunities": 11,
-    "github_new_papers": 6,
-    "github_modified_papers": 3,
-    "github_new_opportunities": 0,
-    "github_modified_opportunities": 11,
-    "github_auto_papers": 7
-  },
   "pending_items": [
-    "两篇题录待核内容；北京赛区截止、ESICM第二日期及CAS时区待核。"
+    "部分PubMed、Nature原页和PMC直读受限，已用索引摘要或出版商元数据补核；全文待复查。",
+    "智慧医疗各赛区截止日期待各区通知。"
   ],
+  "counts": {
+    "site_added": 6,
+    "site_updated": 5,
+    "github_added": 3,
+    "github_updated": 8,
+    "opportunities_updated": 12
+  },
   "previous_syncs": [
     {
       "0": {
@@ -1294,6 +1301,64 @@
         "github_new_opportunities": 0,
         "github_modified_opportunities": 11,
         "github_auto_papers": 9
+      },
+      "pending_items": [
+        "两篇题录待核内容；北京赛区截止、ESICM第二日期及CAS时区待核。"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-21",
+      "overall_status": "partial",
+      "brief_status": "2篇研究已补核出版商摘要，未满3篇；另1篇专家访谈仅作补充阅读。",
+      "selected_paper_ids": [
+        "doi-10-1038-s41598-026-81766-6",
+        "doi-10-1038-s41746-026-03568-4"
+      ],
+      "referenced_paper_ids": [
+        "doi-10-1038-s41591-026-04795-8"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "cas2027-abstracts",
+        "tas2027-late-breaking",
+        "wcpm2027-posters"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "a569f335-cd81-4a88-9f3c-af303bdc3ff3",
+        "verification": "236篇、38项，已逐条回读。"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "223dc84bc20672cf5eae0efba5e536f21c935a7b",
+        "readback_commit": "64d357e12cb908151e7c27216b4e49d77869cfb6",
+        "verification": "六文件已回读，自动新增7条，原记录保留。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "两入口指向同一公开主站；1391篇、49项、53期，12月21日2篇精选已回读。"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-15",
+        "window_end": "2026-12-21",
+        "status": "partial",
+        "pending_items": [
+          "12月16日仅恢复两篇方法文献及机会线索，未取得完整原文。"
+        ]
+      },
+      "counts": {
+        "site_new_papers": 9,
+        "site_modified_papers": 0,
+        "site_new_opportunities": 0,
+        "site_modified_opportunities": 11,
+        "github_new_papers": 6,
+        "github_modified_papers": 3,
+        "github_new_opportunities": 0,
+        "github_modified_opportunities": 11,
+        "github_auto_papers": 7
       },
       "pending_items": [
         "两篇题录待核内容；北京赛区截止、ESICM第二日期及CAS时区待核。"

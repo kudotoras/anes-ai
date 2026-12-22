@@ -1241,5 +1241,47 @@
       "pubmed-43211619",
       "pubmed-43212216"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [
+      "pubmed-43198700"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43198700"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "referenced_paper_ids": [
+      "pubmed-43150694",
+      "pubmed-43191626",
+      "doi-10-1038-s41586-026-11510-7",
+      "frontal-eeg-vulnerability-delirium-review-2026"
+    ],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "ijcai2027-ai-health",
+      "miccai2027-papers",
+      "cas2027-abstracts",
+      "iars2027-late-breaking",
+      "wcpm2027-posters",
+      "anzca2027-asm",
+      "tas2027-late-breaking",
+      "conference_95a23edf4a"
+    ],
+    "competition_count": 1,
+    "conference_count": 8,
+    "source_url": "data/daily_briefs/2026-12-22.json",
+    "independent_paper_ids": [
+      "pubmed-42247172",
+      "pubmed-41698186",
+      "pubmed-41982180",
+      "pubmed-43217117",
+      "pubmed-43217093",
+      "pubmed-43214303"
+    ]
   }
 ]
