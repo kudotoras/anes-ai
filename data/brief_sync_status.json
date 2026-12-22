@@ -38,10 +38,13 @@
     "revision": "ab92ad1b-6a96-4639-a9a8-150efa423e14"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "23b042ccdade942d4e67ce95b81194014f0d0e9a",
+    "verification": "六份数据文件逐一回读一致；自动更新后旧ID全部保留，1416篇、49项机会、54期历史，人工摘要文件未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "首页跳转及/explorer/指向同一主站；公开目录、机会、历史及12月22日精选已回读。"
   },
   "brief_catchup": {
     "window_start": "2026-12-16",
@@ -53,14 +56,16 @@
   },
   "pending_items": [
     "部分PubMed、Nature原页和PMC直读受限，已用索引摘要或出版商元数据补核；全文待复查。",
-    "智慧医疗各赛区截止日期待各区通知。"
+    "智慧医疗各赛区截止日期待各区通知。",
+    "12月16日简报原文仍不完整。"
   ],
   "counts": {
     "site_added": 6,
     "site_updated": 5,
     "github_added": 3,
     "github_updated": 8,
-    "opportunities_updated": 12
+    "opportunities_updated": 12,
+    "auto_pubmed_added": 22
   },
   "previous_syncs": [
     {
