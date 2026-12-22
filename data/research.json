@@ -190,6 +190,21 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43223750",
+    "pmid": "43223750",
+    "doi": "10.1016/j.bja.2026.10.034",
+    "title": "Patient blood management: bridging international consensus and adherence. Response to Br J Anaesth 2026; 137: 1308-10.",
+    "title_zh": "",
+    "journal": "British journal of anaesthesia",
+    "date": "2026-12-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223750/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-22"
+  },
+  {
     "id": "pubmed-43216976",
     "pmid": "43216976",
     "doi": "10.1097/MCC.0000000000001458",
@@ -275,6 +290,21 @@
     "topic": "自动题录",
     "study_type": "未人工精读",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219159/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-22"
+  },
+  {
+    "id": "pubmed-43223320",
+    "pmid": "43223320",
+    "doi": "10.1016/j.jpedsurg.2026.163660",
+    "title": "More Human, Not Less: Artificial Intelligence and the Future Profession of Paediatric Surgery-A Scoping Review.",
+    "title_zh": "",
+    "journal": "Journal of pediatric surgery",
+    "date": "2026-12-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223320/",
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-22"
@@ -494,6 +524,21 @@
     "topic": "自动题录",
     "study_type": "未人工精读",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43218590/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-22"
+  },
+  {
+    "id": "pubmed-43222870",
+    "pmid": "43222870",
+    "doi": "10.1016/j.ijotn.2026.101346",
+    "title": "Application of machine learning algorithms to predict the achievement of clinically significant outcomes after orthopaedic surgery: A scoping review.",
+    "title_zh": "",
+    "journal": "International journal of orthopaedic and trauma nursing",
+    "date": "2026-12-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222870/",
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-22"
@@ -981,6 +1026,21 @@
     "topic": "自动题录",
     "study_type": "未人工精读",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219432/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-22"
+  },
+  {
+    "id": "pubmed-43222772",
+    "pmid": "43222772",
+    "doi": "10.1016/j.artmed.2026.103600",
+    "title": "On the complementarity of quantum and classical features: Adaptive hybrid quantum-classical feature fusion for breast cancer classification.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222772/",
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-22"
