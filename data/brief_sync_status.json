@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-23",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "3篇阅读线索，正式精选不足3篇，本期未列正式精选。已补核公开摘要；术前评估试验曾于12月15日介绍。",
   "selected_paper_ids": [],
   "referenced_paper_ids": [
@@ -36,15 +36,18 @@
     "revision": "3a178bc3-b83e-4088-84bd-f2028ec0a07a"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "2b5c2c06f382b4eb6453a0a890f0fa5933a430bc",
+    "verification": "6个数据文件逐一回读一致；自动更新后旧ID全部保留，1439篇、51项机会、55期历史，人工摘要文件未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "首页跳转及/explorer/指向同一主站；公开目录、AUA及FSA、历史、12月23日3篇阅读线索已回读。"
   },
   "brief_catchup": {
     "window_start": "2026-12-17",
     "window_end": "2026-12-23",
-    "status": "partial",
+    "status": "success",
     "pending_items": []
   },
   "pending_items": [
@@ -57,7 +60,8 @@
     "github_added": 2,
     "github_updated": 7,
     "opportunities_added": 2,
-    "opportunities_updated": 11
+    "opportunities_updated": 11,
+    "auto_pubmed_added": 17
   },
   "previous_syncs": [
     {
