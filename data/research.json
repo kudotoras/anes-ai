@@ -149,30 +149,76 @@
     "pmid": "43217918",
     "doi": "10.1002/pds.70573",
     "title": "A Machine Learning Model for Predicting Early Hemodynamic Intolerance After Intravenous Amiodarone in Critically Ill Adults: Development and External Validation.",
-    "title_zh": "",
+    "title_zh": "重症患者静脉胺碘酮后早期血流动力学不耐受预测",
     "journal": "Pharmacoepidemiology and drug safety",
-    "date": "2027-01",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "date": "2026-12-20",
+    "topic": "血流动力学",
+    "study_type": "多数据库回顾性研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217918/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-22"
+    "ingested_date": "2026-12-22",
+    "issue_date": "2027-01",
+    "description": "内部与外部AUROC为0.740和0.675，外部校准斜率为0.729。机械通气患者区分度更低；需验证跨院适用性。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43217918",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217918/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1002/pds.70573"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1002/pds.70573"
+      }
+    ]
   },
   {
     "id": "pubmed-43219145",
     "pmid": "43219145",
     "doi": "10.1111/jjns.70100",
     "title": "Establishment of a Machine Learning-Based Perioperative Risk Prediction Model for Nursing Decision Optimization: Application of Heinrich's Law in Operating Room Safety Management.",
-    "title_zh": "",
+    "title_zh": "围术期护理风险预测与分级预警",
     "journal": "Japan journal of nursing science : JJNS",
-    "date": "2027-01",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "date": "2026-12-20",
+    "topic": "手术室安全",
+    "study_type": "回顾开发与前瞻实施",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219145/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-22"
+    "ingested_date": "2026-12-22",
+    "issue_date": "2027-01",
+    "description": "500例用于开发，150例用于后续实施观察；两阶段不良事件率为40%和16%。分期非随机比较，不能将变化直接归因于模型。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43219145",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219145/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1111/jjns.70100"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1111/jjns.70100"
+      }
+    ]
   },
   {
     "id": "pubmed-43052649",
@@ -518,15 +564,37 @@
     "pmid": "43218590",
     "doi": "10.1038/s41746-026-03703-1",
     "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
-    "title_zh": "",
+    "title_zh": "超声心动图质量控制对心衰预测的影响",
     "journal": "NPJ digital medicine",
     "date": "2026-12-18",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "可迁移方法：超声质控",
+    "study_type": "队列建模",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43218590/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-22"
+    "ingested_date": "2026-12-22",
+    "description": "网络与专科医师对影像适用性的判断一致性κ为0.61，影像质量影响预后预测表现。心衰队列研究，尚不能直接外推至术中超声。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43218590",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218590/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s41746-026-03703-1"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1038/s41746-026-03703-1"
+      }
+    ]
   },
   {
     "id": "pubmed-43222870",
@@ -8967,15 +9035,39 @@
     "pmid": "43032252",
     "doi": "10.1093/jamiaopen/ooag216",
     "title": "Continuous prediction of prolonged intensive care unit stay from longitudinal electronic health record data: development and external validation.",
-    "title_zh": "",
+    "title_zh": "基于纵向电子病历持续预测ICU住院延长",
     "journal": "JAMIA open",
     "date": "2026-11-13",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "住院时间",
+    "study_type": "回顾性开发与外部验证",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43032252/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-11-16"
+    "ingested_date": "2026-11-16",
+    "description": "MSHS和MIMIC-IV的宏平均AUROC分别为0.80和0.78，同条件逻辑回归为0.75和0.74。预测及决策曲线未证明实际缩短住院时间。",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "source_type": "麻醉AI科研简报",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43032252",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43032252/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1093/jamiaopen/ooag216"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-23"
+    ],
+    "brief_date_sources": {
+      "2026-12-23": "麻醉AI科研简报"
+    }
   },
   {
     "id": "pubmed-43032873",
@@ -20689,15 +20781,33 @@
     "pmid": "43194065",
     "doi": "10.1186/s12911-026-03851-0",
     "title": "Causal-chain-aligned lightweight LLM for interpretable early sepsis warning.",
-    "title_zh": "",
+    "title_zh": "轻量语言模型与脓毒症早期预警",
     "journal": "BMC medical informatics and decision making",
     "date": "2026-09-25",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "脓毒症",
+    "study_type": "回顾性模型评估",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43194065/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-22"
+    "ingested_date": "2026-12-22",
+    "description": "在PhysioNet 2019和MIMIC-IV中，预警AUC分别为0.8118和0.7780。推理链可解释性不能证明因果关系或床旁获益。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43194065",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43194065/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1186/s12911-026-03851-0"
+      }
+    ]
   },
   {
     "id": "pubmed-42927406",
@@ -20808,15 +20918,33 @@
     "pmid": "43193872",
     "doi": "10.1186/s12871-026-04243-7",
     "title": "Accurate segmentation of the serratus anterior muscle by artificial intelligence during ultrasound-guided serratus anterior plane block: an observational study.",
-    "title_zh": "",
+    "title_zh": "前锯肌平面阻滞的超声解剖结构自动分割",
     "journal": "BMC anesthesiology",
     "date": "2026-09-24",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉",
+    "study_type": "观察性研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43193872/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-22"
+    "ingested_date": "2026-12-22",
+    "description": "167例患者贡献2310幅标注图像，前锯肌分割Dice为86.85%。影像分割表现不能代替穿刺安全性或阻滞效果。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43193872",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193872/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1186/s12871-026-04243-7"
+      }
+    ]
   },
   {
     "id": "legacy-7",
@@ -20840,11 +20968,12 @@
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
     "brief_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-23"
     ],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
-    "verifiedOn": "2026-10-08",
+    "verifiedOn": "2026-12-23",
     "verification": "出版商全文",
     "sources": [
       {
@@ -20870,9 +20999,11 @@
     "site_catalog_id": "preop-rule",
     "provenance": [],
     "brief_date_sources": {
-      "2026-12-15": "麻醉AI科研简报"
+      "2026-12-15": "麻醉AI科研简报",
+      "2026-12-23": "麻醉AI科研简报"
     },
-    "pubmedCheckedOn": "2026-12-16"
+    "pubmedCheckedOn": "2026-12-16",
+    "verification_scope": "出版商全文"
   },
   {
     "id": "legacy-8",
@@ -27657,5 +27788,74 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-38376589",
+    "ingested_date": "2026-12-23",
+    "title": "Effect of remifentanil on three effect-site concentrations of propofol and their relationship during electroencephalography at loss of response, at maximum alpha power, and at onset of burst suppression: a prospective randomized trial.",
+    "journal": "Journal of Anesthesia",
+    "date": "2024-02-20",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38376589/",
+    "title_zh": "瑞芬太尼与丙泊酚三个脑电反应节点的效应室浓度",
+    "topic": "精准麻醉",
+    "study_type": "前瞻性随机试验（非AI）",
+    "description": "瑞芬太尼降低失去反应、α功率峰值和爆发抑制起始时对应的丙泊酚效应室浓度，未发现三者关系发生改变。历史补漏；限于择期手术ASA I–II级受试者，未评价闭环给药。",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "doi": "10.1007/s00540-024-03318-4",
+    "pmid": "38376589",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "site_catalog_id": "pubmed-38376589",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38376589/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s00540-024-03318-4"
+      }
+    ]
+  },
+  {
+    "id": "doi-10-1038-s44573-026-00051-9",
+    "ingested_date": "2026-12-23",
+    "title": "Credible oncology world models require action-conditioned dynamics and claim-matched evidence",
+    "journal": "Scientific Reviews",
+    "date": "2026-12-16",
+    "source_url": "https://www.nature.com/articles/s44573-026-00051-9",
+    "title_zh": "可信肿瘤世界模型的干预条件与证据要求",
+    "topic": "可迁移方法：世界模型",
+    "study_type": "批判性叙述综述",
+    "description": "综述按状态、干预、时间跨度和输出区分模型主张；所查文献未同时具备随机部署和个体状态转移的独立前瞻验证。研究对象是肿瘤学，不能据此外推麻醉给药效果。",
+    "status": "摘要已核验·未精读",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "source_type": "麻醉AI科研简报",
+    "dateKind": "在线发表",
+    "doi": "10.1038/s44573-026-00051-9",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "出版商原文节选及Crossref题录及摘要，未精读全文",
+    "site_catalog_id": "doi-10-1038-s44573-026-00051-9",
+    "sources": [
+      {
+        "label": "出版商",
+        "url": "https://www.nature.com/articles/s44573-026-00051-9"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s44573-026-00051-9"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-23"
+    ],
+    "brief_date_sources": {
+      "2026-12-23": "麻醉AI科研简报"
+    }
   }
 ]

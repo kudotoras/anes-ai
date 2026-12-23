@@ -1,16 +1,13 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-22",
+  "brief_date": "2026-12-23",
   "overall_status": "partial",
-  "brief_status": "简报5篇中2篇核验核心结果，MedLog已于12月14日推荐，今日不重复。正式精选1篇；其余保留为引用，核验范围含独立补查。",
-  "selected_paper_ids": [
-    "pubmed-43198700"
-  ],
+  "brief_status": "3篇阅读线索，正式精选不足3篇，本期未列正式精选。已补核公开摘要；术前评估试验曾于12月15日介绍。",
+  "selected_paper_ids": [],
   "referenced_paper_ids": [
-    "pubmed-43150694",
-    "pubmed-43191626",
-    "doi-10-1038-s41586-026-11510-7",
-    "frontal-eeg-vulnerability-delirium-review-2026"
+    "doi-10-1038-s44573-026-00051-9",
+    "legacy-7",
+    "pubmed-43032252"
   ],
   "competition_ids": [
     "competition_df92d1669e"
@@ -23,49 +20,44 @@
     "wcpm2027-posters",
     "anzca2027-asm",
     "tas2027-late-breaking",
-    "conference_95a23edf4a"
+    "aua2027-abstracts",
+    "fsa2027-abstracts"
   ],
   "independent_paper_ids": [
-    "pubmed-42247172",
-    "pubmed-41698186",
-    "pubmed-41982180",
-    "pubmed-43217117",
-    "pubmed-43217093",
-    "pubmed-43214303"
+    "pubmed-43217918",
+    "pubmed-43219145",
+    "pubmed-43193872",
+    "pubmed-43194065",
+    "pubmed-43218590",
+    "pubmed-38376589"
   ],
   "sites": {
     "status": "success",
-    "revision": "ab92ad1b-6a96-4639-a9a8-150efa423e14"
+    "revision": "3a178bc3-b83e-4088-84bd-f2028ec0a07a"
   },
   "github": {
-    "status": "success",
-    "data_commit": "23b042ccdade942d4e67ce95b81194014f0d0e9a",
-    "verification": "六份数据文件逐一回读一致；自动更新后旧ID全部保留，1416篇、49项机会、54期历史，人工摘要文件未变。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "首页跳转及/explorer/指向同一主站；公开目录、机会、历史及12月22日精选已回读。"
+    "status": "partial"
   },
   "brief_catchup": {
-    "window_start": "2026-12-16",
-    "window_end": "2026-12-22",
+    "window_start": "2026-12-17",
+    "window_end": "2026-12-23",
     "status": "partial",
-    "pending_items": [
-      "12月16日仅恢复部分文献与机会线索，未取得完整原文。"
-    ]
+    "pending_items": []
   },
   "pending_items": [
-    "部分PubMed、Nature原页和PMC直读受限，已用索引摘要或出版商元数据补核；全文待复查。",
-    "智慧医疗各赛区截止日期待各区通知。",
-    "12月16日简报原文仍不完整。"
+    "12月16日原文仍不完整。",
+    "JAMIA Open的Crossref请求限流，已核验PubMed摘要和期刊目录。FSA未公布截止时区。"
   ],
   "counts": {
-    "site_added": 6,
-    "site_updated": 5,
-    "github_added": 3,
-    "github_updated": 8,
-    "opportunities_updated": 12,
-    "auto_pubmed_added": 22
+    "site_added": 8,
+    "site_updated": 1,
+    "github_added": 2,
+    "github_updated": 7,
+    "opportunities_added": 2,
+    "opportunities_updated": 11
   },
   "previous_syncs": [
     {
@@ -1368,6 +1360,76 @@
       "pending_items": [
         "两篇题录待核内容；北京赛区截止、ESICM第二日期及CAS时区待核。"
       ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-22",
+      "overall_status": "partial",
+      "brief_status": "简报5篇中2篇核验核心结果，MedLog已于12月14日推荐，今日不重复。正式精选1篇；其余保留为引用，核验范围含独立补查。",
+      "selected_paper_ids": [
+        "pubmed-43198700"
+      ],
+      "referenced_paper_ids": [
+        "pubmed-43150694",
+        "pubmed-43191626",
+        "doi-10-1038-s41586-026-11510-7",
+        "frontal-eeg-vulnerability-delirium-review-2026"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "ijcai2027-ai-health",
+        "miccai2027-papers",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "wcpm2027-posters",
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "conference_95a23edf4a"
+      ],
+      "independent_paper_ids": [
+        "pubmed-42247172",
+        "pubmed-41698186",
+        "pubmed-41982180",
+        "pubmed-43217117",
+        "pubmed-43217093",
+        "pubmed-43214303"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "ab92ad1b-6a96-4639-a9a8-150efa423e14"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "23b042ccdade942d4e67ce95b81194014f0d0e9a",
+        "verification": "六份数据文件逐一回读一致；自动更新后旧ID全部保留，1416篇、49项机会、54期历史，人工摘要文件未变。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "首页跳转及/explorer/指向同一主站；公开目录、机会、历史及12月22日精选已回读。"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-16",
+        "window_end": "2026-12-22",
+        "status": "partial",
+        "pending_items": [
+          "12月16日仅恢复部分文献与机会线索，未取得完整原文。"
+        ]
+      },
+      "pending_items": [
+        "部分PubMed、Nature原页和PMC直读受限，已用索引摘要或出版商元数据补核；全文待复查。",
+        "智慧医疗各赛区截止日期待各区通知。",
+        "12月16日简报原文仍不完整。"
+      ],
+      "counts": {
+        "site_added": 6,
+        "site_updated": 5,
+        "github_added": 3,
+        "github_updated": 8,
+        "opportunities_updated": 12,
+        "auto_pubmed_added": 22
+      }
     }
   ]
 }
