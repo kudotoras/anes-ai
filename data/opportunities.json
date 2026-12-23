@@ -59,7 +59,7 @@
         "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
     "needs_review": false,
     "category": "conference",
@@ -425,7 +425,7 @@
         "url": "https://miccai.org/2026/12/01/miccai-2027-abstract-deadline/"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
     "needs_review": false,
     "category": "conference",
@@ -1453,7 +1453,7 @@
         "url": "https://www.holdings.cas.cn/tzgg2015/202609/t20260916_8283567.html"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "2026-11-02 北京科委公告起点赛全年征集，独立于已截止企业领域赛。 北京市科委公告明确起点赛全年常态征集，无统一截止。",
     "site_catalog_id": "competition-zgc-qidian-2026",
     "brief_dates": [
@@ -1788,7 +1788,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1944,7 +1944,7 @@
         "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "site_catalog_id": "sca2027-late-breaking",
     "category": "conference",
     "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
@@ -2036,7 +2036,7 @@
       }
     ],
     "status": "open",
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
     "needs_review": false,
     "brief_dates": [
@@ -2082,7 +2082,7 @@
         "url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "官网列明两轮可任选，普通轮截止2027-01-18；未列时区。",
     "needs_review": true,
     "category": "conference",
@@ -2124,7 +2124,7 @@
         "url": "https://meetings.iars.org/abstracts/submissions/"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "主办方核验：2027-01-19，时刻和时区未明示",
     "needs_review": true,
     "category": "conference",
@@ -2165,7 +2165,7 @@
         "url": "https://www.esicm.org/events/40th-annual-congress-copenhagen/"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "已核实开放日，第二日期的含义待确认。",
     "needs_review": true,
     "category": "conference",
@@ -2191,7 +2191,7 @@
         "url": "https://asm.anzca.edu.au/asm-call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "麻醉；疼痛；围术期",
@@ -2234,7 +2234,7 @@
         "url": "https://www.conferenceabstracts.com/uploads/documents/28147/2027TASAbstractSubmissionGuidelines-Late-BreakingResearch.pdf"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "胸科麻醉",
@@ -2287,7 +2287,7 @@
         "url": "https://www.auahq.org/assets/annual-meeting/2027/AUA_AM27_AbstractSubmissionGuidelines.pdf"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": "EST",
@@ -2328,7 +2328,7 @@
         "url": "https://members.fsahq.org/ap/Form/Fill/r4NNKSQP"
       }
     ],
-    "verifiedOn": "2026-12-23",
+    "verifiedOn": "2026-12-24",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2340,5 +2340,36 @@
     "brief_date_sources": {
       "2026-12-23": "麻醉AI科研简报"
     }
+  },
+  {
+    "id": "asa-nsc-2027-kyoto",
+    "title": "澳大利亚麻醉医师学会 NSC 2027 京都 · 摘要及墙报",
+    "organizer": "Australian Society of Anaesthetists",
+    "date": null,
+    "opensOn": "2026-11-20",
+    "status": "open",
+    "deadline": "2027-05-17",
+    "deadlineLabel": "2027年5月17日，时刻及时区未公布",
+    "region": "日本京都",
+    "format": "研究摘要、墙报",
+    "topics": [
+      "麻醉",
+      "围术期"
+    ],
+    "summary": "限原创，未在期刊发表或在澳大利亚及国际主要会议展示；全部作者须同意。600词含参考文献，最多3条。",
+    "takeaway": "禁止用大语言模型生成摘要；仅可校对作者撰写的内容，使用须声明。",
+    "verificationNote": "已核对官方征稿及常见问题；开放日非公告日期，具体奖项资格另查。",
+    "sources": [
+      {
+        "label": "官方征稿",
+        "url": "https://asansc.com.au/call-for-abstracts/"
+      }
+    ],
+    "verifiedOn": "2026-12-24",
+    "category": "conference",
+    "topic": "麻醉",
+    "deadline_timezone": null,
+    "source_url": "https://asansc.com.au/call-for-abstracts/",
+    "description": "限原创，未在期刊发表或在澳大利亚及国际主要会议展示；全部作者须同意。600词含参考文献，最多3条。禁止用大语言模型生成摘要；仅可校对作者撰写的内容，使用须声明。"
   }
 ]

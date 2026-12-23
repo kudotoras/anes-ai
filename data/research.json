@@ -254,15 +254,37 @@
     "pmid": "43226006",
     "doi": "10.1111/anae.70506",
     "title": "Clinical priorities for artificial intelligence in anaesthesia, peri-operative care and acute pain management: a demand signal endorsed by the Association of Anaesthetists and the Royal College of Anaesthetists.",
-    "title_zh": "",
+    "title_zh": "麻醉、围术期与急性疼痛管理的AI临床需求排序",
     "journal": "Anaesthesia",
     "date": "2026-12-22",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "临床决策支持",
+    "study_type": "调查与两轮优先级排序",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43226006/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-23"
+    "ingested_date": "2026-12-23",
+    "description": "28人完成两轮排序。受访者整体更重视术前规划和决策支持，而非术中给药自动化。来自英国和爱尔兰的需求调查，不能证明临床效果。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-24",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43226006",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226006/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1111/anae.70506"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1111/anae.70506"
+      }
+    ]
   },
   {
     "id": "pubmed-43216976",
@@ -20116,15 +20138,37 @@
     "pmid": "43224114",
     "doi": "10.1007/s00423-026-04299-6",
     "title": "Automated severity classification of neurosurgical complications in routine clinical practice using a modified Landriel-Ibáñez framework.",
-    "title_zh": "",
+    "title_zh": "基于临床描述的神经外科并发症自动分级",
     "journal": "Langenbeck's archives of surgery",
     "date": "2026-10-01",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "并发症分级",
+    "study_type": "前瞻性登记系统实施",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224114/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-23"
+    "ingested_date": "2026-12-23",
+    "description": "系统根据处置方式、相关ICU治疗、多器官衰竭和死亡等结构化描述自动分级。使用改良Landriel-Ibáñez规则，非大语言模型，也不是CCI验证。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-24",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43224114",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224114/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s00423-026-04299-6"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1007/s00423-026-04299-6"
+      }
+    ]
   },
   {
     "id": "pubmed-42897696",
@@ -21170,7 +21214,8 @@
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
     "brief_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-23"
     ],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
@@ -22045,15 +22090,37 @@
     "pmid": "43224018",
     "doi": "10.1038/s41746-026-03196-y",
     "title": "BenchECG and xECG: a benchmark and baseline for ECG foundation models.",
-    "title_zh": "",
+    "title_zh": "BenchECG与xECG：心电基础模型跨任务评价",
     "journal": "NPJ digital medicine",
     "date": "2026-09-14",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "可迁移方法：生理信号",
+    "study_type": "基准研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224018/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-23"
+    "ingested_date": "2026-12-23",
+    "description": "以8个公开数据集和10项任务评估迁移及分布外表现，xECG综合得分0.838。基准分数不代表术中监测效果。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-24",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43224018",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224018/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s41746-026-03196-y"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1038/s41746-026-03196-y"
+      }
+    ]
   },
   {
     "id": "pubmed-43224023",
@@ -28111,5 +28178,101 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-42008773",
+    "ingested_date": "2026-12-24",
+    "title": "AI-Driven Real-Time Hyperlactatemia Prediction in ICU: A Multi-Cohort International Retrospective Study with External Validation.",
+    "journal": "Shock",
+    "date": "2026-04-08",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42008773/",
+    "title_zh": "多队列实时预测ICU高乳酸血症",
+    "topic": "动态预警",
+    "study_type": "多中心回顾性研究",
+    "description": "每小时更新预测；6小时模型在eICU和HiRID的外部AUROC分别为0.772和0.823，AUPRC分别为0.295和0.246。12月1日刊期，4月已上线；限于有较密集乳酸测量的患者，未验证干预获益。",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "doi": "10.1097/SHK.0000000000002858",
+    "pmid": "42008773",
+    "verifiedOn": "2026-12-24",
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "site_catalog_id": "pubmed-42008773",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42008773/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1097/SHK.0000000000002858"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-37247817",
+    "ingested_date": "2026-12-24",
+    "title": "Accuracy of closed-loop and open-loop propofol delivery systems by bispectral index monitoring in breast surgery patients: a prospective randomized trial.",
+    "journal": "Brazilian Journal of Anesthesiology",
+    "date": "2023-05-27",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37247817/",
+    "title_zh": "乳腺手术中BIS监测下丙泊酚闭环与开环给药",
+    "topic": "精准麻醉",
+    "study_type": "前瞻性随机试验",
+    "description": "156例患者中，闭环与开环组BIS 40–60时间占比为68.7%和66.7%，差异无统计学意义；闭环组丙泊酚用量更高。历史补漏。综合控制评分改善不等于目标区间时间延长。",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "doi": "10.1016/j.bjane.2023.05.003",
+    "pmid": "37247817",
+    "verifiedOn": "2026-12-24",
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "site_catalog_id": "pubmed-37247817",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37247817/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bjane.2023.05.003"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-38112878",
+    "ingested_date": "2026-12-24",
+    "title": "Implementation of a Bayesian based advisory tool for target-controlled infusion of propofol using qCON as control variable.",
+    "journal": "Journal of Clinical Monitoring and Computing",
+    "date": "2023-12-19",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38112878/",
+    "title_zh": "以qCON为反馈的贝叶斯丙泊酚靶控输注建议系统",
+    "topic": "精准麻醉",
+    "study_type": "单盲随机试验",
+    "description": "100例患者中，对照与建议组维持期qCON 35–55的时间占比为84%与90%，P=0.15。历史补漏。医生可调整泵设置，研究评价的是辅助建议，未证实主要终点改善。",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "doi": "10.1007/s10877-023-01106-1",
+    "pmid": "38112878",
+    "verifiedOn": "2026-12-24",
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "site_catalog_id": "pubmed-38112878",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38112878/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10877-023-01106-1"
+      }
+    ]
   }
 ]

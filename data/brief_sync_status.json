@@ -1,67 +1,50 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-23",
-  "overall_status": "success",
-  "brief_status": "3篇阅读线索，正式精选不足3篇，本期未列正式精选。已补核公开摘要；术前评估试验曾于12月15日介绍。",
-  "selected_paper_ids": [],
-  "referenced_paper_ids": [
-    "doi-10-1038-s44573-026-00051-9",
-    "legacy-7",
-    "pubmed-43032252"
-  ],
-  "competition_ids": [
-    "competition_df92d1669e"
-  ],
-  "conference_ids": [
-    "ijcai2027-ai-health",
-    "miccai2027-papers",
-    "cas2027-abstracts",
-    "iars2027-late-breaking",
-    "wcpm2027-posters",
-    "anzca2027-asm",
-    "tas2027-late-breaking",
-    "aua2027-abstracts",
-    "fsa2027-abstracts"
-  ],
+  "brief_date": "2026-12-24",
+  "overall_status": "partial",
+  "brief_status": "当日简报待生成/待对齐",
   "independent_paper_ids": [
-    "pubmed-43217918",
-    "pubmed-43219145",
-    "pubmed-43193872",
-    "pubmed-43194065",
-    "pubmed-43218590",
-    "pubmed-38376589"
+    "pubmed-43226006",
+    "pubmed-43224114",
+    "pubmed-43224018",
+    "pubmed-42008773",
+    "pubmed-37247817",
+    "pubmed-38112878"
+  ],
+  "independent_conference_ids": [
+    "asa-nsc-2027-kyoto"
   ],
   "sites": {
     "status": "success",
-    "revision": "3a178bc3-b83e-4088-84bd-f2028ec0a07a"
+    "revision": "27c93131-0cf5-4345-b769-1f477cba8b8f",
+    "scope": "独立检索"
   },
   "github": {
-    "status": "success",
-    "data_commit": "2b5c2c06f382b4eb6453a0a890f0fa5933a430bc",
-    "verification": "6个数据文件逐一回读一致；自动更新后旧ID全部保留，1439篇、51项机会、55期历史，人工摘要文件未变。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "首页跳转及/explorer/指向同一主站；公开目录、AUA及FSA、历史、12月23日3篇阅读线索已回读。"
+    "status": "partial"
   },
   "brief_catchup": {
     "window_start": "2026-12-17",
     "window_end": "2026-12-23",
-    "status": "success",
-    "pending_items": []
+    "status": "partial",
+    "repaired": [
+      "legacy-7"
+    ]
   },
   "pending_items": [
-    "12月16日原文仍不完整。",
-    "JAMIA Open的Crossref请求限流，已核验PubMed摘要和期刊目录。FSA未公布截止时区。"
+    "12月24日简报待生成/待对齐",
+    "12月16日简报原文仍不完整。",
+    "部分PubMed新题录搜索未命中，采用出版商元数据；Shock首页及FSA投稿表直读失败，已查出版商目录和学会官网。"
   ],
   "counts": {
-    "site_added": 8,
-    "site_updated": 1,
-    "github_added": 2,
-    "github_updated": 7,
-    "opportunities_added": 2,
-    "opportunities_updated": 11,
-    "auto_pubmed_added": 17
+    "site_added": 6,
+    "site_updated": 0,
+    "github_added": 3,
+    "github_updated": 4,
+    "opportunities_added": 1,
+    "opportunities_updated": 13
   },
   "previous_syncs": [
     {
@@ -1433,6 +1416,72 @@
         "github_updated": 8,
         "opportunities_updated": 12,
         "auto_pubmed_added": 22
+      }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-23",
+      "overall_status": "success",
+      "brief_status": "3篇阅读线索，正式精选不足3篇，本期未列正式精选。已补核公开摘要；术前评估试验曾于12月15日介绍。",
+      "selected_paper_ids": [],
+      "referenced_paper_ids": [
+        "doi-10-1038-s44573-026-00051-9",
+        "legacy-7",
+        "pubmed-43032252"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "ijcai2027-ai-health",
+        "miccai2027-papers",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "wcpm2027-posters",
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "aua2027-abstracts",
+        "fsa2027-abstracts"
+      ],
+      "independent_paper_ids": [
+        "pubmed-43217918",
+        "pubmed-43219145",
+        "pubmed-43193872",
+        "pubmed-43194065",
+        "pubmed-43218590",
+        "pubmed-38376589"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "3a178bc3-b83e-4088-84bd-f2028ec0a07a"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "2b5c2c06f382b4eb6453a0a890f0fa5933a430bc",
+        "verification": "6个数据文件逐一回读一致；自动更新后旧ID全部保留，1439篇、51项机会、55期历史，人工摘要文件未变。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "首页跳转及/explorer/指向同一主站；公开目录、AUA及FSA、历史、12月23日3篇阅读线索已回读。"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-17",
+        "window_end": "2026-12-23",
+        "status": "success",
+        "pending_items": []
+      },
+      "pending_items": [
+        "12月16日原文仍不完整。",
+        "JAMIA Open的Crossref请求限流，已核验PubMed摘要和期刊目录。FSA未公布截止时区。"
+      ],
+      "counts": {
+        "site_added": 8,
+        "site_updated": 1,
+        "github_added": 2,
+        "github_updated": 7,
+        "opportunities_added": 2,
+        "opportunities_updated": 11,
+        "auto_pubmed_added": 17
       }
     }
   ]
