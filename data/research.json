@@ -145,80 +145,19 @@
     "ingested_date": "2026-12-14"
   },
   {
-    "id": "pubmed-43217918",
-    "pmid": "43217918",
-    "doi": "10.1002/pds.70573",
-    "title": "A Machine Learning Model for Predicting Early Hemodynamic Intolerance After Intravenous Amiodarone in Critically Ill Adults: Development and External Validation.",
-    "title_zh": "重症患者静脉胺碘酮后早期血流动力学不耐受预测",
-    "journal": "Pharmacoepidemiology and drug safety",
-    "date": "2026-12-20",
-    "topic": "血流动力学",
-    "study_type": "多数据库回顾性研究",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217918/",
-    "status": "摘要已核验·未精读",
+    "id": "pubmed-43225025",
+    "pmid": "43225025",
+    "doi": "10.1111/nicc.70818",
+    "title": "Measuring Low-Value Care Across Adult, Paediatric and Neonatal Intensive Care: A Scoping Review.",
+    "title_zh": "",
+    "journal": "Nursing in critical care",
+    "date": "2027-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43225025/",
+    "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-22",
-    "issue_date": "2027-01",
-    "description": "内部与外部AUROC为0.740和0.675，外部校准斜率为0.729。机械通气患者区分度更低；需验证跨院适用性。",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "source_type": "独立检索",
-    "dateKind": "在线发表",
-    "verifiedOn": "2026-12-23",
-    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
-    "site_catalog_id": "pubmed-43217918",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43217918/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1002/pds.70573"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1002/pds.70573"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-43219145",
-    "pmid": "43219145",
-    "doi": "10.1111/jjns.70100",
-    "title": "Establishment of a Machine Learning-Based Perioperative Risk Prediction Model for Nursing Decision Optimization: Application of Heinrich's Law in Operating Room Safety Management.",
-    "title_zh": "围术期护理风险预测与分级预警",
-    "journal": "Japan journal of nursing science : JJNS",
-    "date": "2026-12-20",
-    "topic": "手术室安全",
-    "study_type": "回顾开发与前瞻实施",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219145/",
-    "status": "摘要已核验·未精读",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-22",
-    "issue_date": "2027-01",
-    "description": "500例用于开发，150例用于后续实施观察；两阶段不良事件率为40%和16%。分期非随机比较，不能将变化直接归因于模型。",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "source_type": "独立检索",
-    "dateKind": "在线发表",
-    "verifiedOn": "2026-12-23",
-    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
-    "site_catalog_id": "pubmed-43219145",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43219145/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1111/jjns.70100"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1111/jjns.70100"
-      }
-    ]
+    "ingested_date": "2026-12-23"
   },
   {
     "id": "pubmed-43052649",
@@ -236,6 +175,36 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-43226951",
+    "pmid": "43226951",
+    "doi": "10.1007/978-3-032-42648-2_25",
+    "title": "5-ALA and Oxygenation-Based Intraoperative Imaging of Glioma: Interest for Deciphering Tumor Heterogeneity and Guiding Patient Care-A Review.",
+    "title_zh": "",
+    "journal": "Advances in experimental medicine and biology",
+    "date": "2027",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43226951/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43226007",
+    "pmid": "43226007",
+    "doi": "10.1515/cclm-2026-1793",
+    "title": "Integration of PA-100 into an AI-supported diagnostic pathway for urinary tract infection in the emergency department.",
+    "title_zh": "",
+    "journal": "Clinical chemistry and laboratory medicine",
+    "date": "2026-12-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43226007/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
     "id": "pubmed-43223750",
     "pmid": "43223750",
     "doi": "10.1016/j.bja.2026.10.034",
@@ -249,6 +218,51 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-22"
+  },
+  {
+    "id": "pubmed-43227382",
+    "pmid": "43227382",
+    "doi": "10.1200/CCI-26-00183",
+    "title": "Prediction of Postoperative Length of Stay After Cancer Surgery Using a Task-Based, Adaptive Machine Learning Approach.",
+    "title_zh": "",
+    "journal": "JCO clinical cancer informatics",
+    "date": "2026-12-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43227382/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43226828",
+    "pmid": "43226828",
+    "doi": "10.1007/s00391-026-02692-w",
+    "title": "[Supporting surgery with geriatric co-management and AI : Experiences with machine learning in geriatrics].",
+    "title_zh": "",
+    "journal": "Zeitschrift fur Gerontologie und Geriatrie",
+    "date": "2026-12-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43226828/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43226006",
+    "pmid": "43226006",
+    "doi": "10.1111/anae.70506",
+    "title": "Clinical priorities for artificial intelligence in anaesthesia, peri-operative care and acute pain management: a demand signal endorsed by the Association of Anaesthetists and the Royal College of Anaesthetists.",
+    "title_zh": "",
+    "journal": "Anaesthesia",
+    "date": "2026-12-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43226006/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
   },
   {
     "id": "pubmed-43216976",
@@ -354,6 +368,127 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-22"
+  },
+  {
+    "id": "pubmed-43224532",
+    "pmid": "43224532",
+    "doi": "10.1186/s40364-026-01071-2",
+    "title": "A four-variable score for venous thromboembolism risk assessment at 24 hours after neurosurgery: development and validation.",
+    "title_zh": "",
+    "journal": "Biomarker research",
+    "date": "2026-12-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224532/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43224148",
+    "pmid": "43224148",
+    "doi": "10.1007/s43390-026-01615-4",
+    "title": "Preoperative health profiles added no detectable risk information beyond ASA class and frailty in long-construct thoracolumbar fusion: a national cohort study.",
+    "title_zh": "",
+    "journal": "Spine deformity",
+    "date": "2026-12-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224148/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43224633",
+    "pmid": "43224633",
+    "doi": "10.1093/neuonc/noag323",
+    "title": "A Hybrid CNN-Transformer Architecture for Improved Prediction of 1p/19q Codeletion in IDH-mutant Gliomas: A Pilot Multi-Center Study.",
+    "title_zh": "",
+    "journal": "Neuro-oncology",
+    "date": "2026-12-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224633/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43217918",
+    "pmid": "43217918",
+    "doi": "10.1002/pds.70573",
+    "title": "A Machine Learning Model for Predicting Early Hemodynamic Intolerance After Intravenous Amiodarone in Critically Ill Adults: Development and External Validation.",
+    "title_zh": "重症患者静脉胺碘酮后早期血流动力学不耐受预测",
+    "journal": "Pharmacoepidemiology and drug safety",
+    "date": "2026-12-20",
+    "topic": "血流动力学",
+    "study_type": "多数据库回顾性研究",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217918/",
+    "status": "摘要已核验·未精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-22",
+    "issue_date": "2027-01",
+    "description": "内部与外部AUROC为0.740和0.675，外部校准斜率为0.729。机械通气患者区分度更低；需验证跨院适用性。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43217918",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217918/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1002/pds.70573"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1002/pds.70573"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-43219145",
+    "pmid": "43219145",
+    "doi": "10.1111/jjns.70100",
+    "title": "Establishment of a Machine Learning-Based Perioperative Risk Prediction Model for Nursing Decision Optimization: Application of Heinrich's Law in Operating Room Safety Management.",
+    "title_zh": "围术期护理风险预测与分级预警",
+    "journal": "Japan journal of nursing science : JJNS",
+    "date": "2026-12-20",
+    "topic": "手术室安全",
+    "study_type": "回顾开发与前瞻实施",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219145/",
+    "status": "摘要已核验·未精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-22",
+    "issue_date": "2027-01",
+    "description": "500例用于开发，150例用于后续实施观察；两阶段不良事件率为40%和16%。分期非随机比较，不能将变化直接归因于模型。",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "site_catalog_id": "pubmed-43219145",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219145/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1111/jjns.70100"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1111/jjns.70100"
+      }
+    ]
   },
   {
     "id": "doi-10-1038-s41746-026-03708-w",
@@ -1112,6 +1247,43 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-22"
+  },
+  {
+    "id": "doi-10-1038-s44573-026-00051-9",
+    "ingested_date": "2026-12-23",
+    "title": "Credible oncology world models require action-conditioned dynamics and claim-matched evidence",
+    "journal": "Scientific Reviews",
+    "date": "2026-12-16",
+    "source_url": "https://www.nature.com/articles/s44573-026-00051-9",
+    "title_zh": "可信肿瘤世界模型的干预条件与证据要求",
+    "topic": "可迁移方法：世界模型",
+    "study_type": "批判性叙述综述",
+    "description": "综述按状态、干预、时间跨度和输出区分模型主张；所查文献未同时具备随机部署和个体状态转移的独立前瞻验证。研究对象是肿瘤学，不能据此外推麻醉给药效果。",
+    "status": "摘要已核验·未精读",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "source_type": "麻醉AI科研简报",
+    "dateKind": "在线发表",
+    "doi": "10.1038/s44573-026-00051-9",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "出版商原文节选及Crossref题录及摘要，未精读全文",
+    "site_catalog_id": "doi-10-1038-s44573-026-00051-9",
+    "sources": [
+      {
+        "label": "出版商",
+        "url": "https://www.nature.com/articles/s44573-026-00051-9"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s44573-026-00051-9"
+      }
+    ],
+    "brief_dates": [
+      "2026-12-23"
+    ],
+    "brief_date_sources": {
+      "2026-12-23": "麻醉AI科研简报"
+    }
   },
   {
     "id": "pubmed-43188900",
@@ -19747,6 +19919,21 @@
     "ingested_date": "2026-11-16"
   },
   {
+    "id": "pubmed-43224254",
+    "pmid": "43224254",
+    "doi": "10.1186/s12883-026-05431-1",
+    "title": "Comparison of machine learning models for predicting in-hospital Glasgow Coma Scale improvement after surgery in patients with severe traumatic brain injury.",
+    "title_zh": "",
+    "journal": "BMC neurology",
+    "date": "2026-10-03",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224254/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
     "id": "pubmed-42923278",
     "pmid": "42923278",
     "doi": "10.3892/etm.2026.13320",
@@ -19923,6 +20110,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-17"
+  },
+  {
+    "id": "pubmed-43224114",
+    "pmid": "43224114",
+    "doi": "10.1007/s00423-026-04299-6",
+    "title": "Automated severity classification of neurosurgical complications in routine clinical practice using a modified Landriel-Ibáñez framework.",
+    "title_zh": "",
+    "journal": "Langenbeck's archives of surgery",
+    "date": "2026-10-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224114/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
   },
   {
     "id": "pubmed-42897696",
@@ -20968,8 +21170,7 @@
     "archive_review_required": false,
     "archive_id": "paper_e6391b343a99",
     "brief_dates": [
-      "2026-12-15",
-      "2026-12-23"
+      "2026-12-15"
     ],
     "pmid": "43173365",
     "doi": "10.1186/s12871-026-04280-2",
@@ -21295,6 +21496,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-11"
+  },
+  {
+    "id": "pubmed-43226854",
+    "pmid": "43226854",
+    "doi": "10.1007/s10753-026-02581-9",
+    "title": "DYRK2 Modulates Neutrophil Extracellular Trap (NET) Release in Sepsis-Induced Acute Lung Injury: Mechanisms and Potential Therapeutic Targets.",
+    "title_zh": "",
+    "journal": "Inflammation",
+    "date": "2026-09-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43226854/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
   },
   {
     "id": "pubmed-43150286",
@@ -21725,6 +21941,36 @@
     "ingested_date": "2026-12-09"
   },
   {
+    "id": "pubmed-43223984",
+    "pmid": "43223984",
+    "doi": "10.1038/s41746-026-03192-2",
+    "title": "Auditing what was said: the epistemic promise and limits of ambient AI in clinical practice.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223984/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43223983",
+    "pmid": "43223983",
+    "doi": "10.1038/s41746-026-03207-y",
+    "title": "Automated pancreatic cancer pathology image segmentation using deep learning to quantify lymphocyte stroma ratio.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-15",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223983/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
     "id": "medrxiv-26357375v2",
     "doi": "10.64898/2026.07.06.26357375",
     "title": "The Causal Artificial Intelligence Clinician for early hemodynamic management of septic shock in ICU",
@@ -21793,6 +22039,51 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-06"
+  },
+  {
+    "id": "pubmed-43224018",
+    "pmid": "43224018",
+    "doi": "10.1038/s41746-026-03196-y",
+    "title": "BenchECG and xECG: a benchmark and baseline for ECG foundation models.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224018/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43224023",
+    "pmid": "43224023",
+    "doi": "10.1038/s41746-026-03239-4",
+    "title": "Prospective validation of machine learning models predicting Gram negative bacteremia in ICU versus clinical scores.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224023/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43223978",
+    "pmid": "43223978",
+    "doi": "10.1038/s41746-026-03246-5",
+    "title": "A scoping review of artificial intelligence-enabled wearables for medication adherence.",
+    "title_zh": "",
+    "journal": "NPJ digital medicine",
+    "date": "2026-09-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223978/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-23"
   },
   {
     "id": "paper_7f7fb68a993f",
@@ -27479,6 +27770,38 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-38376589",
+    "ingested_date": "2026-12-23",
+    "title": "Effect of remifentanil on three effect-site concentrations of propofol and their relationship during electroencephalography at loss of response, at maximum alpha power, and at onset of burst suppression: a prospective randomized trial.",
+    "journal": "Journal of Anesthesia",
+    "date": "2024-02-20",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38376589/",
+    "title_zh": "瑞芬太尼与丙泊酚三个脑电反应节点的效应室浓度",
+    "topic": "精准麻醉",
+    "study_type": "前瞻性随机试验（非AI）",
+    "description": "瑞芬太尼降低失去反应、α功率峰值和爆发抑制起始时对应的丙泊酚效应室浓度，未发现三者关系发生改变。历史补漏；限于择期手术ASA I–II级受试者，未评价闭环给药。",
+    "status": "摘要已核验·未精读",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "source_type": "独立检索",
+    "dateKind": "在线发表",
+    "doi": "10.1007/s00540-024-03318-4",
+    "pmid": "38376589",
+    "verifiedOn": "2026-12-23",
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "site_catalog_id": "pubmed-38376589",
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38376589/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s00540-024-03318-4"
+      }
+    ]
+  },
+  {
     "id": "paper_d20bc100ab8a",
     "title": "Review of open foundation models and datasets for ECG and PPG waveforms",
     "title_zh": "",
@@ -27788,74 +28111,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-38376589",
-    "ingested_date": "2026-12-23",
-    "title": "Effect of remifentanil on three effect-site concentrations of propofol and their relationship during electroencephalography at loss of response, at maximum alpha power, and at onset of burst suppression: a prospective randomized trial.",
-    "journal": "Journal of Anesthesia",
-    "date": "2024-02-20",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38376589/",
-    "title_zh": "瑞芬太尼与丙泊酚三个脑电反应节点的效应室浓度",
-    "topic": "精准麻醉",
-    "study_type": "前瞻性随机试验（非AI）",
-    "description": "瑞芬太尼降低失去反应、α功率峰值和爆发抑制起始时对应的丙泊酚效应室浓度，未发现三者关系发生改变。历史补漏；限于择期手术ASA I–II级受试者，未评价闭环给药。",
-    "status": "摘要已核验·未精读",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "source_type": "独立检索",
-    "dateKind": "在线发表",
-    "doi": "10.1007/s00540-024-03318-4",
-    "pmid": "38376589",
-    "verifiedOn": "2026-12-23",
-    "verification_scope": "PubMed索引及摘要，未精读全文",
-    "site_catalog_id": "pubmed-38376589",
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/38376589/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1007/s00540-024-03318-4"
-      }
-    ]
-  },
-  {
-    "id": "doi-10-1038-s44573-026-00051-9",
-    "ingested_date": "2026-12-23",
-    "title": "Credible oncology world models require action-conditioned dynamics and claim-matched evidence",
-    "journal": "Scientific Reviews",
-    "date": "2026-12-16",
-    "source_url": "https://www.nature.com/articles/s44573-026-00051-9",
-    "title_zh": "可信肿瘤世界模型的干预条件与证据要求",
-    "topic": "可迁移方法：世界模型",
-    "study_type": "批判性叙述综述",
-    "description": "综述按状态、干预、时间跨度和输出区分模型主张；所查文献未同时具备随机部署和个体状态转移的独立前瞻验证。研究对象是肿瘤学，不能据此外推麻醉给药效果。",
-    "status": "摘要已核验·未精读",
-    "needs_review": true,
-    "full_text_review_pending": true,
-    "source_type": "麻醉AI科研简报",
-    "dateKind": "在线发表",
-    "doi": "10.1038/s44573-026-00051-9",
-    "verifiedOn": "2026-12-23",
-    "verification_scope": "出版商原文节选及Crossref题录及摘要，未精读全文",
-    "site_catalog_id": "doi-10-1038-s44573-026-00051-9",
-    "sources": [
-      {
-        "label": "出版商",
-        "url": "https://www.nature.com/articles/s44573-026-00051-9"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1038/s44573-026-00051-9"
-      }
-    ],
-    "brief_dates": [
-      "2026-12-23"
-    ],
-    "brief_date_sources": {
-      "2026-12-23": "麻醉AI科研简报"
-    }
   }
 ]
