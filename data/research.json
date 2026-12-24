@@ -434,7 +434,17 @@
         "label": "出版商元数据",
         "url": "https://api.crossref.org/works/10.1111/anae.70506"
       }
-    ]
+    ],
+    "brief_dates": [
+      "2026-12-24"
+    ],
+    "brief_date_sources": {
+      "2026-12-24": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-24"
+    ],
+    "selection_source": "麻醉AI科研简报"
   },
   {
     "id": "pubmed-43227620",
@@ -10117,7 +10127,7 @@
     "pmid": "43007273",
     "doi": "10.1097/ALN.0000000000006318",
     "title": "Clinical Validation of Registered Artificial Intelligence Trials in Perioperative Anesthesia.",
-    "title_zh": "",
+    "title_zh": "围术期麻醉人工智能注册试验的临床验证",
     "journal": "Anesthesiology",
     "date": "2026-11-10",
     "topic": "围术期AI临床验证",
@@ -10128,11 +10138,18 @@
     "ingested_date": "2026-11-11",
     "dateKind": "PubMed电子文章日期；正式卷期日期另列",
     "description": "PubMed题录显示电子文章日期2026-11-10，正式卷期为2026-12-01（Anesthesiology 145[6]:1566–1569），Publication type为Journal Article。当前未返回摘要；研究设计、纳入试验范围及结果待出版商全文核实，暂不纳入每日精选。",
-    "verifiedOn": "2026-11-17",
+    "verifiedOn": "2026-12-24",
     "needs_review": true,
     "issue_date": "2026-12-01",
     "verification_scope": "PubMed题录、DOI、电子文章日期、正式卷期与Publication type；出版商全文不可读。",
-    "selected": false
+    "selected": false,
+    "brief_dates": [
+      "2026-12-24"
+    ],
+    "brief_date_sources": {
+      "2026-12-24": "麻醉AI科研简报"
+    },
+    "site_catalog_id": "pubmed-43007273"
   },
   {
     "id": "pubmed-43007271",
@@ -28739,5 +28756,41 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "doi-10-3389-fmed-2026-1984028",
+    "title": "The integration of artificial intelligence into anesthetic decision-making: a narrative review",
+    "doi": "10.3389/fmed.2026.1984028",
+    "ingested_date": "2026-12-24",
+    "journal": "Frontiers in Medicine",
+    "date": "2026-12-11",
+    "source_url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1984028/full",
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1984028/full"
+      }
+    ],
+    "topic": "临床决策支持；精准麻醉",
+    "study_type": "叙述性综述",
+    "description": "梳理术前评估、术中决策、区域麻醉超声、镇静及术后管理中的AI应用，并讨论跨场景应用挑战。叙述性综述，不能替代临床效果验证。",
+    "status": "摘要已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "brief_dates": [
+      "2026-12-24"
+    ],
+    "brief_date_sources": {
+      "2026-12-24": "麻醉AI科研简报"
+    },
+    "verifiedOn": "2026-12-24",
+    "title_zh": "人工智能融入麻醉临床决策的证据与局限",
+    "verification_scope": "出版商题录、摘要及章节，未精读全文",
+    "site_catalog_id": "doi-10-3389-fmed-2026-1984028",
+    "selection_dates": [
+      "2026-12-24"
+    ],
+    "selection_source": "麻醉AI科研简报"
   }
 ]
