@@ -1181,6 +1181,38 @@
     "closure_note": "按原有2026-10-30截止日期归档；未取得延期证据，保留原规则与核验范围。"
   },
   {
+    "region": "美国华盛顿",
+    "organizer": "IEEE ICHI 2027",
+    "topics": [
+      "医疗信息学",
+      "临床AI"
+    ],
+    "sources": [
+      {
+        "label": "Health Data Challenge 官方时间表",
+        "url": "https://trialscreen-challenge.org/"
+      }
+    ],
+    "verifiedOn": "2026-12-24",
+    "deadline_timezone": "AoE",
+    "verificationNote": "配套挑战赛页面暂定时间，主会规则待核。",
+    "id": "ichi-2027-trialscreen",
+    "title": "IEEE ICHI 2027 · 患者与临床试验匹配挑战赛",
+    "date": "2026-10-28",
+    "status": "closed",
+    "format": "合成病历筛选、系统提交",
+    "deadline": "2026-12-18",
+    "deadlineInstant": "2026-12-18T23:59:00-12:00",
+    "deadlineLabel": "报名已于2026年12月18日23:59 AoE结束",
+    "systemDeadline": "2027-01-08T23:59:00-12:00",
+    "summary": "参赛系统依据合成病历逐条判断试验纳排条件并引用证据。已注册团队暂定2027年1月8日23:59 AoE提交系统。",
+    "takeaway": "系统提交日期不等于新队伍报名截止日期。",
+    "category": "competition",
+    "topic": "医疗信息学",
+    "source_url": "https://trialscreen-challenge.org/",
+    "description": "参赛系统依据合成病历逐条判断试验纳排条件并引用证据。已注册团队暂定2027年1月8日23:59 AoE提交系统。系统提交日期不等于新队伍报名截止日期。"
+  },
+  {
     "id": "sccm-innovation-incubator2027",
     "title": "SCCM 2027 重症创新孵化器 · 提案征集已关闭",
     "organizer": "Society of Critical Care Medicine（SCCM）",
@@ -2427,37 +2459,5 @@
     "brief_date_sources": {
       "2026-12-24": "麻醉AI科研简报"
     }
-  },
-  {
-    "region": "美国华盛顿",
-    "organizer": "IEEE ICHI 2027",
-    "topics": [
-      "医疗信息学",
-      "临床AI"
-    ],
-    "sources": [
-      {
-        "label": "Health Data Challenge 官方时间表",
-        "url": "https://trialscreen-challenge.org/"
-      }
-    ],
-    "verifiedOn": "2026-12-24",
-    "deadline_timezone": "AoE",
-    "verificationNote": "配套挑战赛页面暂定时间，主会规则待核。",
-    "id": "ichi-2027-trialscreen",
-    "title": "IEEE ICHI 2027 · 患者与临床试验匹配挑战赛",
-    "date": "2026-10-28",
-    "status": "closed",
-    "format": "合成病历筛选、系统提交",
-    "deadline": "2026-12-18",
-    "deadlineInstant": "2026-12-18T23:59:00-12:00",
-    "deadlineLabel": "报名已于2026年12月18日23:59 AoE结束",
-    "systemDeadline": "2027-01-08T23:59:00-12:00",
-    "summary": "参赛系统依据合成病历逐条判断试验纳排条件并引用证据。已注册团队暂定2027年1月8日23:59 AoE提交系统。",
-    "takeaway": "系统提交日期不等于新队伍报名截止日期。",
-    "category": "competition",
-    "topic": "医疗信息学",
-    "source_url": "https://trialscreen-challenge.org/",
-    "description": "参赛系统依据合成病历逐条判断试验纳排条件并引用证据。已注册团队暂定2027年1月8日23:59 AoE提交系统。系统提交日期不等于新队伍报名截止日期。"
   }
 ]
