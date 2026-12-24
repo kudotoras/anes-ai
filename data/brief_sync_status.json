@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-24",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "正式原创研究不足3篇。1篇临床需求研究、1篇综述补充阅读，另1篇题录线索未列为精选。",
   "independent_paper_ids": [
     "pubmed-43226006",
@@ -19,15 +19,19 @@
     "revision": "3dd1694f-2c7b-4623-b253-f5f57a67440b"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "0acd9e386e112f023b9908dc41260cfa01afec87",
+    "independent_commit": "30b849b15825959cc75595ecec5a810b8bb7d18c",
+    "verification": "增量提交及自动更新后回读通过；1474篇、54项机会、56期历史，人工摘要文件未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "两个入口均指向主站，公开目录、机会、简报两篇推荐及历史标记回读一致。"
   },
   "brief_catchup": {
     "window_start": "2026-12-18",
     "window_end": "2026-12-24",
-    "status": "partial",
+    "status": "success",
     "repaired": [
       "legacy-7"
     ]
@@ -43,7 +47,8 @@
     "github_added": 4,
     "github_updated": 5,
     "opportunities_added": 3,
-    "opportunities_updated": 14
+    "opportunities_updated": 14,
+    "auto_pubmed_added": 31
   },
   "previous_syncs": [
     {
