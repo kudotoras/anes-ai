@@ -1363,5 +1363,43 @@
       "pubmed-37247817",
       "pubmed-38112878"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [],
+    "selected_paper_ids": [],
+    "paper_count": 0,
+    "selected_paper_count": 0,
+    "referenced_paper_ids": [
+      "pubmed-43198700",
+      "pubmed-42549798",
+      "pubmed-42955591"
+    ],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "ijcai2027-ai-health",
+      "miccai2027-papers",
+      "cas2027-abstracts",
+      "iars2027-late-breaking",
+      "wcpm2027-posters",
+      "anzca2027-asm",
+      "aua2027-abstracts",
+      "ieee-ichi-2027-papers",
+      "conference_95a23edf4a",
+      "atm-human-in-loop-anesthesiology-2026"
+    ],
+    "competition_count": 1,
+    "conference_count": 10,
+    "source_url": "data/daily_briefs/2026-12-25.json",
+    "independent_paper_ids": [
+      "pubmed-43230789",
+      "pubmed-43233226",
+      "pubmed-43228893",
+      "pubmed-40828726",
+      "pubmed-43228621"
+    ]
   }
 ]

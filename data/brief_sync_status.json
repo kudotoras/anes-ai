@@ -1,54 +1,61 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-24",
-  "overall_status": "success",
-  "brief_status": "正式原创研究不足3篇。1篇临床需求研究、1篇综述补充阅读，另1篇题录线索未列为精选。",
-  "independent_paper_ids": [
-    "pubmed-43226006",
-    "pubmed-43224114",
-    "pubmed-43224018",
-    "pubmed-42008773",
-    "pubmed-37247817",
-    "pubmed-38112878"
+  "brief_date": "2026-12-25",
+  "overall_status": "partial",
+  "brief_status": "重点综述12月22日已推荐，无实质变化；其余两篇为补看线索，本期无新增精选。",
+  "selected_paper_ids": [],
+  "referenced_paper_ids": [
+    "pubmed-43198700",
+    "pubmed-42549798",
+    "pubmed-42955591"
   ],
-  "independent_conference_ids": [
-    "asa-nsc-2027-kyoto"
+  "competition_ids": [
+    "competition_df92d1669e"
+  ],
+  "conference_ids": [
+    "ijcai2027-ai-health",
+    "miccai2027-papers",
+    "cas2027-abstracts",
+    "iars2027-late-breaking",
+    "wcpm2027-posters",
+    "anzca2027-asm",
+    "aua2027-abstracts",
+    "ieee-ichi-2027-papers",
+    "conference_95a23edf4a",
+    "atm-human-in-loop-anesthesiology-2026"
+  ],
+  "independent_paper_ids": [
+    "pubmed-43230789",
+    "pubmed-43233226",
+    "pubmed-43228893",
+    "pubmed-40828726",
+    "pubmed-43228621"
   ],
   "sites": {
     "status": "success",
-    "revision": "3dd1694f-2c7b-4623-b253-f5f57a67440b"
+    "revision": "686c7bb4-e665-4029-952d-5ad5b9632e1d"
   },
   "github": {
-    "status": "success",
-    "data_commit": "0acd9e386e112f023b9908dc41260cfa01afec87",
-    "independent_commit": "30b849b15825959cc75595ecec5a810b8bb7d18c",
-    "verification": "增量提交及自动更新后回读通过；1474篇、54项机会、56期历史，人工摘要文件未变。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "两个入口均指向主站，公开目录、机会、简报两篇推荐及历史标记回读一致。"
+    "status": "partial"
   },
   "brief_catchup": {
-    "window_start": "2026-12-18",
-    "window_end": "2026-12-24",
-    "status": "success",
-    "repaired": [
-      "legacy-7"
-    ]
+    "window_start": "2026-12-19",
+    "window_end": "2026-12-25",
+    "status": "partial"
   },
   "pending_items": [
-    "12月16日简报原文仍不完整。",
-    "部分PubMed新题录搜索未命中，采用出版商元数据；Shock首页及FSA投稿表直读失败，已查出版商目录和学会官网。",
-    "注册试验论文缺摘要；ICHI主会日程来自配套挑战赛，待正式确认。"
+    "BJA芬太尼全文及摘要待核，部分PubMed、PLOS直页受限。专题投稿期限、ICHI主会时间待核。"
   ],
   "counts": {
-    "site_added": 7,
-    "site_updated": 1,
-    "github_added": 4,
-    "github_updated": 5,
-    "opportunities_added": 3,
-    "opportunities_updated": 14,
-    "auto_pubmed_added": 31
+    "site_added": 6,
+    "site_updated": 2,
+    "github_added": 2,
+    "github_updated": 6,
+    "opportunities_added": 1,
+    "opportunities_updated": 16
   },
   "previous_syncs": [
     {
@@ -1487,27 +1494,80 @@
         "opportunities_updated": 11,
         "auto_pubmed_added": 17
       }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-24",
+      "overall_status": "success",
+      "brief_status": "正式原创研究不足3篇。1篇临床需求研究、1篇综述补充阅读，另1篇题录线索未列为精选。",
+      "independent_paper_ids": [
+        "pubmed-43226006",
+        "pubmed-43224114",
+        "pubmed-43224018",
+        "pubmed-42008773",
+        "pubmed-37247817",
+        "pubmed-38112878"
+      ],
+      "independent_conference_ids": [
+        "asa-nsc-2027-kyoto"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "3dd1694f-2c7b-4623-b253-f5f57a67440b"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "0acd9e386e112f023b9908dc41260cfa01afec87",
+        "independent_commit": "30b849b15825959cc75595ecec5a810b8bb7d18c",
+        "verification": "增量提交及自动更新后回读通过；1474篇、54项机会、56期历史，人工摘要文件未变。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "两个入口均指向主站，公开目录、机会、简报两篇推荐及历史标记回读一致。"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-18",
+        "window_end": "2026-12-24",
+        "status": "success",
+        "repaired": [
+          "legacy-7"
+        ]
+      },
+      "pending_items": [
+        "12月16日简报原文仍不完整。",
+        "部分PubMed新题录搜索未命中，采用出版商元数据；Shock首页及FSA投稿表直读失败，已查出版商目录和学会官网。",
+        "注册试验论文缺摘要；ICHI主会日程来自配套挑战赛，待正式确认。"
+      ],
+      "counts": {
+        "site_added": 7,
+        "site_updated": 1,
+        "github_added": 4,
+        "github_updated": 5,
+        "opportunities_added": 3,
+        "opportunities_updated": 14,
+        "auto_pubmed_added": 31
+      },
+      "selected_paper_ids": [
+        "pubmed-43226006",
+        "doi-10-3389-fmed-2026-1984028"
+      ],
+      "referenced_paper_ids": [
+        "pubmed-43007273"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e",
+        "gi-ai4h-benchmarking2026-trackb"
+      ],
+      "conference_ids": [
+        "ijcai2027-ai-health",
+        "miccai2027-papers",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "wcpm2027-posters",
+        "anzca2027-asm",
+        "aua2027-abstracts",
+        "ieee-ichi-2027-papers"
+      ]
     }
-  ],
-  "selected_paper_ids": [
-    "pubmed-43226006",
-    "doi-10-3389-fmed-2026-1984028"
-  ],
-  "referenced_paper_ids": [
-    "pubmed-43007273"
-  ],
-  "competition_ids": [
-    "competition_df92d1669e",
-    "gi-ai4h-benchmarking2026-trackb"
-  ],
-  "conference_ids": [
-    "ijcai2027-ai-health",
-    "miccai2027-papers",
-    "cas2027-abstracts",
-    "iars2027-late-breaking",
-    "wcpm2027-posters",
-    "anzca2027-asm",
-    "aua2027-abstracts",
-    "ieee-ichi-2027-papers"
   ]
 }

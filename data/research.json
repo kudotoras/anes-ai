@@ -254,15 +254,37 @@
     "pmid": "43233226",
     "doi": "10.1371/journal.pone.0364676",
     "title": "Can a decision support system solve the drug incompatibility problem?",
-    "title_zh": "",
+    "title_zh": "围术期重症静脉药物配伍禁忌预警",
     "journal": "PloS one",
     "date": "2026-12-23",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "用药安全",
+    "study_type": "试点研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43233226/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-24"
+    "ingested_date": "2026-12-24",
+    "description": "743条技术有效的警报中仅30条引发药师干预。医嘱缺少部分输注信息，技术有效不等于临床可操作。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43233226/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0364676"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1371/journal.pone.0364676"
+      }
+    ],
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-25",
+    "site_catalog_id": "pubmed-43233226"
   },
   {
     "id": "pubmed-43231538",
@@ -284,15 +306,37 @@
     "pmid": "43230789",
     "doi": "10.1177/10892532261513714",
     "title": "Real-Time Artificial Intelligence for Intraoperative Decision Support in Cardiac Surgical and Catheter-Based Cardiac Procedures: A Systematic Review of a Sparse, High-Risk-of-Bias Evidence Base.",
-    "title_zh": "",
+    "title_zh": "心脏手术及介入操作中的实时AI决策支持",
     "journal": "Seminars in cardiothoracic and vascular anesthesia",
     "date": "2026-12-23",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉",
+    "study_type": "系统综述",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43230789/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-24"
+    "ingested_date": "2026-12-24",
+    "description": "主要分析纳入8项研究、379名患者，仅2项比较AI与常规照护下的患者结局。所有研究均有高或严重偏倚风险，不能据此判断临床净获益。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43230789/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1177/10892532261513714"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1177/10892532261513714"
+      }
+    ],
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-25",
+    "site_catalog_id": "pubmed-43230789"
   },
   {
     "id": "pubmed-43233483",
@@ -466,15 +510,37 @@
     "pmid": "43228621",
     "doi": "10.1016/j.bja.2026.10.036",
     "title": "Open versus closed-loop analysis: simulation of the opioid utility function for fentanyl.",
-    "title_zh": "",
+    "title_zh": "芬太尼效用函数的开环与闭环模拟",
     "journal": "British journal of anaesthesia",
     "date": "2026-12-22",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉",
+    "study_type": "仿真研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43228621/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录待复核",
     "origin": "PubMed",
-    "ingested_date": "2026-12-24"
+    "ingested_date": "2026-12-24",
+    "description": "比较芬太尼效用函数的开环与闭环分析。仅核验题录，不推断模拟结果或临床效果。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228621/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bja.2026.10.036"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.bja.2026.10.036"
+      }
+    ],
+    "verification_scope": "Crossref题录，PubMed直读受限，摘要待核",
+    "dateKind": "既有PubMed日期，出版商仅核至月",
+    "verifiedOn": "2026-12-25",
+    "site_catalog_id": "pubmed-43228621"
   },
   {
     "id": "pubmed-43228944",
@@ -511,15 +577,37 @@
     "pmid": "43228893",
     "doi": "10.1038/s41551-026-01856-8",
     "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound.",
-    "title_zh": "",
+    "title_zh": "大语言模型驱动的机器人超声自主检查",
     "journal": "Nature biomedical engineering",
     "date": "2026-12-22",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "可迁移方法：超声导航",
+    "study_type": "双中心前瞻性随机交叉诊断研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43228893/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-24"
+    "ingested_date": "2026-12-24",
+    "description": "301名参与者中扫描成功率为91.7%，生成图像支持甲状腺结节分层。受监督的甲状腺超声研究，尚不能外推到神经阻滞或血管穿刺。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228893/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s41551-026-01856-8"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1038/s41551-026-01856-8"
+      }
+    ],
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-25",
+    "site_catalog_id": "pubmed-43228893"
   },
   {
     "id": "pubmed-43216976",
@@ -1277,7 +1365,7 @@
         "url": "https://doi.org/10.1016/j.accpm.2026.102030"
       }
     ],
-    "verifiedOn": "2026-12-22",
+    "verifiedOn": "2026-12-25",
     "verification_scope": "PubMed题录及摘要，未精读全文",
     "needs_review": false,
     "source_type": "麻醉AI科研简报",
@@ -1285,10 +1373,12 @@
     "selected": false,
     "full_text_review_pending": true,
     "brief_dates": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-25"
     ],
     "brief_date_sources": {
-      "2026-12-22": "麻醉AI科研简报"
+      "2026-12-22": "麻醉AI科研简报",
+      "2026-12-25": "麻醉AI科研简报"
     },
     "selection_dates": [
       "2026-12-22"
@@ -25160,7 +25250,7 @@
     "origin": "PubMed",
     "ingested_date": "2026-12-04",
     "description": "研究纳入2001—2022年超过200家医院的203434次ICU入院。结构化数据模型AUROC为0.92，eICU八家机构外部验证AUROC为0.84–0.92；在同时有文本和影像的患者中加入临床笔记与胸片后，AUROC由0.87升至0.89。 对麻醉数字孪生的启示是把时序生理、文本和影像分层验证，并同时报告AUROC、AUPRC与Brier分数。局限是回顾性数据库研究、24小时单一预测时点、模态缺失造成选择性子样本，尚未证明能改善临床决策或结局。",
-    "verifiedOn": "2026-12-20",
+    "verifiedOn": "2026-12-25",
     "verification_scope": "2026-12-04核验PubMed题录、Anesthesiology正式卷期与PMC全文；样本、效应量及外部验证来自原始摘要/全文。 2026-12-20复核PubMed和PMC题录。",
     "needs_review": false,
     "selected": true,
@@ -25181,15 +25271,18 @@
     ],
     "brief_dates": [
       "2026-12-04",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-25"
     ],
     "selection_dates": [
       "2026-12-04"
     ],
     "brief_date_sources": {
       "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
-      "2026-12-20": "麻醉AI科研简报"
-    }
+      "2026-12-20": "麻醉AI科研简报",
+      "2026-12-25": "麻醉AI科研简报"
+    },
+    "site_catalog_id": "pubmed-42549798"
   },
   {
     "id": "pubmed-42642270",
@@ -28792,5 +28885,75 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-40828726",
+    "title": "Value Decomposition-Based Multi-Agent Learning for Anesthetics Collaborative Control.",
+    "doi": "10.1109/JBHI.2025.3599210",
+    "pmid": "40828726",
+    "ingested_date": "2026-12-25",
+    "journal": "IEEE Journal of Biomedical and Health Informatics",
+    "date": "2026-03",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40828726/",
+    "title_zh": "基于价值分解的丙泊酚与瑞芬太尼多智能体协同控制",
+    "topic": "精准麻醉",
+    "study_type": "回顾性数据建模与仿真",
+    "description": "研究用价值分解协调两种药物，并用随机森林模拟状态变化；普外和胸外数据实验显示多指标控制更稳定。模型模拟的反事实轨迹不能证明真实患者获益。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40828726/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/JBHI.2025.3599210"
+      }
+    ],
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "dateKind": "正式卷期（月精度）",
+    "verifiedOn": "2026-12-25",
+    "site_catalog_id": "pubmed-40828726"
+  },
+  {
+    "id": "pubmed-42955591",
+    "title": "Impact of burst suppression duration on delirium and its diagnostic value in mechanically ventilated ICU patients.",
+    "doi": "10.1007/s10877-026-01508-x",
+    "pmid": "42955591",
+    "ingested_date": "2026-12-25",
+    "journal": "Journal of Clinical Monitoring and Computing",
+    "date": "2026-10-29",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42955591/",
+    "title_zh": "机械通气患者脑电爆发抑制持续时间与谵妄",
+    "topic": "精准麻醉",
+    "study_type": "单中心前瞻性观察研究",
+    "description": "300名机械通气患者中130人出现谵妄。谵妄组与对照组爆发抑制时长中位数分别为81.1秒和17.2秒。不能推断因果关系，也不能将ICU阈值直接用于择期手术患者。",
+    "status": "摘要已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42955591/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10877-026-01508-x"
+      }
+    ],
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-25",
+    "site_catalog_id": "pubmed-42955591",
+    "brief_dates": [
+      "2026-12-25"
+    ],
+    "brief_date_sources": {
+      "2026-12-25": "麻醉AI科研简报"
+    }
   }
 ]
