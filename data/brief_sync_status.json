@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-25",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "重点综述12月22日已推荐，无实质变化；其余两篇为补看线索，本期无新增精选。",
   "selected_paper_ids": [],
   "referenced_paper_ids": [
@@ -36,15 +36,18 @@
     "revision": "686c7bb4-e665-4029-952d-5ad5b9632e1d"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "bc2ec33a6a3953563c71c8f15a31b0022c8629cd",
+    "verification": "main六个数据文件与提交内容一致，原条目全部保留，人工摘要文件SHA未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "公开目录、交接及历史索引回读通过"
   },
   "brief_catchup": {
     "window_start": "2026-12-19",
     "window_end": "2026-12-25",
-    "status": "partial"
+    "status": "success"
   },
   "pending_items": [
     "BJA芬太尼全文及摘要待核，部分PubMed、PLOS直页受限。专题投稿期限、ICHI主会时间待核。"
@@ -55,7 +58,8 @@
     "github_added": 2,
     "github_updated": 6,
     "opportunities_added": 1,
-    "opportunities_updated": 16
+    "opportunities_updated": 16,
+    "auto_pubmed_added": 29
   },
   "previous_syncs": [
     {
