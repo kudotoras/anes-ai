@@ -179,15 +179,42 @@
     "pmid": "43230885",
     "doi": "10.1002/aorn.70213",
     "title": "Leveraging Artificial Intelligence for Postoperative Wound Surveillance.",
-    "title_zh": "",
+    "title_zh": "利用人工智能开展术后伤口监测",
     "journal": "AORN journal",
-    "date": "2027-01",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "date": "2026-12-23",
+    "topic": "术后结局",
+    "study_type": "题录待核",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43230885/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录待复核",
     "origin": "PubMed",
-    "ingested_date": "2026-12-24"
+    "ingested_date": "2026-12-24",
+    "issue_date": "2027-01",
+    "description": "文章主题为人工智能辅助术后伤口监测。未取得摘要，研究设计和效果待核。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43230885/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1002/aorn.70213"
+      },
+      {
+        "label": "出版商",
+        "url": "https://aornjournal.onlinelibrary.wiley.com/doi/10.1002/aorn.70213"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1002/aorn.70213"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录，摘要待核，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-43230885"
   },
   {
     "id": "pubmed-43052649",
@@ -269,15 +296,41 @@
     "pmid": "43239803",
     "doi": "10.2196/110125",
     "title": "Perceived Opportunities, Concerns, and Implementation Barriers of AI-Based Clinical Decision Support Systems in Intensive Care: Cross-Sectional Survey Study.",
-    "title_zh": "",
+    "title_zh": "德国重症医师对AI决策支持的接受度与落地障碍",
     "journal": "Online journal of public health informatics",
     "date": "2026-12-24",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "临床工作流；决策支持",
+    "study_type": "横断面调查",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43239803/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-25"
+    "ingested_date": "2026-12-25",
+    "description": "纳入466名医师，仅29人曾使用AI决策支持系统；回答意愿问题的447人中373人愿意使用。受访者多为管理岗位，意愿不能替代真实使用率或患者获益。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239803/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.2196/110125"
+      },
+      {
+        "label": "出版商",
+        "url": "https://ojphi.jmir.org/2026/1/e110125"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.2196/110125"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录及摘要，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-43239803"
   },
   {
     "id": "pubmed-43237443",
@@ -418,15 +471,41 @@
     "pmid": "43233483",
     "doi": "10.2196/108174",
     "title": "The Marginal Value of Previous Hospitalization Records for Predicting Intensive Care Unit Stay Outcomes of Adult Patients: Ablation Study Using Transformer Models of Medical Record Timeseries.",
-    "title_zh": "",
+    "title_zh": "既往住院记录能否改善ICU结局预测？",
     "journal": "JMIR AI",
     "date": "2026-12-23",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "电子病历；重症预后",
+    "study_type": "回顾性消融研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43233483/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-24"
+    "ingested_date": "2026-12-24",
+    "description": "在MIMIC-IV中，入ICU前48小时以外的历史记录未改善院内死亡和住院时长超过48小时的预测。既往出院文本改善了诊断预测。部分增益可能来自慢性诊断重复记录，需跨院验证。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43233483/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.2196/108174"
+      },
+      {
+        "label": "出版商",
+        "url": "https://ai.jmir.org/2026/1/e108174"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.2196/108174"
+      }
+    ],
+    "verification_scope": "JMIR期刊页面与Crossref摘要，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-43233483"
   },
   {
     "id": "pubmed-43230507",
@@ -478,15 +557,41 @@
     "pmid": "43237266",
     "doi": "10.2174/0113816128534482261217055856",
     "title": "AI-Assisted ADMET Prediction of Novel Intravenous Anesthetics and Development of Target-Controlled Infusion Models.",
-    "title_zh": "",
+    "title_zh": "AI辅助新型静脉麻醉药ADMET预测与靶控输注建模",
     "journal": "Current pharmaceutical design",
     "date": "2026-12-23",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉；靶控输注",
+    "study_type": "框架提案",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237266/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-25"
+    "ingested_date": "2026-12-25",
+    "description": "作者提出用分子结构预测药代特征，结合虚拟患者和输注仿真，为新药早期研发提供模型先验与安全边界。未验证临床给药效果，预测精度、可解释性和监管路径仍有限。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43237266/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.2174/0113816128534482261217055856"
+      },
+      {
+        "label": "出版商",
+        "url": "https://www.eurekaselect.com/261913/article"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.2174/0113816128534482261217055856"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录及摘要，未精读全文",
+    "dateKind": "出版商发表日期",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-43237266"
   },
   {
     "id": "pubmed-43234078",
@@ -1741,8 +1846,8 @@
         "url": "https://api.crossref.org/works/10.1038/s41598-026-81766-6"
       }
     ],
-    "verifiedOn": "2026-12-21",
-    "verification_scope": "期刊题录与出版商提交的Crossref摘要；未精读全文",
+    "verifiedOn": "2026-12-26",
+    "verification_scope": "期刊题录与出版商提交的Crossref摘要；未精读全文；12月26日复核期刊索引摘要，方法学及数据泄漏风险待核",
     "status": "摘要已核验·未精读",
     "needs_review": false,
     "source_type": "麻醉AI科研简报",
@@ -1750,10 +1855,12 @@
     "selected": true,
     "full_text_review_pending": true,
     "brief_dates": [
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-26"
     ],
     "brief_date_sources": {
-      "2026-12-21": "麻醉AI科研简报"
+      "2026-12-21": "麻醉AI科研简报",
+      "2026-12-26": "麻醉AI科研简报"
     },
     "selection_dates": [
       "2026-12-21"
@@ -29390,5 +29497,101 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-42788834",
+    "title": "Bispectral index during remimazolam versus propofol sedation at matched depths: a randomized, double-blind crossover trial in healthy volunteers",
+    "doi": "10.1080/07853890.2026.2735790",
+    "pmid": "42788834",
+    "ingested_date": "2026-12-26",
+    "journal": "Annals of Medicine",
+    "date": "2026-09-25",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42788834/",
+    "title_zh": "相同镇静深度下瑞马唑仑与丙泊酚的BIS差异",
+    "topic": "精准麻醉；脑电",
+    "study_type": "随机双盲交叉试验",
+    "description": "深镇静时瑞马唑仑组BIS比丙泊酚组高11.1点（调整后差值，95% CI 7.3–14.8）。为跨药物模型校准提供依据；未验证AI算法，健康志愿者结果不能直接外推至手术患者。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42788834/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/07853890.2026.2735790"
+      }
+    ],
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-42788834"
+  },
+  {
+    "id": "pubmed-42709367",
+    "title": "Predicting patient care pathway deviations and their consequences in anaesthesia using machine learning",
+    "doi": "10.1007/s10877-026-01496-y",
+    "pmid": "42709367",
+    "ingested_date": "2026-12-26",
+    "journal": "Journal of Clinical Monitoring and Computing",
+    "date": "2026-09-08",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42709367/",
+    "title_zh": "术前预测日间手术非计划住院",
+    "topic": "术前评估；术后结局",
+    "study_type": "回顾性建模",
+    "description": "比利时医疗网络51112例日间麻醉中，非计划住院率9.08%；可解释提升机AUROC为0.826，平均精确率0.472。模型均高估风险，部署前需重新校准和外部验证。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42709367/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10877-026-01496-y"
+      }
+    ],
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-42709367"
+  },
+  {
+    "id": "pubmed-41271473",
+    "title": "Heart rate dynamics predict anaesthetic depth: a compact machine learning model",
+    "doi": "10.1016/j.bja.2025.09.053",
+    "pmid": "41271473",
+    "ingested_date": "2026-12-26",
+    "journal": "British Journal of Anaesthesia",
+    "date": "2025-11-20",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41271473/",
+    "title_zh": "用心率动态预测麻醉中BIS升高",
+    "topic": "精准麻醉；麻醉深度",
+    "study_type": "回顾性预测建模",
+    "description": "3338例手术患者数据中，提前15分钟预测BIS超过60的AUROC为0.903；精简模型保留27个特征。预测的是BIS阈值事件，不能等同于术中知晓或临床获益。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41271473/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bja.2025.09.053"
+      }
+    ],
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-41271473"
   }
 ]
