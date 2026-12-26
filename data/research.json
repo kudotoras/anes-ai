@@ -175,48 +175,6 @@
     "ingested_date": "2026-12-24"
   },
   {
-    "id": "pubmed-43230885",
-    "pmid": "43230885",
-    "doi": "10.1002/aorn.70213",
-    "title": "Leveraging Artificial Intelligence for Postoperative Wound Surveillance.",
-    "title_zh": "利用人工智能开展术后伤口监测",
-    "journal": "AORN journal",
-    "date": "2026-12-23",
-    "topic": "术后结局",
-    "study_type": "题录待核",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43230885/",
-    "status": "题录待复核",
-    "origin": "PubMed",
-    "ingested_date": "2026-12-24",
-    "issue_date": "2027-01",
-    "description": "文章主题为人工智能辅助术后伤口监测。未取得摘要，研究设计和效果待核。",
-    "source_type": "独立检索",
-    "needs_review": true,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43230885/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1002/aorn.70213"
-      },
-      {
-        "label": "出版商",
-        "url": "https://aornjournal.onlinelibrary.wiley.com/doi/10.1002/aorn.70213"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1002/aorn.70213"
-      }
-    ],
-    "verification_scope": "Crossref出版商题录，摘要待核，未精读全文",
-    "dateKind": "在线发表",
-    "verifiedOn": "2026-12-26",
-    "site_catalog_id": "pubmed-43230885"
-  },
-  {
     "id": "pubmed-43052649",
     "pmid": "43052649",
     "doi": "10.1007/978-1-0716-5695-2_5",
@@ -245,6 +203,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-23"
+  },
+  {
+    "id": "pubmed-43241248",
+    "pmid": "43241248",
+    "doi": "10.3760/cma.j.cn112139-20260626-00282",
+    "title": "[Advances and prospects in prevention and treatment of postoperative pancreatic fistula].",
+    "title_zh": "",
+    "journal": "Zhonghua wai ke za zhi [Chinese journal of surgery]",
+    "date": "2026-12-25",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241248/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
   },
   {
     "id": "pubmed-43239893",
@@ -346,6 +319,93 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-25"
+  },
+  {
+    "id": "pubmed-43241151",
+    "pmid": "43241151",
+    "doi": "10.1016/j.ijmedinf.2026.106874",
+    "title": "Corrigendum to \"Machine learning algorithms for early sepsis detection in the emergency department: A retrospective study\" [Int. J. Med. Inform. 160 (2022) 104689].",
+    "title_zh": "",
+    "journal": "International journal of medical informatics",
+    "date": "2026-12-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241151/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
+  },
+  {
+    "id": "pubmed-43240094",
+    "pmid": "43240094",
+    "doi": "10.1213/ANE.0000000000008517",
+    "title": "Impact of Incivility on Interprofessional Decision-Making in Perioperative Care: A Grounded Theory Study.",
+    "title_zh": "",
+    "journal": "Anesthesia and analgesia",
+    "date": "2026-12-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240094/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
+  },
+  {
+    "id": "pubmed-43241202",
+    "pmid": "43241202",
+    "doi": "10.1053/j.semnuclmed.2026.12.001",
+    "title": "LAFOV PET/CT: transforming pediatric imaging.",
+    "title_zh": "",
+    "journal": "Seminars in nuclear medicine",
+    "date": "2026-12-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241202/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
+  },
+  {
+    "id": "pubmed-43230885",
+    "pmid": "43230885",
+    "doi": "10.1002/aorn.70213",
+    "title": "Leveraging Artificial Intelligence for Postoperative Wound Surveillance.",
+    "title_zh": "利用人工智能开展术后伤口监测",
+    "journal": "AORN journal",
+    "date": "2026-12-23",
+    "topic": "术后结局",
+    "study_type": "题录待核",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43230885/",
+    "status": "题录待复核",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-24",
+    "issue_date": "2027-01",
+    "description": "文章主题为人工智能辅助术后伤口监测。未取得摘要，研究设计和效果待核。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43230885/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1002/aorn.70213"
+      },
+      {
+        "label": "出版商",
+        "url": "https://aornjournal.onlinelibrary.wiley.com/doi/10.1002/aorn.70213"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1002/aorn.70213"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录，摘要待核，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-43230885"
   },
   {
     "id": "pubmed-43226007",
@@ -835,6 +895,36 @@
     "ingested_date": "2026-12-25"
   },
   {
+    "id": "pubmed-43240383",
+    "pmid": "43240383",
+    "doi": "10.1016/j.media.2026.104432",
+    "title": "Surgery-R1: Advancing surgical-VQLA with Reasoning Multimodal Large Language Model via reinforcement learning.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-12-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240383/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
+  },
+  {
+    "id": "pubmed-43240384",
+    "pmid": "43240384",
+    "doi": "10.1016/j.media.2026.104435",
+    "title": "Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-12-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240384/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
+  },
+  {
     "id": "pubmed-43216976",
     "pmid": "43216976",
     "doi": "10.1097/MCC.0000000000001458",
@@ -1015,6 +1105,21 @@
     "ingested_date": "2026-12-25"
   },
   {
+    "id": "pubmed-43240192",
+    "pmid": "43240192",
+    "doi": "10.1016/j.ijmedinf.2026.106872",
+    "title": "Development and external validation of a machine learning model for predicting progression to triple organ support in patients with sepsis.",
+    "title_zh": "",
+    "journal": "International journal of medical informatics",
+    "date": "2026-12-21",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240192/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
+  },
+  {
     "id": "pubmed-43217918",
     "pmid": "43217918",
     "doi": "10.1002/pds.70573",
@@ -1091,6 +1196,21 @@
     ]
   },
   {
+    "id": "pubmed-43241404",
+    "pmid": "43241404",
+    "doi": "10.12122/j.issn.1673-4254.2026.12.19",
+    "title": "[Comparison of machine learning models for predicting risks of perioperative red blood cell transfusion in patients undergoing cardiac surgery].",
+    "title_zh": "",
+    "journal": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University",
+    "date": "2026-12-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241404/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
+  },
+  {
     "id": "pubmed-43233724",
     "pmid": "43233724",
     "doi": "10.1016/j.artmed.2026.103602",
@@ -1104,6 +1224,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-25"
+  },
+  {
+    "id": "pubmed-43240184",
+    "pmid": "43240184",
+    "doi": "10.1016/j.ijoa.2026.105346",
+    "title": "How artificial intelligence is used in obstetric anesthesia matters as much as how well it performs.",
+    "title_zh": "",
+    "journal": "International journal of obstetric anesthesia",
+    "date": "2026-12-19",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240184/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
   },
   {
     "id": "doi-10-1038-s41746-026-03708-w",
@@ -2637,6 +2772,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-18"
+  },
+  {
+    "id": "pubmed-43240205",
+    "pmid": "43240205",
+    "doi": "10.1016/j.artmed.2026.103594",
+    "title": "A multimodal deep learning framework for retinal analysis in sickle cell disease.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-12-13",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240205/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
   },
   {
     "id": "pubmed-43179323",
@@ -14127,6 +14277,21 @@
     "ingested_date": "2026-12-10"
   },
   {
+    "id": "pubmed-43241054",
+    "pmid": "43241054",
+    "doi": "10.1016/j.bpg.2026.102164",
+    "title": "The role of endoscopy in familial adenomatous polyposis: diagnosis, surveillance, and treatment.",
+    "title_zh": "",
+    "journal": "Best practice & research. Clinical gastroenterology",
+    "date": "2026-10-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241054/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
+  },
+  {
     "id": "doi-s41551-026-01777-6",
     "doi": "10.1038/s41551-026-01777-6",
     "title": "Optimal closed-loop feedback control of blood flow after spinal cord injury with norepinephrine",
@@ -17341,6 +17506,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-10"
+  },
+  {
+    "id": "pubmed-43240913",
+    "pmid": "43240913",
+    "doi": "10.3779/j.issn.1009-3419.2026.101.27",
+    "title": "[Artificial Intelligence in Lung Cancer Care: Evidence, Limits, and Clinical Implementation].",
+    "title_zh": "",
+    "journal": "Zhongguo fei ai za zhi = Chinese journal of lung cancer",
+    "date": "2026-10-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240913/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-26"
   },
   {
     "id": "pubmed-42896140",
@@ -22034,6 +22214,38 @@
     "ingested_date": "2026-12-25"
   },
   {
+    "id": "pubmed-42788834",
+    "title": "Bispectral index during remimazolam versus propofol sedation at matched depths: a randomized, double-blind crossover trial in healthy volunteers",
+    "doi": "10.1080/07853890.2026.2735790",
+    "pmid": "42788834",
+    "ingested_date": "2026-12-26",
+    "journal": "Annals of Medicine",
+    "date": "2026-09-25",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42788834/",
+    "title_zh": "相同镇静深度下瑞马唑仑与丙泊酚的BIS差异",
+    "topic": "精准麻醉；脑电",
+    "study_type": "随机双盲交叉试验",
+    "description": "深镇静时瑞马唑仑组BIS比丙泊酚组高11.1点（调整后差值，95% CI 7.3–14.8）。为跨药物模型校准提供依据；未验证AI算法，健康志愿者结果不能直接外推至手术患者。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42788834/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/07853890.2026.2735790"
+      }
+    ],
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-42788834"
+  },
+  {
     "id": "pubmed-42927406",
     "pmid": "42927406",
     "doi": "10.7759/cureus.116863",
@@ -23586,6 +23798,38 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-09"
+  },
+  {
+    "id": "pubmed-42709367",
+    "title": "Predicting patient care pathway deviations and their consequences in anaesthesia using machine learning",
+    "doi": "10.1007/s10877-026-01496-y",
+    "pmid": "42709367",
+    "ingested_date": "2026-12-26",
+    "journal": "Journal of Clinical Monitoring and Computing",
+    "date": "2026-09-08",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42709367/",
+    "title_zh": "术前预测日间手术非计划住院",
+    "topic": "术前评估；术后结局",
+    "study_type": "回顾性建模",
+    "description": "比利时医疗网络51112例日间麻醉中，非计划住院率9.08%；可解释提升机AUROC为0.826，平均精确率0.472。模型均高估风险，部署前需重新校准和外部验证。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42709367/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10877-026-01496-y"
+      }
+    ],
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-42709367"
   },
   {
     "id": "pubmed-43107919",
@@ -28923,6 +29167,38 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-41271473",
+    "title": "Heart rate dynamics predict anaesthetic depth: a compact machine learning model",
+    "doi": "10.1016/j.bja.2025.09.053",
+    "pmid": "41271473",
+    "ingested_date": "2026-12-26",
+    "journal": "British Journal of Anaesthesia",
+    "date": "2025-11-20",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41271473/",
+    "title_zh": "用心率动态预测麻醉中BIS升高",
+    "topic": "精准麻醉；麻醉深度",
+    "study_type": "回顾性预测建模",
+    "description": "3338例手术患者数据中，提前15分钟预测BIS超过60的AUROC为0.903；精简模型保留27个特征。预测的是BIS阈值事件，不能等同于术中知晓或临床获益。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41271473/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bja.2025.09.053"
+      }
+    ],
+    "verification_scope": "PubMed索引及摘要，未精读全文",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-26",
+    "site_catalog_id": "pubmed-41271473"
+  },
+  {
     "id": "pubmed-42932518",
     "pmid": "42932518",
     "doi": "10.1056/AIp2501053",
@@ -29497,101 +29773,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-42788834",
-    "title": "Bispectral index during remimazolam versus propofol sedation at matched depths: a randomized, double-blind crossover trial in healthy volunteers",
-    "doi": "10.1080/07853890.2026.2735790",
-    "pmid": "42788834",
-    "ingested_date": "2026-12-26",
-    "journal": "Annals of Medicine",
-    "date": "2026-09-25",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42788834/",
-    "title_zh": "相同镇静深度下瑞马唑仑与丙泊酚的BIS差异",
-    "topic": "精准麻醉；脑电",
-    "study_type": "随机双盲交叉试验",
-    "description": "深镇静时瑞马唑仑组BIS比丙泊酚组高11.1点（调整后差值，95% CI 7.3–14.8）。为跨药物模型校准提供依据；未验证AI算法，健康志愿者结果不能直接外推至手术患者。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42788834/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1080/07853890.2026.2735790"
-      }
-    ],
-    "verification_scope": "PubMed索引及摘要，未精读全文",
-    "dateKind": "PubMed Article date",
-    "verifiedOn": "2026-12-26",
-    "site_catalog_id": "pubmed-42788834"
-  },
-  {
-    "id": "pubmed-42709367",
-    "title": "Predicting patient care pathway deviations and their consequences in anaesthesia using machine learning",
-    "doi": "10.1007/s10877-026-01496-y",
-    "pmid": "42709367",
-    "ingested_date": "2026-12-26",
-    "journal": "Journal of Clinical Monitoring and Computing",
-    "date": "2026-09-08",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42709367/",
-    "title_zh": "术前预测日间手术非计划住院",
-    "topic": "术前评估；术后结局",
-    "study_type": "回顾性建模",
-    "description": "比利时医疗网络51112例日间麻醉中，非计划住院率9.08%；可解释提升机AUROC为0.826，平均精确率0.472。模型均高估风险，部署前需重新校准和外部验证。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42709367/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1007/s10877-026-01496-y"
-      }
-    ],
-    "verification_scope": "PubMed索引及摘要，未精读全文",
-    "dateKind": "PubMed Article date",
-    "verifiedOn": "2026-12-26",
-    "site_catalog_id": "pubmed-42709367"
-  },
-  {
-    "id": "pubmed-41271473",
-    "title": "Heart rate dynamics predict anaesthetic depth: a compact machine learning model",
-    "doi": "10.1016/j.bja.2025.09.053",
-    "pmid": "41271473",
-    "ingested_date": "2026-12-26",
-    "journal": "British Journal of Anaesthesia",
-    "date": "2025-11-20",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41271473/",
-    "title_zh": "用心率动态预测麻醉中BIS升高",
-    "topic": "精准麻醉；麻醉深度",
-    "study_type": "回顾性预测建模",
-    "description": "3338例手术患者数据中，提前15分钟预测BIS超过60的AUROC为0.903；精简模型保留27个特征。预测的是BIS阈值事件，不能等同于术中知晓或临床获益。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41271473/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.bja.2025.09.053"
-      }
-    ],
-    "verification_scope": "PubMed索引及摘要，未精读全文",
-    "dateKind": "PubMed Article date",
-    "verifiedOn": "2026-12-26",
-    "site_catalog_id": "pubmed-41271473"
   }
 ]
