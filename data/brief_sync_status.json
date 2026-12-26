@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-26",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "无新增正式精选。脓毒症多模态模型12月21日已收录，本期仅列为方法待核线索。",
   "selected_paper_ids": [],
   "independent_paper_ids": [
@@ -37,14 +37,17 @@
     "revision": "1bc68184-a570-4d72-9a15-e01373d28fff"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "6cacc7602212fa852f08d5bc18bd88afd723f36e",
+    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "公开目录、交接及历史索引回读通过"
   },
   "brief_catchup": {
-    "window_start": "2026-12-19",
-    "window_end": "2026-12-25",
+    "window_start": "2026-12-20",
+    "window_end": "2026-12-26",
     "status": "success",
     "scope": "7期交接公开条目及日期双端匹配"
   },
@@ -58,7 +61,8 @@
     "github_added": 3,
     "github_updated": 5,
     "opportunities_added": 0,
-    "opportunities_updated": 17
+    "opportunities_updated": 17,
+    "auto_pubmed_added": 12
   },
   "previous_syncs": [
     {
