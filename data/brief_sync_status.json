@@ -1,17 +1,28 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-26",
-  "overall_status": "success",
-  "brief_status": "无新增正式精选。脓毒症多模态模型12月21日已收录，本期仅列为方法待核线索。",
-  "selected_paper_ids": [],
+  "brief_date": "2026-12-27",
+  "overall_status": "partial",
+  "brief_status": "需求研究补充调查规模、候选场景与优先主题数；另两篇为评论和观点。",
+  "selected_paper_ids": [
+    "pubmed-43226006",
+    "doi-10-1038-s41746-026-03563-9",
+    "doi-10-1038-s41746-026-03560-y"
+  ],
+  "competition_ids": [],
+  "conference_ids": [
+    "aua2027-abstracts"
+  ],
   "independent_paper_ids": [
-    "pubmed-43237266",
-    "pubmed-43233483",
-    "pubmed-43239803",
-    "pubmed-43230885",
-    "pubmed-42788834",
-    "pubmed-42709367",
-    "pubmed-41271473"
+    "pubmed-42143179",
+    "pubmed-42494454",
+    "pubmed-41872394",
+    "pubmed-43114811",
+    "pubmed-37581963",
+    "pubmed-36889025",
+    "pubmed-43241404",
+    "pubmed-43240192",
+    "pubmed-43240184",
+    "pubmed-43240383"
   ],
   "independent_opportunity_ids": [
     "wcpm2027-posters",
@@ -34,35 +45,31 @@
   ],
   "sites": {
     "status": "success",
-    "revision": "1bc68184-a570-4d72-9a15-e01373d28fff"
+    "revision": "de7c11e4-60ae-4734-aac2-af8a8c16e981"
   },
   "github": {
-    "status": "success",
-    "data_commit": "6cacc7602212fa852f08d5bc18bd88afd723f36e",
-    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "公开目录、交接及历史索引回读通过"
+    "status": "partial"
   },
   "brief_catchup": {
     "window_start": "2026-12-20",
     "window_end": "2026-12-26",
     "status": "success",
-    "scope": "7期交接公开条目及日期双端匹配"
+    "scope": "7期交接条目与日期双端匹配"
   },
   "pending_items": [
-    "脓毒症多模态模型全文方法待复核，期刊直页受限，已核索引摘要。",
-    "部分PubMed及出版商原页不可用；AORN术后伤口监测、BJA芬太尼摘要待核。北京赛区截止及ICHI正式主会日期待核。"
+    "仅核题录：pubmed-43114811、pubmed-43240192、pubmed-43240184、pubmed-43240383",
+    "SHIC与MICCAI直页受限，使用官方索引。北京赛区截止及ICHI主会日期待核。AORN伤口监测与BJA芬太尼仍无摘要。"
   ],
   "counts": {
-    "site_added": 7,
+    "site_added": 12,
     "site_updated": 1,
-    "github_added": 3,
+    "github_added": 8,
     "github_updated": 5,
     "opportunities_added": 0,
-    "opportunities_updated": 17,
-    "auto_pubmed_added": 12
+    "opportunities_updated": 17
   },
   "previous_syncs": [
     {
@@ -1639,20 +1646,87 @@
         "opportunities_updated": 16,
         "auto_pubmed_added": 29
       }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-26",
+      "overall_status": "success",
+      "brief_status": "无新增正式精选。脓毒症多模态模型12月21日已收录，本期仅列为方法待核线索。",
+      "selected_paper_ids": [],
+      "independent_paper_ids": [
+        "pubmed-43237266",
+        "pubmed-43233483",
+        "pubmed-43239803",
+        "pubmed-43230885",
+        "pubmed-42788834",
+        "pubmed-42709367",
+        "pubmed-41271473"
+      ],
+      "independent_opportunity_ids": [
+        "wcpm2027-posters",
+        "miccai2027-papers",
+        "ichi-2027-trialscreen",
+        "competition-zgc-qidian-2026",
+        "competition_df92d1669e",
+        "sca2027-late-breaking",
+        "ijcai2027-ai-health",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "esicm-lives-2027-abstracts",
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "aua2027-abstracts",
+        "fsa2027-abstracts",
+        "asa-nsc-2027-kyoto",
+        "ieee-ichi-2027-papers",
+        "atm-human-in-loop-anesthesiology-2026"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "1bc68184-a570-4d72-9a15-e01373d28fff"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "6cacc7602212fa852f08d5bc18bd88afd723f36e",
+        "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "公开目录、交接及历史索引回读通过"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-20",
+        "window_end": "2026-12-26",
+        "status": "success",
+        "scope": "7期交接公开条目及日期双端匹配"
+      },
+      "pending_items": [
+        "脓毒症多模态模型全文方法待复核，期刊直页受限，已核索引摘要。",
+        "部分PubMed及出版商原页不可用；AORN术后伤口监测、BJA芬太尼摘要待核。北京赛区截止及ICHI正式主会日期待核。"
+      ],
+      "counts": {
+        "site_added": 7,
+        "site_updated": 1,
+        "github_added": 3,
+        "github_updated": 5,
+        "opportunities_added": 0,
+        "opportunities_updated": 17,
+        "auto_pubmed_added": 12
+      },
+      "referenced_paper_ids": [
+        "doi-10-1038-s41598-026-81766-6"
+      ],
+      "competition_ids": [],
+      "conference_ids": [
+        "ijcai2027-ai-health",
+        "miccai2027-papers",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "wcpm2027-posters",
+        "anzca2027-asm",
+        "aua2027-abstracts",
+        "ieee-ichi-2027-papers"
+      ]
     }
-  ],
-  "referenced_paper_ids": [
-    "doi-10-1038-s41598-026-81766-6"
-  ],
-  "competition_ids": [],
-  "conference_ids": [
-    "ijcai2027-ai-health",
-    "miccai2027-papers",
-    "cas2027-abstracts",
-    "iars2027-late-breaking",
-    "wcpm2027-posters",
-    "anzca2027-asm",
-    "aua2027-abstracts",
-    "ieee-ichi-2027-papers"
   ]
 }

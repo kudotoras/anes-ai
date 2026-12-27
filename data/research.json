@@ -724,16 +724,16 @@
     "topic": "临床决策支持",
     "study_type": "调查与两轮优先级排序",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43226006/",
-    "status": "摘要已核验·未精读",
+    "status": "公开内容已核验·未精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-23",
-    "description": "28人完成两轮排序。受访者整体更重视术前规划和决策支持，而非术中给药自动化。来自英国和爱尔兰的需求调查，不能证明临床效果。",
+    "description": "28人完成两轮排序。受访者整体更重视术前规划和决策支持，而非术中给药自动化。 149名调查对象提出450条建议，从41个候选场景归纳出9个优先议题。来自英国和爱尔兰的需求调查，不能证明临床效果。",
     "needs_review": false,
     "full_text_review_pending": true,
     "source_type": "独立检索",
     "dateKind": "在线发表",
-    "verifiedOn": "2026-12-24",
-    "verification_scope": "Crossref出版商元数据及摘要，未精读全文",
+    "verifiedOn": "2026-12-27",
+    "verification_scope": "Crossref出版商元数据及摘要，未精读全文；补核Wiley优先级表与调查流程",
     "site_catalog_id": "pubmed-43226006",
     "sources": [
       {
@@ -747,16 +747,23 @@
       {
         "label": "出版商元数据",
         "url": "https://api.crossref.org/works/10.1111/anae.70506"
+      },
+      {
+        "label": "Wiley期刊页面",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/anae.70506"
       }
     ],
     "brief_dates": [
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-27"
     ],
     "brief_date_sources": {
-      "2026-12-24": "麻醉AI科研简报"
+      "2026-12-24": "麻醉AI科研简报",
+      "2026-12-27": "麻醉AI科研简报"
     },
     "selection_dates": [
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-27"
     ],
     "selection_source": "麻醉AI科研简报"
   },
@@ -899,15 +906,33 @@
     "pmid": "43240383",
     "doi": "10.1016/j.media.2026.104432",
     "title": "Surgery-R1: Advancing surgical-VQLA with Reasoning Multimodal Large Language Model via reinforcement learning.",
-    "title_zh": "",
+    "title_zh": "Surgery-R1：以强化学习改进手术视觉问答与定位",
     "journal": "Medical image analysis",
     "date": "2026-12-22",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "手术视觉",
+    "study_type": "题录待核",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240383/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录待复核",
     "origin": "PubMed",
-    "ingested_date": "2026-12-26"
+    "ingested_date": "2026-12-26",
+    "description": "研究推理型多模态大模型在手术视觉问答与定位任务中的应用。仅核题录，不推断临床获益。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43240383/"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.media.2026.104432"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录与既有PubMed记录，摘要待核",
+    "dateKind": "PubMed题录日期，区别于2027刊期",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-43240383"
   },
   {
     "id": "pubmed-43240384",
@@ -1109,15 +1134,33 @@
     "pmid": "43240192",
     "doi": "10.1016/j.ijmedinf.2026.106872",
     "title": "Development and external validation of a machine learning model for predicting progression to triple organ support in patients with sepsis.",
-    "title_zh": "",
+    "title_zh": "预测脓毒症进展至三重器官支持",
     "journal": "International journal of medical informatics",
     "date": "2026-12-21",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "脓毒症",
+    "study_type": "模型外部验证",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240192/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录待复核",
     "origin": "PubMed",
-    "ingested_date": "2026-12-26"
+    "ingested_date": "2026-12-26",
+    "description": "开发并外部验证预测脓毒症患者进展至三重器官支持的机器学习模型。仅核题录，不推断临床获益。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43240192/"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.ijmedinf.2026.106872"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录与既有PubMed记录，摘要待核",
+    "dateKind": "PubMed题录日期，区别于2027刊期",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-43240192"
   },
   {
     "id": "pubmed-43217918",
@@ -1200,15 +1243,33 @@
     "pmid": "43241404",
     "doi": "10.12122/j.issn.1673-4254.2026.12.19",
     "title": "[Comparison of machine learning models for predicting risks of perioperative red blood cell transfusion in patients undergoing cardiac surgery].",
-    "title_zh": "",
+    "title_zh": "心脏手术患者术中红细胞输注风险预测模型",
     "journal": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University",
     "date": "2026-12-20",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "输血",
+    "study_type": "回顾性队列",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241404/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "公开内容已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-26"
+    "ingested_date": "2026-12-26",
+    "description": "单中心5497例心脏手术中，极端随机树模型在验证集预测术中输注红细胞的AUC为0.772。外部适用性待验证。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241404/"
+      },
+      {
+        "label": "期刊原文",
+        "url": "https://www.j-smu.com/CN/10.12122/j.issn.1673-4254.2026.12.19"
+      }
+    ],
+    "verification_scope": "期刊原页摘要，未精读",
+    "dateKind": "期刊发表日期",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-43241404"
   },
   {
     "id": "pubmed-43233724",
@@ -1230,15 +1291,33 @@
     "pmid": "43240184",
     "doi": "10.1016/j.ijoa.2026.105346",
     "title": "How artificial intelligence is used in obstetric anesthesia matters as much as how well it performs.",
-    "title_zh": "",
+    "title_zh": "产科麻醉AI的使用方式与模型性能",
     "journal": "International journal of obstetric anesthesia",
     "date": "2026-12-19",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "产科麻醉",
+    "study_type": "题录待核",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240184/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录待复核",
     "origin": "PubMed",
-    "ingested_date": "2026-12-26"
+    "ingested_date": "2026-12-26",
+    "description": "讨论产科麻醉中AI应用方式的重要性。仅核题录，不推断临床获益。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43240184/"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.ijoa.2026.105346"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录与既有PubMed记录，摘要待核",
+    "dateKind": "PubMed题录日期，区别于2027刊期",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-43240184"
   },
   {
     "id": "doi-10-1038-s41746-026-03708-w",
@@ -29773,5 +29852,271 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-42143179",
+    "title": "Adaptive PK/PD model optimization: a comparative analysis of bounded optimization methods for individual BIS prediction",
+    "doi": "10.1007/s10928-026-10033-y",
+    "pmid": "42143179",
+    "ingested_date": "2026-12-27",
+    "journal": "Journal of Pharmacokinetics and Pharmacodynamics",
+    "date": "2026-05-16",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42143179/",
+    "title_zh": "自适应校准PK/PD模型预测个体BIS",
+    "topic": "精准麻醉",
+    "study_type": "模型比较",
+    "description": "利用累积BIS校准丙泊酚及瑞芬太尼模型，最小二乘等方法表现较好，最低均方根误差10.3。预测表现不能证明闭环控制安全。",
+    "status": "公开内容已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42143179/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10928-026-10033-y"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要，未精读",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-42143179"
+  },
+  {
+    "id": "pubmed-42494454",
+    "title": "Predicting propofol requirements in advanced gastrointestinal endoscopy: a validated model incorporating age and comorbidity index",
+    "doi": "10.3389/fmed.2026.1860431",
+    "pmid": "42494454",
+    "ingested_date": "2026-12-27",
+    "journal": "Frontiers in Medicine",
+    "date": "2026-07-09",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42494454/",
+    "title_zh": "结合年龄和合并症预测高级消化内镜丙泊酚需求",
+    "topic": "精准麻醉",
+    "study_type": "回顾性队列",
+    "description": "1555例成人中，年龄较高及合并症负担较重者进入高需求组的概率较低，验证队列AUC为0.841。非前瞻性给药试验，跨场景适用性待核。",
+    "status": "公开内容已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42494454/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.3389/fmed.2026.1860431"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要，未精读",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-42494454"
+  },
+  {
+    "id": "pubmed-41872394",
+    "title": "Extubation Decision Support in Critical Care: A Multimodal Machine Learning Framework Integrating Segmented Radiographs and Routine Clinical Data",
+    "doi": "10.1007/s10278-026-01915-1",
+    "pmid": "41872394",
+    "ingested_date": "2026-12-27",
+    "journal": "Journal of Imaging Informatics in Medicine",
+    "date": "2026-03-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41872394/",
+    "title_zh": "胸片分割与常规数据融合辅助拔管决策",
+    "topic": "机械通气",
+    "study_type": "多模态预测研究",
+    "description": "921例患者中，多模态模型预测拔管后再插管的准确率为79.46%，优于单模态模型。准确率不足以判断临床净获益。",
+    "status": "公开内容已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41872394/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10278-026-01915-1"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要，未精读",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-41872394"
+  },
+  {
+    "id": "pubmed-43114811",
+    "title": "Pre-induction echocardiography informed physiological profiles associated with postinduction hypotension: A proof-of-concept clustering analysis",
+    "doi": "10.1097/EJA.0000000000002557",
+    "pmid": "43114811",
+    "ingested_date": "2026-12-27",
+    "journal": "European Journal of Anaesthesiology",
+    "date": "2026-12-01",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43114811/",
+    "title_zh": "诱导前超声心动图生理分型与诱导后低血压",
+    "topic": "低血压",
+    "study_type": "聚类分析",
+    "description": "分析诱导前超声心动图分型与诱导后低血压的关系。仅核题录，效应大小待核。",
+    "status": "题录待复核",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43114811/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1097/EJA.0000000000002557"
+      }
+    ],
+    "verification_scope": "PubMed题录",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-43114811"
+  },
+  {
+    "id": "pubmed-37581963",
+    "title": "A Transformer-Based Prediction Method for Depth of Anesthesia During Target-Controlled Infusion of Propofol and Remifentanil",
+    "doi": "10.1109/TNSRE.2023.3305363",
+    "pmid": "37581963",
+    "ingested_date": "2026-12-27",
+    "journal": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "date": "2023-08-25",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37581963/",
+    "title_zh": "丙泊酚与瑞芬太尼靶控输注中的麻醉深度预测",
+    "topic": "精准麻醉",
+    "study_type": "预测建模",
+    "description": "用注意力机制学习双药相互作用，在深麻醉及突变场景中预测BIS，作者报告优于传统PK/PD模型。未证明直接指导给药能改善结局。",
+    "status": "公开内容已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37581963/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/TNSRE.2023.3305363"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要，未精读",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-37581963"
+  },
+  {
+    "id": "pubmed-36889025",
+    "title": "Deep reinforcement learning-based propofol infusion control for anesthesia: A feasibility study with a 3000-subject dataset",
+    "doi": "10.1016/j.compbiomed.2023.106739",
+    "pmid": "36889025",
+    "ingested_date": "2026-12-27",
+    "journal": "Computers in Biology and Medicine",
+    "date": "2023-03-03",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36889025/",
+    "title_zh": "深度强化学习控制丙泊酚输注的可行性",
+    "topic": "精准麻醉",
+    "study_type": "仿真研究",
+    "description": "基于3000名受试者数据模拟丙泊酚输注控制，考察瑞芬太尼调整等变化下的BIS及效应室浓度。未进行临床闭环干预验证。",
+    "status": "公开内容已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36889025/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.compbiomed.2023.106739"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要，未精读",
+    "dateKind": "PubMed Article date",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "pubmed-36889025"
+  },
+  {
+    "id": "doi-10-1038-s41746-026-03563-9",
+    "title": "The risks of playing doctor: agency, accountability, and trust in the use of clinical AI",
+    "doi": "10.1038/s41746-026-03563-9",
+    "ingested_date": "2026-12-27",
+    "journal": "npj Digital Medicine",
+    "date": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41746-026-03563-9",
+    "title_zh": "临床AI中的自主权、问责与信任",
+    "topic": "临床工作流",
+    "study_type": "评论",
+    "description": "讨论医师在监督AI时可能保留形式责任却失去实际控制权的风险。非麻醉临床试验，不能据此推断患者结局改善。",
+    "status": "公开内容已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.nature.com/articles/s41746-026-03563-9"
+      }
+    ],
+    "verification_scope": "Nature期刊索引及公开内容，未精读",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "doi-10-1038-s41746-026-03563-9",
+    "brief_dates": [
+      "2026-12-27"
+    ],
+    "brief_date_sources": {
+      "2026-12-27": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-27"
+    ],
+    "selection_source": "麻醉AI科研简报"
+  },
+  {
+    "id": "doi-10-1038-s41746-026-03560-y",
+    "title": "Rethinking clinical workflows before AI",
+    "doi": "10.1038/s41746-026-03560-y",
+    "ingested_date": "2026-12-27",
+    "journal": "npj Digital Medicine",
+    "date": "2026-12-04",
+    "source_url": "https://www.nature.com/articles/s41746-026-03560-y",
+    "title_zh": "引入AI前重新设计临床工作流程",
+    "topic": "临床工作流",
+    "study_type": "观点",
+    "description": "主张先分析临床流程，再决定模型的任务边界和评价方式。非麻醉临床试验，不能据此推断患者结局改善。",
+    "status": "公开内容已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.nature.com/articles/s41746-026-03560-y"
+      }
+    ],
+    "verification_scope": "Nature期刊索引及公开内容，未精读",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-27",
+    "site_catalog_id": "doi-10-1038-s41746-026-03560-y",
+    "brief_dates": [
+      "2026-12-27"
+    ],
+    "brief_date_sources": {
+      "2026-12-27": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-27"
+    ],
+    "selection_source": "麻醉AI科研简报"
   }
 ]
