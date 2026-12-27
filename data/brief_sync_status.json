@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-27",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "需求研究补充调查规模、候选场景与优先主题数；另两篇为评论和观点。",
   "selected_paper_ids": [
     "pubmed-43226006",
@@ -48,14 +48,17 @@
     "revision": "de7c11e4-60ae-4734-aac2-af8a8c16e981"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "be1e8c0c05ab917c9fbbbba7be20f28eb599e97e",
+    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "公开目录、交接及历史索引回读通过"
   },
   "brief_catchup": {
-    "window_start": "2026-12-20",
-    "window_end": "2026-12-26",
+    "window_start": "2026-12-21",
+    "window_end": "2026-12-27",
     "status": "success",
     "scope": "7期交接条目与日期双端匹配"
   },
@@ -69,7 +72,8 @@
     "github_added": 8,
     "github_updated": 5,
     "opportunities_added": 0,
-    "opportunities_updated": 17
+    "opportunities_updated": 17,
+    "auto_pubmed_added": 2
   },
   "previous_syncs": [
     {
