@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-28",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "仅1篇新增社论；既有随机试验补充分组，不重复推荐。",
   "selected_paper_ids": [
     "pubmed-43119833"
@@ -53,14 +53,17 @@
     "revision": "a4d124d3-c83c-47b4-bd5d-d8dedd8f8ac4"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "f1973274b11896eedd1f45d2a008b7e26699edd6",
+    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "公开目录、交接及历史索引回读通过"
   },
   "brief_catchup": {
-    "window_start": "2026-12-21",
-    "window_end": "2026-12-27",
+    "window_start": "2026-12-22",
+    "window_end": "2026-12-28",
     "status": "success",
     "scope": "7期交接条目与日期双端匹配"
   },
@@ -74,7 +77,8 @@
     "github_added": 7,
     "github_updated": 3,
     "opportunities_added": 0,
-    "opportunities_updated": 17
+    "opportunities_updated": 17,
+    "auto_pubmed_added": 7
   },
   "previous_syncs": [
     {
