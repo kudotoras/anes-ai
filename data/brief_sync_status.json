@@ -1,28 +1,33 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-27",
-  "overall_status": "success",
-  "brief_status": "需求研究补充调查规模、候选场景与优先主题数；另两篇为评论和观点。",
+  "brief_date": "2026-12-28",
+  "overall_status": "partial",
+  "brief_status": "仅1篇新增社论；既有随机试验补充分组，不重复推荐。",
   "selected_paper_ids": [
-    "pubmed-43226006",
-    "doi-10-1038-s41746-026-03563-9",
-    "doi-10-1038-s41746-026-03560-y"
+    "pubmed-43119833"
   ],
-  "competition_ids": [],
+  "referenced_paper_ids": [
+    "pubmed-43150694"
+  ],
+  "competition_ids": [
+    "competition_df92d1669e"
+  ],
   "conference_ids": [
+    "cas2027-abstracts",
+    "wcpm2027-posters",
+    "anzca2027-asm",
+    "tas2027-late-breaking",
     "aua2027-abstracts"
   ],
   "independent_paper_ids": [
-    "pubmed-42143179",
-    "pubmed-42494454",
-    "pubmed-41872394",
-    "pubmed-43114811",
-    "pubmed-37581963",
-    "pubmed-36889025",
-    "pubmed-43241404",
-    "pubmed-43240192",
-    "pubmed-43240184",
-    "pubmed-43240383"
+    "pubmed-43155410",
+    "pubmed-42286797",
+    "pubmed-42753105",
+    "pubmed-41640584",
+    "pubmed-42962777",
+    "pubmed-43046071",
+    "pubmed-43242380",
+    "pubmed-43241646"
   ],
   "independent_opportunity_ids": [
     "wcpm2027-posters",
@@ -45,16 +50,13 @@
   ],
   "sites": {
     "status": "success",
-    "revision": "de7c11e4-60ae-4734-aac2-af8a8c16e981"
+    "revision": "a4d124d3-c83c-47b4-bd5d-d8dedd8f8ac4"
   },
   "github": {
-    "status": "success",
-    "data_commit": "be1e8c0c05ab917c9fbbbba7be20f28eb599e97e",
-    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "公开目录、交接及历史索引回读通过"
+    "status": "partial"
   },
   "brief_catchup": {
     "window_start": "2026-12-21",
@@ -63,17 +65,16 @@
     "scope": "7期交接条目与日期双端匹配"
   },
   "pending_items": [
-    "仅核题录：pubmed-43114811、pubmed-43240192、pubmed-43240184、pubmed-43240383",
-    "SHIC与MICCAI直页受限，使用官方索引。北京赛区截止及ICHI主会日期待核。AORN伤口监测与BJA芬太尼仍无摘要。"
+    "仅核题录：pubmed-43155410、pubmed-43242380、pubmed-43241646",
+    "北京赛区截止及ICHI主会正式日期待核。AORN伤口监测与BJA芬太尼未检出摘要。"
   ],
   "counts": {
-    "site_added": 12,
+    "site_added": 9,
     "site_updated": 1,
-    "github_added": 8,
-    "github_updated": 5,
+    "github_added": 7,
+    "github_updated": 3,
     "opportunities_added": 0,
-    "opportunities_updated": 17,
-    "auto_pubmed_added": 2
+    "opportunities_updated": 17
   },
   "previous_syncs": [
     {
@@ -1731,6 +1732,84 @@
         "aua2027-abstracts",
         "ieee-ichi-2027-papers"
       ]
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-27",
+      "overall_status": "success",
+      "brief_status": "需求研究补充调查规模、候选场景与优先主题数；另两篇为评论和观点。",
+      "selected_paper_ids": [
+        "pubmed-43226006",
+        "doi-10-1038-s41746-026-03563-9",
+        "doi-10-1038-s41746-026-03560-y"
+      ],
+      "competition_ids": [],
+      "conference_ids": [
+        "aua2027-abstracts"
+      ],
+      "independent_paper_ids": [
+        "pubmed-42143179",
+        "pubmed-42494454",
+        "pubmed-41872394",
+        "pubmed-43114811",
+        "pubmed-37581963",
+        "pubmed-36889025",
+        "pubmed-43241404",
+        "pubmed-43240192",
+        "pubmed-43240184",
+        "pubmed-43240383"
+      ],
+      "independent_opportunity_ids": [
+        "wcpm2027-posters",
+        "miccai2027-papers",
+        "ichi-2027-trialscreen",
+        "competition-zgc-qidian-2026",
+        "competition_df92d1669e",
+        "sca2027-late-breaking",
+        "ijcai2027-ai-health",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "esicm-lives-2027-abstracts",
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "aua2027-abstracts",
+        "fsa2027-abstracts",
+        "asa-nsc-2027-kyoto",
+        "ieee-ichi-2027-papers",
+        "atm-human-in-loop-anesthesiology-2026"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "de7c11e4-60ae-4734-aac2-af8a8c16e981"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "be1e8c0c05ab917c9fbbbba7be20f28eb599e97e",
+        "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "公开目录、交接及历史索引回读通过"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-21",
+        "window_end": "2026-12-27",
+        "status": "success",
+        "scope": "7期交接条目与日期双端匹配"
+      },
+      "pending_items": [
+        "仅核题录：pubmed-43114811、pubmed-43240192、pubmed-43240184、pubmed-43240383",
+        "SHIC与MICCAI直页受限，使用官方索引。北京赛区截止及ICHI主会日期待核。AORN伤口监测与BJA芬太尼仍无摘要。"
+      ],
+      "counts": {
+        "site_added": 12,
+        "site_updated": 1,
+        "github_added": 8,
+        "github_updated": 5,
+        "opportunities_added": 0,
+        "opportunities_updated": 17,
+        "auto_pubmed_added": 2
+      }
     }
   ]
 }

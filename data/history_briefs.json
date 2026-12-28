@@ -1471,5 +1471,43 @@
       "pubmed-43240184",
       "pubmed-43240383"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [
+      "pubmed-43119833"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43119833"
+    ],
+    "paper_count": 1,
+    "selected_paper_count": 1,
+    "referenced_paper_ids": [
+      "pubmed-43150694"
+    ],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "cas2027-abstracts",
+      "wcpm2027-posters",
+      "anzca2027-asm",
+      "tas2027-late-breaking",
+      "aua2027-abstracts"
+    ],
+    "competition_count": 1,
+    "conference_count": 5,
+    "source_url": "data/daily_briefs/2026-12-28.json",
+    "independent_paper_ids": [
+      "pubmed-43155410",
+      "pubmed-42286797",
+      "pubmed-42753105",
+      "pubmed-41640584",
+      "pubmed-42962777",
+      "pubmed-43046071",
+      "pubmed-43242380",
+      "pubmed-43241646"
+    ]
   }
 ]

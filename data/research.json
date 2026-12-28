@@ -209,15 +209,37 @@
     "pmid": "43242380",
     "doi": "10.1080/15257770.2026.2781532",
     "title": "Identification of a prognostic gene signature associated with neutrophil extracellular traps for predicting sepsis mortality.",
-    "title_zh": "",
+    "title_zh": "预测脓毒症死亡风险的中性粒细胞胞外诱捕网相关基因特征",
     "journal": "Nucleosides, nucleotides & nucleic acids",
     "date": "2026-12-26",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "脓毒症",
+    "study_type": "预后建模线索",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43242380/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录待复核",
     "origin": "PubMed",
-    "ingested_date": "2026-12-27"
+    "ingested_date": "2026-12-27",
+    "description": "探讨基因特征对脓毒症死亡风险的预测价值。仅核题录，算法类型和外部验证待核。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242380/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/15257770.2026.2781532"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1080/15257770.2026.2781532"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录，摘要待核",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-43242380"
   },
   {
     "id": "pubmed-43241248",
@@ -239,15 +261,37 @@
     "pmid": "43241646",
     "doi": "10.1016/j.media.2026.104441",
     "title": "Bayesian generative models can flag performance loss and bias in medical imaging.",
-    "title_zh": "",
+    "title_zh": "用贝叶斯生成模型识别医学影像模型性能下降与偏差",
     "journal": "Medical image analysis",
     "date": "2026-12-25",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "可迁移方法",
+    "study_type": "方法研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241646/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录待复核",
     "origin": "PubMed",
-    "ingested_date": "2026-12-27"
+    "ingested_date": "2026-12-27",
+    "description": "研究医学影像模型性能监测与偏差识别。仅核题录，未确认麻醉场景适用性。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241646/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.media.2026.104441"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.media.2026.104441"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录，摘要待核",
+    "dateKind": "PubMed题录日期",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-43241646"
   },
   {
     "id": "pubmed-43239893",
@@ -4265,10 +4309,10 @@
     "study_type": "单中心随机试验（非AI）",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150694/",
     "status": "摘要已核验·未精读",
-    "description": "77名腹腔镜胆囊切除患者中，瑞马唑仑组与丙泊酚组SEF95分别为17.2与12.7 Hz。药物差异可能影响脑电指标跨药物泛化；频谱亚型仅为探索性结果。",
+    "description": "77名腹腔镜胆囊切除患者中，瑞马唑仑组与丙泊酚组SEF95分别为17.2与12.7 Hz。 瑞马唑仑组47人，丙泊酚组30人。药物差异可能影响脑电指标跨药物泛化；频谱亚型仅为探索性结果。",
     "verification_scope": "PubMed题录及摘要，未精读全文",
-    "verifiedOn": "2026-12-22",
-    "needs_review": true,
+    "verifiedOn": "2026-12-28",
+    "needs_review": false,
     "sources": [
       {
         "label": "原始来源",
@@ -4287,11 +4331,14 @@
     "selection_source": "独立检索精选；当日简报待生成/待对齐",
     "site_catalog_id": "pubmed-43150694",
     "brief_dates": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-28"
     ],
     "brief_date_sources": {
-      "2026-12-22": "麻醉AI科研简报"
-    }
+      "2026-12-22": "麻醉AI科研简报",
+      "2026-12-28": "麻醉AI科研简报"
+    },
+    "full_text_review_pending": true
   },
   {
     "id": "pubmed-43200901",
@@ -30148,5 +30195,263 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-43155410",
+    "title": "Optimising Eleveld propofol induction in elderly patients by constraining plasma concentration or infusion rate: An in silico study",
+    "doi": "10.1177/0310057x261512385",
+    "pmid": "43155410",
+    "ingested_date": "2026-12-28",
+    "journal": "Anaesthesia and Intensive Care",
+    "date": "2026-12-08",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155410/",
+    "title_zh": "老年患者Eleveld丙泊酚诱导中的血浆浓度与输注速率约束",
+    "topic": "精准麻醉",
+    "study_type": "仿真研究",
+    "description": "比较两种给药约束对老年患者丙泊酚诱导的影响。仅核题录，未确认最优策略或临床安全性。",
+    "status": "题录待复核",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155410/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1177/0310057x261512385"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1177/0310057x261512385"
+      }
+    ],
+    "verification_scope": "Crossref出版商题录，摘要待核",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-43155410"
+  },
+  {
+    "id": "pubmed-42286797",
+    "title": "A Prospective Study of Marsh PK-PD Model and Schnider PK-PD Model During Anesthesia Induction for Obese Patients Undergoing Elective Heart Surgery",
+    "doi": "10.1002/prp2.70284",
+    "pmid": "42286797",
+    "ingested_date": "2026-12-28",
+    "journal": "Pharmacology Research & Perspectives",
+    "date": "2026-06-12",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42286797/",
+    "title_zh": "肥胖心脏手术患者丙泊酚诱导：Marsh与Schnider模型比较",
+    "topic": "精准麻醉",
+    "study_type": "前瞻性随机研究",
+    "description": "118例患者随机分组，研究条件下Marsh组血浆浓度预测更准确。Marsh按总体重、Schnider按瘦体重设置，不能将差异完全归因于模型。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42286797/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1002/prp2.70284"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1002/prp2.70284"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-42286797"
+  },
+  {
+    "id": "pubmed-42753105",
+    "title": "Contact heat evoked potentials as a measure of the analgesic component of anesthesia - a patient study",
+    "doi": "10.1007/s10877-026-01501-4",
+    "pmid": "42753105",
+    "ingested_date": "2026-12-28",
+    "journal": "Journal of Clinical Monitoring and Computing",
+    "date": "2026-09-17",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42753105/",
+    "title_zh": "接触热诱发电位能否直接评估全麻镇痛？",
+    "topic": "精准麻醉",
+    "study_type": "随机分组生理研究",
+    "description": "120例患者接受不同速率瑞芬太尼输注。丙泊酚诱导无反应后，接触热诱发电位不再可检出。镇静影响信号，不能直接作为全麻镇痛强度标签。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42753105/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10877-026-01501-4"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1007/s10877-026-01501-4"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-42753105"
+  },
+  {
+    "id": "pubmed-41640584",
+    "title": "Exploring Nociceptive-Analgesic Balance and EEG Modulation Patterns During General Anesthesia Using Holo-Hilbert Spectral Analysis",
+    "doi": "10.1155/prm/5504074",
+    "pmid": "41640584",
+    "ingested_date": "2026-12-28",
+    "journal": "Pain Research and Management",
+    "date": "2026-02-03",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41640584/",
+    "title_zh": "全麻中伤害感受与镇痛平衡的脑电调制模式",
+    "topic": "精准麻醉",
+    "study_type": "脑电信号分析",
+    "description": "134例妇科手术患者的额部脑电中，α频带调制功率随手术体积描记指数升高而增加，随MAC升高而降低。指标相关性不能证明可据此调整镇痛剂量。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41640584/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1155/prm/5504074"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1155/prm/5504074"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-41640584"
+  },
+  {
+    "id": "pubmed-42962777",
+    "title": "A contrastive decision transformer with TLA+ formal verification for sepsis treatment recommendation",
+    "doi": "10.1016/j.jbi.2026.105114",
+    "pmid": "42962777",
+    "ingested_date": "2026-12-28",
+    "journal": "Journal of Biomedical Informatics",
+    "date": "2026-10-30",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42962777/",
+    "title_zh": "脓毒症治疗推荐的对比决策Transformer与安全规则验证",
+    "topic": "决策支持",
+    "study_type": "离线策略研究",
+    "description": "研究用MIMIC-III和eICU评估策略，并用模型检查器识别违反预设临床安全规则的决策轨迹。离线估计回报和规则检查不能证明临床获益。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42962777/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.jbi.2026.105114"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.jbi.2026.105114"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "PubMed题录日期",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-42962777"
+  },
+  {
+    "id": "pubmed-43046071",
+    "title": "Machine learning-based prediction models for chronic postsurgical pain after orthopaedic surgery: a scoping review",
+    "doi": "10.1186/s13018-026-07212-5",
+    "pmid": "43046071",
+    "ingested_date": "2026-12-28",
+    "journal": "Journal of Orthopaedic Surgery and Research",
+    "date": "2026-08-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43046071/",
+    "title_zh": "骨科慢性术后疼痛的机器学习预测模型",
+    "topic": "术后疼痛",
+    "study_type": "范围综述",
+    "description": "15项研究共18801名参与者，模型AUC范围0.53至0.948。结局定义异质，外部验证不足，不宜直接按AUC排名。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43046071/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1186/s13018-026-07212-5"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1186/s13018-026-07212-5"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-43046071"
+  },
+  {
+    "id": "pubmed-43119833",
+    "title": "Sailing too close to the rocks: the electroencephalogram alpha-delta pattern does not guarantee unconsciousness under anaesthesia",
+    "doi": "10.1016/j.bja.2026.10.022",
+    "pmid": "43119833",
+    "ingested_date": "2026-12-28",
+    "journal": "British Journal of Anaesthesia",
+    "date": "2026-12-01",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119833/",
+    "title_zh": "麻醉中额叶脑电α–δ模式不能保证患者无意识",
+    "topic": "精准麻醉；脑电监测",
+    "study_type": "社论",
+    "description": "作者指出，有意识的患者也可能出现额叶α–δ模式。患者特征、设备处理及色标设置均会改变频谱图外观。不能把该模式单独作为无意识的可靠标签；文章未验证预测模型。",
+    "status": "摘要已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43119833/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.bja.2026.10.022"
+      }
+    ],
+    "verification_scope": "PubMed题录及摘要，未精读全文",
+    "dateKind": "在线发表",
+    "verifiedOn": "2026-12-28",
+    "site_catalog_id": "pubmed-43119833",
+    "brief_dates": [
+      "2026-12-28"
+    ],
+    "brief_date_sources": {
+      "2026-12-28": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-28"
+    ],
+    "selection_source": "麻醉AI科研简报"
   }
 ]
