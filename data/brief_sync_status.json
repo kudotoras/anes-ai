@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-29",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "新增精选2篇，不足3篇；额叶脑电综述已于12月22日介绍，作为回顾引用。",
   "selected_paper_ids": [
     "bis-hand-arm-rct-2026",
@@ -57,14 +57,17 @@
     "revision": "e20e4a98-8f82-4268-af9f-0ed1e9f607b3"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "ed3baa987d920a1cb0941564136589254cf4f26d",
+    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "主站1584篇、58项机会，交接及历史索引回读通过，原站两个入口指向主站。"
   },
   "brief_catchup": {
-    "window_start": "2026-12-22",
-    "window_end": "2026-12-28",
+    "window_start": "2026-12-23",
+    "window_end": "2026-12-29",
     "status": "success",
     "scope": "7期交接条目与日期双端匹配"
   },
@@ -78,7 +81,8 @@
     "github_added": 9,
     "github_updated": 4,
     "opportunities_added": 3,
-    "opportunities_updated": 17
+    "opportunities_updated": 17,
+    "auto_pubmed_added": 31
   },
   "previous_syncs": [
     {
