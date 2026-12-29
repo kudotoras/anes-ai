@@ -61,7 +61,7 @@
         "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
     "needs_review": false,
     "category": "conference",
@@ -78,7 +78,8 @@
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "brief_date_sources": {
       "2026-12-18": "麻醉AI科研简报",
@@ -90,7 +91,8 @@
       "2026-12-24": "麻醉AI科研简报",
       "2026-12-25": "麻醉AI科研简报",
       "2026-12-26": "麻醉AI科研简报",
-      "2026-12-28": "麻醉AI科研简报"
+      "2026-12-28": "麻醉AI科研简报",
+      "2026-12-29": "麻醉AI科研简报"
     }
   },
   {
@@ -440,7 +442,7 @@
         "url": "https://miccai.org/2026/12/01/miccai-2027-abstract-deadline/"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
     "needs_review": false,
     "category": "conference",
@@ -1208,7 +1210,7 @@
         "url": "https://trialscreen-challenge.org/"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "deadline_timezone": "AoE",
     "verificationNote": "配套挑战赛页面暂定时间，主会规则待核。",
     "id": "ichi-2027-trialscreen",
@@ -1506,7 +1508,7 @@
         "url": "https://www.holdings.cas.cn/tzgg2015/202609/t20260916_8283567.html"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "2026-11-02 北京科委公告起点赛全年征集，独立于已截止企业领域赛。 北京市科委公告明确起点赛全年常态征集，无统一截止。",
     "site_catalog_id": "competition-zgc-qidian-2026",
     "brief_dates": [
@@ -1841,7 +1843,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1884,7 +1886,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "site_catalog_id": "shic",
     "provenance": [],
@@ -1908,7 +1911,8 @@
       "2026-12-23": "麻醉AI科研简报",
       "2026-12-24": "麻醉AI科研简报",
       "2026-12-25": "麻醉AI科研简报",
-      "2026-12-28": "麻醉AI科研简报"
+      "2026-12-28": "麻醉AI科研简报",
+      "2026-12-29": "麻醉AI科研简报"
     },
     "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。 官网索引确认第九届赛事，未确认北京赛区截止。",
     "regional_deadlines": {
@@ -2003,7 +2007,7 @@
         "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "site_catalog_id": "sca2027-late-breaking",
     "category": "conference",
     "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
@@ -2095,7 +2099,7 @@
       }
     ],
     "status": "open",
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
     "needs_review": false,
     "brief_dates": [
@@ -2147,7 +2151,7 @@
         "url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "官网列明两轮可任选，普通轮截止2027-01-18；未列时区。",
     "needs_review": true,
     "category": "conference",
@@ -2164,7 +2168,8 @@
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "brief_date_sources": {
       "2026-12-18": "麻醉AI科研简报",
@@ -2176,7 +2181,8 @@
       "2026-12-24": "麻醉AI科研简报",
       "2026-12-25": "麻醉AI科研简报",
       "2026-12-26": "麻醉AI科研简报",
-      "2026-12-28": "麻醉AI科研简报"
+      "2026-12-28": "麻醉AI科研简报",
+      "2026-12-29": "麻醉AI科研简报"
     }
   },
   {
@@ -2197,7 +2203,7 @@
         "url": "https://meetings.iars.org/abstracts/submissions/"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "主办方核验：2027-01-19，时刻和时区未明示",
     "needs_review": true,
     "category": "conference",
@@ -2244,7 +2250,7 @@
         "url": "https://www.esicm.org/events/40th-annual-congress-copenhagen/"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "已核实开放日，第二日期的含义待确认。",
     "needs_review": true,
     "category": "conference",
@@ -2270,7 +2276,7 @@
         "url": "https://asm.anzca.edu.au/asm-call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "麻醉；疼痛；围术期",
@@ -2321,7 +2327,7 @@
         "url": "https://www.conferenceabstracts.com/uploads/documents/28147/2027TASAbstractSubmissionGuidelines-Late-BreakingResearch.pdf"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "胸科麻醉",
@@ -2376,7 +2382,7 @@
         "url": "https://www.auahq.org/assets/annual-meeting/2027/AUA_AM27_AbstractSubmissionGuidelines.pdf"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": "EST",
@@ -2388,7 +2394,8 @@
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "brief_date_sources": {
       "2026-12-23": "麻醉AI科研简报",
@@ -2396,7 +2403,8 @@
       "2026-12-25": "麻醉AI科研简报",
       "2026-12-26": "麻醉AI科研简报",
       "2026-12-27": "麻醉AI科研简报",
-      "2026-12-28": "麻醉AI科研简报"
+      "2026-12-28": "麻醉AI科研简报",
+      "2026-12-29": "麻醉AI科研简报"
     }
   },
   {
@@ -2427,7 +2435,7 @@
         "url": "https://members.fsahq.org/ap/Form/Fill/r4NNKSQP"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2464,7 +2472,7 @@
         "url": "https://asansc.com.au/call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2484,7 +2492,7 @@
         "url": "https://trialscreen-challenge.org/"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "deadline_timezone": "AoE",
     "verificationNote": "配套挑战赛页面暂定时间，主会规则待核。",
     "id": "ieee-ichi-2027-papers",
@@ -2536,7 +2544,7 @@
         "url": "https://aua.memberclicks.net/index.php?catid=24%3Anewsletter-articles&id=451%3A2026-winter-educational-advisory-board-update&option=com_content&view=article"
       }
     ],
-    "verifiedOn": "2026-12-28",
+    "verifiedOn": "2026-12-29",
     "needs_review": true,
     "category": "conference",
     "topic": "麻醉",
@@ -2548,6 +2556,126 @@
     ],
     "brief_date_sources": {
       "2026-12-25": "麻醉AI科研简报"
+    }
+  },
+  {
+    "id": "fana-2027-sand-surf-posters",
+    "title": "FANA 2027 Sand & Surf Anesthesia Symposium · 墙报征集",
+    "organizer": "Florida Association of Nurse Anesthesiology",
+    "date": null,
+    "status": "open",
+    "deadline": "2027-01-22",
+    "deadlineLabel": "墙报专页列2027年1月22日，普通征稿页列1月1日，时区未明，建议1月1日前确认",
+    "deadline_timezone": null,
+    "region": "美国奥兰多",
+    "format": "墙报",
+    "topics": [
+      "麻醉",
+      "循证实践"
+    ],
+    "summary": "面向佛罗里达州护士麻醉项目在读RRNA及CRNA博士生，可提交麻醉研究、质量改进相关循证实践或病例。",
+    "takeaway": "按指定模板提交匿名Word文档，展示者须注册参会。",
+    "verificationNote": "以墙报专页为主，两个页面日期冲突，尚待主办方确认。未见公告日。",
+    "needs_review": true,
+    "sources": [
+      {
+        "label": "墙报专页",
+        "url": "https://www.fana.org/fana-2027-sand-surf-anesthesia-symposium-poster-presentations"
+      },
+      {
+        "label": "普通征稿页",
+        "url": "https://fana.memberclicks.net/fana-2027-sand-surf-anesthesia-symposium-abstract"
+      }
+    ],
+    "verifiedOn": "2026-12-29",
+    "sourceType": "独立检索",
+    "category": "conference",
+    "topic": "麻醉",
+    "source_url": "https://www.fana.org/fana-2027-sand-surf-anesthesia-symposium-poster-presentations",
+    "description": "面向佛罗里达州护士麻醉项目在读RRNA及CRNA博士生，可提交麻醉研究、质量改进相关循证实践或病例。按指定模板提交匿名Word文档，展示者须注册参会。"
+  },
+  {
+    "id": "wca2028-round-1",
+    "title": "WCA 2028 世界麻醉医师大会 · 第1轮摘要",
+    "organizer": "WFSA",
+    "date": null,
+    "status": "upcoming",
+    "deadline": "2027-03-23",
+    "deadlineLabel": "2027年1月19日至3月23日，时区未公布",
+    "deadline_timezone": null,
+    "region": "加拿大",
+    "format": "会议摘要",
+    "topics": [
+      "麻醉"
+    ],
+    "summary": "两轮采用相同评审流程。录用通知：2027年5月14日。",
+    "takeaway": "会议于2028年5月7日至10日举行，投稿细则待公布。",
+    "verificationNote": "大会摘要页核实两轮日期，未列公告日与具体截止时刻。",
+    "sources": [
+      {
+        "label": "WCA官网",
+        "url": "https://wcacongress.org/abstracts/"
+      }
+    ],
+    "sourceType": "麻醉AI科研简报",
+    "briefDates": [
+      "2026-12-29"
+    ],
+    "briefDateSources": {
+      "2026-12-29": "麻醉AI科研简报"
+    },
+    "verifiedOn": "2026-12-29",
+    "category": "conference",
+    "topic": "麻醉",
+    "source_url": "https://wcacongress.org/abstracts/",
+    "description": "两轮采用相同评审流程。录用通知：2027年5月14日。会议于2028年5月7日至10日举行，投稿细则待公布。",
+    "brief_dates": [
+      "2026-12-29"
+    ],
+    "brief_date_sources": {
+      "2026-12-29": "麻醉AI科研简报"
+    }
+  },
+  {
+    "id": "wca2028-round-2",
+    "title": "WCA 2028 世界麻醉医师大会 · 第2轮摘要",
+    "organizer": "WFSA",
+    "date": null,
+    "status": "upcoming",
+    "deadline": "2027-10-20",
+    "deadlineLabel": "2027年9月8日至10月20日，时区未公布",
+    "deadline_timezone": null,
+    "region": "加拿大",
+    "format": "会议摘要",
+    "topics": [
+      "麻醉"
+    ],
+    "summary": "两轮采用相同评审流程。录用通知：2027年12月15日。",
+    "takeaway": "会议于2028年5月7日至10日举行，投稿细则待公布。",
+    "verificationNote": "大会摘要页核实两轮日期，未列公告日与具体截止时刻。",
+    "sources": [
+      {
+        "label": "WCA官网",
+        "url": "https://wcacongress.org/abstracts/"
+      }
+    ],
+    "sourceType": "麻醉AI科研简报",
+    "briefDates": [
+      "2026-12-29"
+    ],
+    "briefDateSources": {
+      "2026-12-29": "麻醉AI科研简报"
+    },
+    "verifiedOn": "2026-12-29",
+    "category": "conference",
+    "topic": "麻醉",
+    "source_url": "https://wcacongress.org/abstracts/",
+    "description": "两轮采用相同评审流程。录用通知：2027年12月15日。会议于2028年5月7日至10日举行，投稿细则待公布。",
+    "brief_dates": [
+      "2026-12-29"
+    ],
+    "brief_date_sources": {
+      "2026-12-29": "麻醉AI科研简报"
     }
   }
 ]

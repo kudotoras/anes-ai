@@ -1509,5 +1509,47 @@
       "pubmed-43242380",
       "pubmed-43241646"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [
+      "bis-hand-arm-rct-2026",
+      "nejmai-trial-experience-2026"
+    ],
+    "selected_paper_ids": [
+      "bis-hand-arm-rct-2026",
+      "nejmai-trial-experience-2026"
+    ],
+    "paper_count": 2,
+    "selected_paper_count": 2,
+    "referenced_paper_ids": [
+      "frontal-eeg-vulnerability-delirium-review-2026"
+    ],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "cas2027-abstracts",
+      "wcpm2027-posters",
+      "aua2027-abstracts",
+      "wca2028-round-1",
+      "wca2028-round-2"
+    ],
+    "competition_count": 1,
+    "conference_count": 5,
+    "source_url": "data/daily_briefs/2026-12-29.json",
+    "independent_paper_ids": [
+      "pubmed-40045084",
+      "pubmed-42832003",
+      "pubmed-43158471",
+      "pubmed-43199291",
+      "pubmed-43140419",
+      "pubmed-43194595",
+      "pubmed-42810147",
+      "pubmed-42309977",
+      "pubmed-43098531",
+      "pubmed-42348911"
+    ]
   }
 ]

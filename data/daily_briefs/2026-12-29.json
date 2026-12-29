@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "brief_date": "2026-12-29",
+  "source": "麻醉AI科研简报",
+  "papers": [
+    {
+      "id": "bis-hand-arm-rct-2026",
+      "title": "BIS-Guided anesthesia and postoperative cognitive recovery in older adults undergoing hand or arm surgery: a randomized controlled trial",
+      "doi": "10.1186/s12871-026-04496-2",
+      "ingested_date": "2026-12-29",
+      "journal": "BMC Anesthesiology",
+      "date": "2026-12-23",
+      "source_url": "https://link.springer.com/article/10.1186/s12871-026-04496-2",
+      "title_zh": "BIS指导麻醉与老年手或上肢手术后认知恢复",
+      "topic": "精准麻醉",
+      "study_type": "随机对照试验",
+      "description": "48小时严格认知恢复率在BIS可见组和盲法组分别为40.7%和45.5%，未显示明确获益。样本不足，组间麻醉暴露和脑电抑制差异小；本试验未评价AI给药。",
+      "status": "期刊索引已核验·未精读",
+      "source_type": "麻醉AI科研简报",
+      "needs_review": false,
+      "full_text_review_pending": true,
+      "sources": [
+        {
+          "label": "期刊原文",
+          "url": "https://link.springer.com/article/10.1186/s12871-026-04496-2"
+        }
+      ],
+      "verification_scope": "出版商索引的日期、结果及局限；未精读",
+      "dateKind": "期刊发表日期",
+      "site_catalog_id": "bis-hand-arm-rct-2026",
+      "selection_dates": [
+        "2026-12-29"
+      ],
+      "selection_source": "麻醉AI科研简报",
+      "brief_dates": [
+        "2026-12-29"
+      ],
+      "brief_date_sources": {
+        "2026-12-29": "麻醉AI科研简报"
+      },
+      "verifiedOn": "2026-12-29",
+      "selected": true
+    },
+    {
+      "id": "nejmai-trial-experience-2026",
+      "title": "AI and the Human Experience of Clinical Trials",
+      "doi": "10.1056/AIra2601054",
+      "ingested_date": "2026-12-29",
+      "journal": "NEJM AI",
+      "date": "2026-12-23",
+      "source_url": "https://www.nejm.org/doi/full/10.1056/AIra2601054",
+      "title_zh": "人工智能与临床试验中的人类体验",
+      "topic": "可迁移方法",
+      "study_type": "叙述性综述",
+      "description": "综述远程测量、临床叙述结构化及沟通辅助在试验中的作用。部分证据来自常规诊疗，不能推断已改善麻醉试验结局。",
+      "status": "期刊索引已核验·未精读",
+      "source_type": "麻醉AI科研简报",
+      "needs_review": false,
+      "full_text_review_pending": true,
+      "sources": [
+        {
+          "label": "期刊原文",
+          "url": "https://www.nejm.org/doi/full/10.1056/AIra2601054"
+        }
+      ],
+      "verification_scope": "期刊摘要与Crossref题录，未精读",
+      "dateKind": "期刊发表日期",
+      "site_catalog_id": "nejmai-trial-experience-2026",
+      "selection_dates": [
+        "2026-12-29"
+      ],
+      "selection_source": "麻醉AI科研简报",
+      "brief_dates": [
+        "2026-12-29"
+      ],
+      "brief_date_sources": {
+        "2026-12-29": "麻醉AI科研简报"
+      },
+      "verifiedOn": "2026-12-29",
+      "selected": true
+    }
+  ],
+  "referenced_papers": [
+    {
+      "id": "frontal-eeg-vulnerability-delirium-review-2026",
+      "pmid": "42832002",
+      "doi": "10.1007/s10877-026-01507-y",
+      "title": "Beyond processed depth targets: frontal EEG patterns, brain vulnerability, and postoperative delirium in older adults",
+      "title_zh": "超越BIS数字：额部脑电、脑易损性与老年术后谵妄",
+      "journal": "Journal of Clinical Monitoring and Computing",
+      "date": "2026-10-05",
+      "topic": "精准麻醉",
+      "categories": [
+        "精准麻醉",
+        "EEG/BIS与多模态生理模型",
+        "风险预测与术后结局"
+      ],
+      "study_type": "叙述性综述",
+      "source_url": "https://link.springer.com/article/10.1007/s10877-026-01507-y",
+      "status": "已核验",
+      "origin": "站点核验目录",
+      "description": "综述老年患者额部原始波形、频谱、抑制和苏醒模式，强调需结合药物暴露、循环、信号质量及认知背景解释。单独追求处理后深度指数或减少抑制，尚不能可靠预防谵妄。\n\n可为多模态麻醉智能体的状态表征提供背景。候选脑电模式不是已验证的诊断或治疗目标；本篇不证明增加EEG特征或使用AI即可改善患者结局。",
+      "link_kind": "original",
+      "archive": false,
+      "archive_review_required": false,
+      "brief_dates": [
+        "2026-10-25",
+        "2026-12-22",
+        "2026-12-29"
+      ],
+      "verifiedOn": "2026-12-29",
+      "verification": "出版商题录、摘要与全文方法/局限；检索截至2026-04-30，属于叙述性综述",
+      "sources": [
+        {
+          "label": "出版商原文",
+          "url": "https://link.springer.com/article/10.1007/s10877-026-01507-y"
+        }
+      ],
+      "dateKind": "首次在线发表；本次高匹配补漏，非今日新发表",
+      "stage": "证据整合与假设生成；非AI模型开发或干预试验",
+      "domains": [
+        "麻醉",
+        "围术期"
+      ],
+      "methods": [
+        "额部EEG",
+        "α功率",
+        "爆发抑制",
+        "多模态监测"
+      ],
+      "site_catalog_id": "frontal-eeg-vulnerability-delirium-review-2026",
+      "provenance": [],
+      "verification_scope": "出版商题录、摘要与全文方法/局限；检索截至2026-04-30，属于叙述性综述",
+      "brief_date_sources": {
+        "2026-12-22": "麻醉AI科研简报",
+        "2026-12-29": "麻醉AI科研简报"
+      },
+      "selected": false
+    }
+  ],
+  "competitions": [
+    {
+      "id": "competition_df92d1669e",
+      "title": "第九届智慧医疗创新大赛 · AI 与智慧医疗成果报名",
+      "organizer": "SHIC 全国智慧医疗创新大赛",
+      "journal": "SHIC 全国智慧医疗创新大赛",
+      "date": "",
+      "deadline": "",
+      "category": "competition",
+      "topic": "医疗大模型",
+      "description": "第九届于2026年9月启动，全国报名期为2026年9月至2027年4月，各分赛区分别截止。广东截至2027年1月15日，河北和天津截至2027年3月15日；安徽12月4日、深圳11月15日、四川11月8日、海南10月15日已过；北京尚未公布明确日期。官网提供报名表、路演PPT模板和项目承诺书。",
+      "source_url": "https://www.shic.org.cn/overview/",
+      "status": "open",
+      "historical_status": "deadline_unknown_or_disputed",
+      "archive": false,
+      "announcement_date": null,
+      "archive_review_required": false,
+      "verifiedOn": "2026-12-29",
+      "sources": [
+        {
+          "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "赛事官方入口",
+          "url": "https://www.shic.org.cn/"
+        },
+        {
+          "label": "2026-10-27官方概况复核",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "SHIC第九届官方概况、报名事项与分赛区截止表（2026-11-17核验）",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "组委会正式第一轮通知",
+          "url": "https://shic.org.cn/wp-content/uploads/sites/2/2020/10/%E7%AC%AC%E4%B9%9D%E5%B1%8A%E6%99%BA%E6%85%A7%E5%8C%BB%E7%96%97%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B%E7%AC%AC%E4%B8%80%E8%BD%AE%E9%80%9A%E7%9F%A50909V2%E7%9B%96%E7%AB%A0%E7%89%88.pdf"
+        }
+      ],
+      "deadlineLabel": "全国报名期2026-09至2027-04，按赛区通知；广东2027-01-15、河北/天津2027-03-15；北京待通知",
+      "format": "创新项目竞赛",
+      "brief_dates": [
+        "2026-10-27",
+        "2026-11-05",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "site_catalog_id": "shic",
+      "provenance": [],
+      "verification_attempted_on": "2026-12-06",
+      "verification_failure": null,
+      "brief_date_sources": {
+        "2026-10-27": "麻醉AI科研简报",
+        "2026-11-05": "麻醉AI科研简报",
+        "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（主办方官网复核）",
+        "2026-12-06": "麻醉AI科研简报 ∪ 独立检索",
+        "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
+        "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-09": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-15": "麻醉AI科研简报",
+        "2026-12-14": "麻醉AI科研简报",
+        "2026-12-17": "麻醉AI科研简报",
+        "2026-12-19": "麻醉AI科研简报",
+        "2026-12-20": "麻醉AI科研简报",
+        "2026-12-21": "麻醉AI科研简报",
+        "2026-12-22": "麻醉AI科研简报",
+        "2026-12-23": "麻醉AI科研简报",
+        "2026-12-24": "麻醉AI科研简报",
+        "2026-12-25": "麻醉AI科研简报",
+        "2026-12-28": "麻醉AI科研简报",
+        "2026-12-29": "麻醉AI科研简报"
+      },
+      "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。 官网索引确认第九届赛事，未确认北京赛区截止。",
+      "regional_deadlines": {
+        "深圳": "2026-11-15",
+        "安徽": "2026-12-04",
+        "广东": "2027-01-15",
+        "海南": "2026-10-15",
+        "河北": "2027-03-15",
+        "四川": "2026-11-08",
+        "天津": "2027-03-15",
+        "北京": null
+      },
+      "regional_deadlines_source": "https://www.shic.org.cn/overview/",
+      "verification_scope": "2026-12-06 SHIC第九届官方概况、报名规则、赛区截止表与材料下载页。",
+      "needs_review": false,
+      "opportunity_type": "competition"
+    }
+  ],
+  "conferences": [
+    {
+      "id": "cas2027-abstracts",
+      "title": "CAS 2027 · 年会摘要及墙报",
+      "organizer": "Canadian Anesthesiologists’ Society",
+      "date": null,
+      "deadline": "2027-01-18",
+      "deadlineLabel": "普通轮2027-01-18，时刻及时区未明示；首轮日期为2026-12-20",
+      "region": "加拿大",
+      "format": "摘要、病例、技术展位",
+      "status": "open",
+      "deadline_timezone": null,
+      "earlyDeadline": "2026-12-20",
+      "sources": [
+        {
+          "label": "官方征稿",
+          "url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts"
+        }
+      ],
+      "verifiedOn": "2026-12-29",
+      "verificationNote": "官网列明两轮可任选，普通轮截止2027-01-18；未列时区。",
+      "needs_review": true,
+      "category": "conference",
+      "topic": "麻醉；围术期",
+      "description": "投稿免费，接受非会员；摘要录用者须注册并现场展示。可直接参加普通轮，无须参加首轮。",
+      "source_url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts",
+      "brief_dates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "brief_date_sources": {
+        "2026-12-18": "麻醉AI科研简报",
+        "2026-12-19": "麻醉AI科研简报",
+        "2026-12-20": "麻醉AI科研简报",
+        "2026-12-21": "麻醉AI科研简报",
+        "2026-12-22": "麻醉AI科研简报",
+        "2026-12-23": "麻醉AI科研简报",
+        "2026-12-24": "麻醉AI科研简报",
+        "2026-12-25": "麻醉AI科研简报",
+        "2026-12-26": "麻醉AI科研简报",
+        "2026-12-28": "麻醉AI科研简报",
+        "2026-12-29": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "wcpm2027-posters",
+      "title": "首届世界围术期医学大会 · 墙报摘要",
+      "organizer": "S.C.A.R.E. / ASA",
+      "date": "2026-12-14",
+      "deadline": "2027-02-15",
+      "deadlineLabel": "2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
+      "region": "哥伦比亚·卡利",
+      "format": "墙报",
+      "status": "open",
+      "deadline_timezone": "America/Bogota",
+      "deadlineInstant": "2027-02-16T04:59:00Z",
+      "sources": [
+        {
+          "label": "官方征稿",
+          "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
+        }
+      ],
+      "verifiedOn": "2026-12-29",
+      "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
+      "needs_review": false,
+      "category": "conference",
+      "topic": "麻醉；围术期",
+      "description": "征集围术期研究摘要，会议于2027年8月26日至28日举行。注意展示作者的后续注册要求。",
+      "source_url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html",
+      "brief_dates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "brief_date_sources": {
+        "2026-12-18": "麻醉AI科研简报",
+        "2026-12-19": "麻醉AI科研简报",
+        "2026-12-20": "麻醉AI科研简报",
+        "2026-12-21": "麻醉AI科研简报",
+        "2026-12-22": "麻醉AI科研简报",
+        "2026-12-23": "麻醉AI科研简报",
+        "2026-12-24": "麻醉AI科研简报",
+        "2026-12-25": "麻醉AI科研简报",
+        "2026-12-26": "麻醉AI科研简报",
+        "2026-12-28": "麻醉AI科研简报",
+        "2026-12-29": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "aua2027-abstracts",
+      "title": "AUA 2027 · 美国大学麻醉医师协会年会科学摘要",
+      "organizer": "Association of University Anesthesiologists",
+      "date": null,
+      "status": "open",
+      "deadline": "2027-01-04",
+      "deadlineInstant": "2027-01-04T23:59:00-05:00",
+      "deadlineLabel": "2027-01-04 23:59 EST（北京1月5日12:59）",
+      "region": "美国休斯敦",
+      "format": "科学摘要、口头报告、墙报",
+      "topics": [
+        "麻醉",
+        "围术期"
+      ],
+      "summary": "4月2日至4日举行。面向学术麻醉研究，评选优秀摘要及口头报告，设现场墙报。",
+      "takeaway": "须指定一名现场报告人。",
+      "verificationNote": "会务页、现行指南及投稿系统均确认1月4日截止；公告日未明示。",
+      "sources": [
+        {
+          "label": "会议官网",
+          "url": "https://www.auahq.org/2027-annual-meeting"
+        },
+        {
+          "label": "投稿系统",
+          "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=WGLDANSI"
+        },
+        {
+          "label": "投稿指南",
+          "url": "https://www.auahq.org/assets/annual-meeting/2027/AUA_AM27_AbstractSubmissionGuidelines.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-29",
+      "category": "conference",
+      "topic": "麻醉",
+      "deadline_timezone": "EST",
+      "source_url": "https://www.auahq.org/2027-annual-meeting",
+      "description": "4月2日至4日举行。面向学术麻醉研究，评选优秀摘要及口头报告，设现场墙报。须指定一名现场报告人。",
+      "brief_dates": [
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "brief_date_sources": {
+        "2026-12-23": "麻醉AI科研简报",
+        "2026-12-24": "麻醉AI科研简报",
+        "2026-12-25": "麻醉AI科研简报",
+        "2026-12-26": "麻醉AI科研简报",
+        "2026-12-27": "麻醉AI科研简报",
+        "2026-12-28": "麻醉AI科研简报",
+        "2026-12-29": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "wca2028-round-1",
+      "title": "WCA 2028 世界麻醉医师大会 · 第1轮摘要",
+      "organizer": "WFSA",
+      "date": null,
+      "status": "upcoming",
+      "deadline": "2027-03-23",
+      "deadlineLabel": "2027年1月19日至3月23日，时区未公布",
+      "deadline_timezone": null,
+      "region": "加拿大",
+      "format": "会议摘要",
+      "topics": [
+        "麻醉"
+      ],
+      "summary": "两轮采用相同评审流程。录用通知：2027年5月14日。",
+      "takeaway": "会议于2028年5月7日至10日举行，投稿细则待公布。",
+      "verificationNote": "大会摘要页核实两轮日期，未列公告日与具体截止时刻。",
+      "sources": [
+        {
+          "label": "WCA官网",
+          "url": "https://wcacongress.org/abstracts/"
+        }
+      ],
+      "sourceType": "麻醉AI科研简报",
+      "briefDates": [
+        "2026-12-29"
+      ],
+      "briefDateSources": {
+        "2026-12-29": "麻醉AI科研简报"
+      },
+      "verifiedOn": "2026-12-29",
+      "category": "conference",
+      "topic": "麻醉",
+      "source_url": "https://wcacongress.org/abstracts/",
+      "description": "两轮采用相同评审流程。录用通知：2027年5月14日。会议于2028年5月7日至10日举行，投稿细则待公布。",
+      "brief_dates": [
+        "2026-12-29"
+      ],
+      "brief_date_sources": {
+        "2026-12-29": "麻醉AI科研简报"
+      }
+    },
+    {
+      "id": "wca2028-round-2",
+      "title": "WCA 2028 世界麻醉医师大会 · 第2轮摘要",
+      "organizer": "WFSA",
+      "date": null,
+      "status": "upcoming",
+      "deadline": "2027-10-20",
+      "deadlineLabel": "2027年9月8日至10月20日，时区未公布",
+      "deadline_timezone": null,
+      "region": "加拿大",
+      "format": "会议摘要",
+      "topics": [
+        "麻醉"
+      ],
+      "summary": "两轮采用相同评审流程。录用通知：2027年12月15日。",
+      "takeaway": "会议于2028年5月7日至10日举行，投稿细则待公布。",
+      "verificationNote": "大会摘要页核实两轮日期，未列公告日与具体截止时刻。",
+      "sources": [
+        {
+          "label": "WCA官网",
+          "url": "https://wcacongress.org/abstracts/"
+        }
+      ],
+      "sourceType": "麻醉AI科研简报",
+      "briefDates": [
+        "2026-12-29"
+      ],
+      "briefDateSources": {
+        "2026-12-29": "麻醉AI科研简报"
+      },
+      "verifiedOn": "2026-12-29",
+      "category": "conference",
+      "topic": "麻醉",
+      "source_url": "https://wcacongress.org/abstracts/",
+      "description": "两轮采用相同评审流程。录用通知：2027年12月15日。会议于2028年5月7日至10日举行，投稿细则待公布。",
+      "brief_dates": [
+        "2026-12-29"
+      ],
+      "brief_date_sources": {
+        "2026-12-29": "麻醉AI科研简报"
+      }
+    }
+  ],
+  "selection_note": "新增精选2篇，不足3篇；额叶脑电综述已于12月22日介绍，作为回顾引用。"
+}

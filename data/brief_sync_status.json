@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-28",
-  "overall_status": "success",
-  "brief_status": "仅1篇新增社论；既有随机试验补充分组，不重复推荐。",
+  "brief_date": "2026-12-29",
+  "overall_status": "partial",
+  "brief_status": "新增精选2篇，不足3篇；额叶脑电综述已于12月22日介绍，作为回顾引用。",
   "selected_paper_ids": [
-    "pubmed-43119833"
+    "bis-hand-arm-rct-2026",
+    "nejmai-trial-experience-2026"
   ],
   "referenced_paper_ids": [
-    "pubmed-43150694"
+    "frontal-eeg-vulnerability-delirium-review-2026"
   ],
   "competition_ids": [
     "competition_df92d1669e"
@@ -15,19 +16,21 @@
   "conference_ids": [
     "cas2027-abstracts",
     "wcpm2027-posters",
-    "anzca2027-asm",
-    "tas2027-late-breaking",
-    "aua2027-abstracts"
+    "aua2027-abstracts",
+    "wca2028-round-1",
+    "wca2028-round-2"
   ],
   "independent_paper_ids": [
-    "pubmed-43155410",
-    "pubmed-42286797",
-    "pubmed-42753105",
-    "pubmed-41640584",
-    "pubmed-42962777",
-    "pubmed-43046071",
-    "pubmed-43242380",
-    "pubmed-43241646"
+    "pubmed-40045084",
+    "pubmed-42832003",
+    "pubmed-43158471",
+    "pubmed-43199291",
+    "pubmed-43140419",
+    "pubmed-43194595",
+    "pubmed-42810147",
+    "pubmed-42309977",
+    "pubmed-43098531",
+    "pubmed-42348911"
   ],
   "independent_opportunity_ids": [
     "wcpm2027-posters",
@@ -46,20 +49,18 @@
     "fsa2027-abstracts",
     "asa-nsc-2027-kyoto",
     "ieee-ichi-2027-papers",
-    "atm-human-in-loop-anesthesiology-2026"
+    "atm-human-in-loop-anesthesiology-2026",
+    "fana-2027-sand-surf-posters"
   ],
   "sites": {
     "status": "success",
-    "revision": "a4d124d3-c83c-47b4-bd5d-d8dedd8f8ac4"
+    "revision": "e20e4a98-8f82-4268-af9f-0ed1e9f607b3"
   },
   "github": {
-    "status": "success",
-    "data_commit": "f1973274b11896eedd1f45d2a008b7e26699edd6",
-    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "公开目录、交接及历史索引回读通过"
+    "status": "partial"
   },
   "brief_catchup": {
     "window_start": "2026-12-22",
@@ -68,17 +69,16 @@
     "scope": "7期交接条目与日期双端匹配"
   },
   "pending_items": [
-    "仅核题录：pubmed-43155410、pubmed-43242380、pubmed-43241646",
-    "北京赛区截止及ICHI主会正式日期待核。AORN伤口监测与BJA芬太尼未检出摘要。"
+    "FANA墙报日期冲突，北京赛区截止与ICHI主会日期待核",
+    "部分自动题录未检出对应PubMed摘要，保留待核"
   ],
   "counts": {
-    "site_added": 9,
+    "site_added": 12,
     "site_updated": 1,
-    "github_added": 7,
-    "github_updated": 3,
-    "opportunities_added": 0,
-    "opportunities_updated": 17,
-    "auto_pubmed_added": 7
+    "github_added": 9,
+    "github_updated": 4,
+    "opportunities_added": 3,
+    "opportunities_updated": 17
   },
   "previous_syncs": [
     {
@@ -1813,6 +1813,89 @@
         "opportunities_added": 0,
         "opportunities_updated": 17,
         "auto_pubmed_added": 2
+      }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-28",
+      "overall_status": "success",
+      "brief_status": "仅1篇新增社论；既有随机试验补充分组，不重复推荐。",
+      "selected_paper_ids": [
+        "pubmed-43119833"
+      ],
+      "referenced_paper_ids": [
+        "pubmed-43150694"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "cas2027-abstracts",
+        "wcpm2027-posters",
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "aua2027-abstracts"
+      ],
+      "independent_paper_ids": [
+        "pubmed-43155410",
+        "pubmed-42286797",
+        "pubmed-42753105",
+        "pubmed-41640584",
+        "pubmed-42962777",
+        "pubmed-43046071",
+        "pubmed-43242380",
+        "pubmed-43241646"
+      ],
+      "independent_opportunity_ids": [
+        "wcpm2027-posters",
+        "miccai2027-papers",
+        "ichi-2027-trialscreen",
+        "competition-zgc-qidian-2026",
+        "competition_df92d1669e",
+        "sca2027-late-breaking",
+        "ijcai2027-ai-health",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "esicm-lives-2027-abstracts",
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "aua2027-abstracts",
+        "fsa2027-abstracts",
+        "asa-nsc-2027-kyoto",
+        "ieee-ichi-2027-papers",
+        "atm-human-in-loop-anesthesiology-2026"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "a4d124d3-c83c-47b4-bd5d-d8dedd8f8ac4"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "f1973274b11896eedd1f45d2a008b7e26699edd6",
+        "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "公开目录、交接及历史索引回读通过"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-22",
+        "window_end": "2026-12-28",
+        "status": "success",
+        "scope": "7期交接条目与日期双端匹配"
+      },
+      "pending_items": [
+        "仅核题录：pubmed-43155410、pubmed-43242380、pubmed-43241646",
+        "北京赛区截止及ICHI主会正式日期待核。AORN伤口监测与BJA芬太尼未检出摘要。"
+      ],
+      "counts": {
+        "site_added": 9,
+        "site_updated": 1,
+        "github_added": 7,
+        "github_updated": 3,
+        "opportunities_added": 0,
+        "opportunities_updated": 17,
+        "auto_pubmed_added": 7
       }
     }
   ]
