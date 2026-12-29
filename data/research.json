@@ -280,6 +280,21 @@
     "ingested_date": "2026-12-29"
   },
   {
+    "id": "pubmed-43244996",
+    "pmid": "43244996",
+    "doi": "10.4103/njcp.njcp_641_26",
+    "title": "Point-of-Care Ultrasound Elastography: Definition, Enabling Technology, Clinical Evidence, and Barriers to Adoption - A Narrative Review.",
+    "title_zh": "",
+    "journal": "Nigerian journal of clinical practice",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43244996/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
     "id": "pubmed-43243596",
     "pmid": "43243596",
     "doi": "10.1002/arj.70893",
@@ -8854,6 +8869,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-13"
+  },
+  {
+    "id": "pubmed-43245654",
+    "pmid": "43245654",
+    "doi": "10.7759/cureus.120170",
+    "title": "Operative Note Documentation for Laparoscopic Cholecystectomy Against Getting It Right First Time (GIRFT) Standards: A Closed-Loop Audit.",
+    "title_zh": "",
+    "journal": "Cureus",
+    "date": "2026-11-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245654/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
   },
   {
     "id": "pubmed-43071126",
