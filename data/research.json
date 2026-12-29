@@ -205,6 +205,81 @@
     "ingested_date": "2026-12-23"
   },
   {
+    "id": "pubmed-43245328",
+    "pmid": "43245328",
+    "doi": "10.1109/TBME.2026.3768587",
+    "title": "Reg-UTTR, Uncertainty-Guided Test-Time Refinement for Image Registration.",
+    "title_zh": "",
+    "journal": "IEEE transactions on bio-medical engineering",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245328/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43245330",
+    "pmid": "43245330",
+    "doi": "10.1109/JBHI.2026.3768353",
+    "title": "EvoAgent-CDT: An Evolutionary Multi-Agent Clinical Digital Twin for Evidence-Verified Sepsis Early Warning.",
+    "title_zh": "",
+    "journal": "IEEE journal of biomedical and health informatics",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245330/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43249918",
+    "pmid": "43249918",
+    "doi": "10.63116/AH.000000008",
+    "title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
+    "title_zh": "",
+    "journal": "Advances in health information science and practice",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249918/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43244951",
+    "pmid": "43244951",
+    "doi": "10.1097/XCS.0000000000002354",
+    "title": "Prescribing Is a Social Behavior: Limits of Clinical Decision Support for Postoperative Opioids.",
+    "title_zh": "",
+    "journal": "Journal of the American College of Surgeons",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43244951/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43250020",
+    "pmid": "43250020",
+    "doi": "10.1371/journal.pdig.0001886",
+    "title": "Causal effect of prolonged continuous renal replacement therapy on mortality of patients in the ICU: A retrospective cohort study.",
+    "title_zh": "",
+    "journal": "PLOS digital health",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250020/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
     "id": "pubmed-43243596",
     "pmid": "43243596",
     "doi": "10.1002/arj.70893",
@@ -218,6 +293,36 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-28"
+  },
+  {
+    "id": "pubmed-43244268",
+    "pmid": "43244268",
+    "doi": "10.1111/jan.70870",
+    "title": "Explainable Artificial Intelligence in Person-Centred Nursing Decision-Making for Fundamental Care: A Scoping Review of Transparency, Patient Participation and Human Oversight.",
+    "title_zh": "",
+    "journal": "Journal of advanced nursing",
+    "date": "2026-12-27",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43244268/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43244148",
+    "pmid": "43244148",
+    "doi": "10.1111/jan.70869",
+    "title": "Future-Proofing Person-Centred Fundamental Care in the Era of Artificial Intelligence: A Theory-Guided Scoping Review and Conceptual Framework for Nursing Practice.",
+    "title_zh": "",
+    "journal": "Journal of advanced nursing",
+    "date": "2026-12-27",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43244148/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
   },
   {
     "id": "pubmed-43242380",
@@ -352,6 +457,21 @@
     "dateKind": "PubMed题录日期",
     "verifiedOn": "2026-12-28",
     "site_catalog_id": "pubmed-43241646"
+  },
+  {
+    "id": "pubmed-43248387",
+    "pmid": "43248387",
+    "doi": "10.5527/wjn.121458",
+    "title": "Quantity, quality & complexity: Lessons on clinical machine learning from transplantation.",
+    "title_zh": "",
+    "journal": "World journal of nephrology",
+    "date": "2026-12-25",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248387/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
   },
   {
     "id": "pubmed-43239893",
@@ -513,6 +633,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-28"
+  },
+  {
+    "id": "pubmed-43245841",
+    "pmid": "43245841",
+    "doi": "10.1155/joph/7793696",
+    "title": "Objective Eyelid Analysis: AI-Driven Advancements in Measurement, Surgical Planning, and Outcome Quantification.",
+    "title_zh": "",
+    "journal": "Journal of ophthalmology",
+    "date": "2026-12-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245841/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
   },
   {
     "id": "pubmed-43230885",
@@ -816,6 +951,80 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-25"
+  },
+  {
+    "id": "bis-hand-arm-rct-2026",
+    "title": "BIS-Guided anesthesia and postoperative cognitive recovery in older adults undergoing hand or arm surgery: a randomized controlled trial",
+    "doi": "10.1186/s12871-026-04496-2",
+    "ingested_date": "2026-12-29",
+    "journal": "BMC Anesthesiology",
+    "date": "2026-12-23",
+    "source_url": "https://link.springer.com/article/10.1186/s12871-026-04496-2",
+    "title_zh": "BIS指导麻醉与老年手或上肢手术后认知恢复",
+    "topic": "精准麻醉",
+    "study_type": "随机对照试验",
+    "description": "48小时严格认知恢复率在BIS可见组和盲法组分别为40.7%和45.5%，未显示明确获益。样本不足，组间麻醉暴露和脑电抑制差异小；本试验未评价AI给药。",
+    "status": "期刊索引已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://link.springer.com/article/10.1186/s12871-026-04496-2"
+      }
+    ],
+    "verification_scope": "出版商索引的日期、结果及局限；未精读",
+    "dateKind": "期刊发表日期",
+    "site_catalog_id": "bis-hand-arm-rct-2026",
+    "selection_dates": [
+      "2026-12-29"
+    ],
+    "selection_source": "麻醉AI科研简报",
+    "brief_dates": [
+      "2026-12-29"
+    ],
+    "brief_date_sources": {
+      "2026-12-29": "麻醉AI科研简报"
+    },
+    "verifiedOn": "2026-12-29"
+  },
+  {
+    "id": "nejmai-trial-experience-2026",
+    "title": "AI and the Human Experience of Clinical Trials",
+    "doi": "10.1056/AIra2601054",
+    "ingested_date": "2026-12-29",
+    "journal": "NEJM AI",
+    "date": "2026-12-23",
+    "source_url": "https://www.nejm.org/doi/full/10.1056/AIra2601054",
+    "title_zh": "人工智能与临床试验中的人类体验",
+    "topic": "可迁移方法",
+    "study_type": "叙述性综述",
+    "description": "综述远程测量、临床叙述结构化及沟通辅助在试验中的作用。部分证据来自常规诊疗，不能推断已改善麻醉试验结局。",
+    "status": "期刊索引已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.nejm.org/doi/full/10.1056/AIra2601054"
+      }
+    ],
+    "verification_scope": "期刊摘要与Crossref题录，未精读",
+    "dateKind": "期刊发表日期",
+    "site_catalog_id": "nejmai-trial-experience-2026",
+    "selection_dates": [
+      "2026-12-29"
+    ],
+    "selection_source": "麻醉AI科研简报",
+    "brief_dates": [
+      "2026-12-29"
+    ],
+    "brief_date_sources": {
+      "2026-12-29": "麻醉AI科研简报"
+    },
+    "verifiedOn": "2026-12-29"
   },
   {
     "id": "pubmed-43223750",
@@ -1149,6 +1358,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-28"
+  },
+  {
+    "id": "pubmed-43245429",
+    "pmid": "43245429",
+    "doi": "10.1177/17449871261510942",
+    "title": "Intensive care nurses' acceptance, conditional trust and perceived safety of AI-generated transfer notes: an exploratory convergent mixed-methods study.",
+    "title_zh": "",
+    "journal": "Journal of research in nursing : JRN",
+    "date": "2026-12-22",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245429/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
   },
   {
     "id": "pubmed-43216976",
@@ -2380,6 +2604,42 @@
     }
   },
   {
+    "id": "pubmed-43199291",
+    "title": "Clinical prediction models for new-onset atrial fibrillation after cardiac surgery: a multicentre development and prospective external validation study",
+    "doi": "10.1016/j.landig.2026.101065",
+    "pmid": "43199291",
+    "ingested_date": "2026-12-29",
+    "journal": "The Lancet Digital Health",
+    "date": "2026-12-16",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199291/",
+    "title_zh": "心脏手术后新发房颤：术前及术后模型的前瞻性外部验证",
+    "topic": "心脏手术",
+    "study_type": "多中心队列",
+    "description": "5215例外部验证中，术前和术后模型的C统计量分别为0.690和0.701。可作AI模型比较基线，不能证明按评分预防能改善结局。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199291/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.landig.2026.101065"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.landig.2026.101065"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "PubMed题录日期",
+    "verifiedOn": "2026-12-29",
+    "site_catalog_id": "pubmed-43199291"
+  },
+  {
     "id": "pubmed-43188900",
     "pmid": "43188900",
     "doi": "10.4097/kja.26762",
@@ -2991,6 +3251,51 @@
     "ingested_date": "2026-12-20"
   },
   {
+    "id": "pubmed-43249673",
+    "pmid": "43249673",
+    "doi": "10.3389/fped.2026.1947928",
+    "title": "From protocols to physiology: a physiology-guided framework for pediatric sepsis care in low-resource settings.",
+    "title_zh": "",
+    "journal": "Frontiers in pediatrics",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249673/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43248933",
+    "pmid": "43248933",
+    "doi": "10.1016/j.artd.2026.102239",
+    "title": "Clinical Measurement Accuracy of an Artificial Intelligence-Assisted Computed Tomography-Based Navigation System for Cup Orientation, Leg-Length Discrepancy, and Offset in Total Hip Arthroplasty.",
+    "title_zh": "",
+    "journal": "Arthroplasty today",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248933/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43249813",
+    "pmid": "43249813",
+    "doi": "10.3389/fsurg.2026.1973911",
+    "title": "Development and validation of a machine learning-based nomogram for early postoperative prediction of posthepatectomy liver failure in patients with hepatocellular carcinoma or hepatic alveolar echinococcosis.",
+    "title_zh": "",
+    "journal": "Frontiers in surgery",
+    "date": "2026-12-14",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249813/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
     "id": "pubmed-43181050",
     "pmid": "43181050",
     "doi": "10.1177/08850666261512737",
@@ -3467,6 +3772,231 @@
       "2026-12-24"
     ],
     "selection_source": "麻醉AI科研简报"
+  },
+  {
+    "id": "pubmed-43247606",
+    "pmid": "43247606",
+    "doi": "10.3389/fmed.2026.1953125",
+    "title": "Early postoperative risk stratification for imaging-detected in-hospital deep vein thrombosis after ankle fracture ORIF: development and preliminary external evaluation of a parsimonious linear SVM model.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43247606/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43247535",
+    "pmid": "43247535",
+    "doi": "10.3389/fmed.2026.2025223",
+    "title": "Digital-twin-based reinforcement learning for adaptive TEAS scheduling in perioperative sleep disturbance: a simulation study.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43247535/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43248421",
+    "pmid": "43248421",
+    "doi": "10.3389/fonc.2026.2017380",
+    "title": "Visual decision support in artificial intelligence-assisted cystoscopy for bladder cancer: a task-oriented evidence framework and clinical translation.",
+    "title_zh": "",
+    "journal": "Frontiers in oncology",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248421/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43243976",
+    "pmid": "43243976",
+    "doi": "10.1016/j.hpb.2026.12.001",
+    "title": "Machine learning models predicting early recurrence after HCC resection: a multicenter study in China.",
+    "title_zh": "",
+    "journal": "HPB : the official journal of the International Hepato Pancreato Biliary Association",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43243976/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43246600",
+    "pmid": "43246600",
+    "doi": "10.3389/fneph.2026.1945365",
+    "title": "Identifying medication co-exposure patterns associated with acute kidney injury through explainable AI.",
+    "title_zh": "",
+    "journal": "Frontiers in nephrology",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43246600/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43248150",
+    "pmid": "43248150",
+    "doi": "10.3389/fmed.2026.1987287",
+    "title": "Machine learning integrating composite inflammatory indices for early prediction of sepsis in patients with pyogenic liver abscess.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248150/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43247064",
+    "pmid": "43247064",
+    "doi": "10.3389/fsurg.2026.1977322",
+    "title": "Harnessing artificial intelligence to improve surgical outcomes in abdominal wall reconstruction.",
+    "title_zh": "",
+    "journal": "Frontiers in surgery",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43247064/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43247945",
+    "pmid": "43247945",
+    "doi": "10.3389/fmed.2026.2025162",
+    "title": "Critical care ultrasound driving the evolution of hemodynamics: a paradigm shift from pressure-volume-flow to ultrasound-based hemodynamic phenotypes.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43247945/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43247626",
+    "pmid": "43247626",
+    "doi": "10.3389/fmed.2026.1991717",
+    "title": "Diagnostic accuracy of EHR-based artificial intelligence and machine learning models for delirium prediction: a systematic review and meta-analysis.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43247626/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43246465",
+    "pmid": "43246465",
+    "doi": "10.3389/fonc.2026.1898342",
+    "title": "Machine learning prediction of postoperative delirium in gastric cancer patients.",
+    "title_zh": "",
+    "journal": "Frontiers in oncology",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43246465/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43248206",
+    "pmid": "43248206",
+    "doi": "10.3389/fdgth.2026.1960824",
+    "title": "ADAPT: personalised post-operative patient education using large language model.",
+    "title_zh": "",
+    "journal": "Frontiers in digital health",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248206/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43247701",
+    "pmid": "43247701",
+    "doi": "10.3389/fmed.2026.1997885",
+    "title": "Prognostic value of the triglyceride-glucose glycemic variability index in critically ill patients with acute pancreatitis: explainable machine learning with independent external hospital validation.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43247701/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43246951",
+    "pmid": "43246951",
+    "doi": "10.3389/fnut.2026.2037840",
+    "title": "Development and external validation of an interpretable machine learning model to predict feeding intolerance in neonates: a multicenter retrospective study.",
+    "title_zh": "",
+    "journal": "Frontiers in nutrition",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43246951/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43247047",
+    "pmid": "43247047",
+    "doi": "10.3389/fmed.2026.1940389",
+    "title": "Machine learning-based model for postoperative nausea and vomiting after gynecological laparoscopic surgery: a prospective cohort study.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43247047/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43246233",
+    "pmid": "43246233",
+    "doi": "10.3389/fendo.2026.1975062",
+    "title": "Multimodal prediction of hyponatremia after craniopharyngioma surgery using MRI and clinical data.",
+    "title_zh": "",
+    "journal": "Frontiers in endocrinology",
+    "date": "2026-12-11",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43246233/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
   },
   {
     "id": "pubmed-43160759",
@@ -4097,6 +4627,42 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-25"
+  },
+  {
+    "id": "pubmed-43158471",
+    "title": "High-Precision Neural Information Detection of Metastable States of Sevoflurane Anesthesia in the Preoptic Area of Mice Based on Microelectrode Arrays",
+    "doi": "10.1021/acssensors.6c02809",
+    "pmid": "43158471",
+    "ingested_date": "2026-12-29",
+    "journal": "ACS Sensors",
+    "date": "2026-12-09",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158471/",
+    "title_zh": "七氟烷麻醉小鼠视前区的脑状态转换",
+    "topic": "精准麻醉",
+    "study_type": "动物电生理研究",
+    "description": "低浓度七氟烷维持期，小鼠视前区信号在浅麻醉与爆发抑制之间交替。可为动态脑状态建模提供依据，未验证人类AI监测。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43158471/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1021/acssensors.6c02809"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1021/acssensors.6c02809"
+      }
+    ],
+    "verification_scope": "PubMed题录和出版商摘要，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-29",
+    "site_catalog_id": "pubmed-43158471"
   },
   {
     "id": "pubmed-43153638",
@@ -4904,6 +5470,44 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-13"
+  },
+  {
+    "id": "pubmed-43098531",
+    "pmid": "43098531",
+    "doi": "10.1055/a-3015-1202",
+    "title": "External Validation of Stateless Large Language Model Data Extraction for Systematic Review Reconstruction.",
+    "title_zh": "儿童心脏手术区域麻醉证据提取：无状态大模型的外部验证",
+    "journal": "Methods of information in medicine",
+    "date": "2026-12-05",
+    "topic": "区域麻醉",
+    "study_type": "方法学外部验证",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098531/",
+    "status": "摘要已核验·未精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-11-27",
+    "previous_index_date": "2026-11-26",
+    "description": "以15项随机试验为样本，模型返回的阳性断言中91.53%内容及依据均符合要求，但只找回约一半原有数据单元。应逐项复核遗漏与来源，单一综述限制泛化。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43098531/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1055/a-3015-1202"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1055/a-3015-1202"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-29",
+    "site_catalog_id": "pubmed-43098531"
   },
   {
     "id": "pubmed-43138101",
@@ -7488,44 +8092,6 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-27"
-  },
-  {
-    "id": "pubmed-43098531",
-    "pmid": "43098531",
-    "doi": "10.1055/a-3015-1202",
-    "title": "External Validation of Stateless Large Language Model Data Extraction for Systematic Review Reconstruction.",
-    "title_zh": "儿童心脏手术区域麻醉证据提取：无状态大模型的外部验证",
-    "journal": "Methods of information in medicine",
-    "date": "2026-12-05",
-    "topic": "区域麻醉",
-    "study_type": "方法学外部验证",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098531/",
-    "status": "摘要已核验·未精读",
-    "origin": "PubMed",
-    "ingested_date": "2026-11-27",
-    "previous_index_date": "2026-11-26",
-    "description": "以15项随机试验为样本，模型返回的阳性断言中91.53%内容及依据均符合要求，但只找回约一半原有数据单元。应逐项复核遗漏与来源，单一综述限制泛化。",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43098531/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1055/a-3015-1202"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1055/a-3015-1202"
-      }
-    ],
-    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
-    "dateKind": "出版商在线发表日期",
-    "verifiedOn": "2026-12-29",
-    "site_catalog_id": "pubmed-43098531"
   },
   {
     "id": "pubmed-43095909",
@@ -21589,6 +22155,42 @@
     "ingested_date": "2026-12-01"
   },
   {
+    "id": "pubmed-42832003",
+    "title": "Preoperative pulse rate variability and the hemodynamic response to tracheal intubation: a retrospective secondary analysis",
+    "doi": "10.1007/s10877-026-01506-z",
+    "pmid": "42832003",
+    "ingested_date": "2026-12-29",
+    "journal": "Journal of Clinical Monitoring and Computing",
+    "date": "2026-10-05",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42832003/",
+    "title_zh": "术前脉率变异性能否识别插管血流动力学反应",
+    "topic": "精准麻醉",
+    "study_type": "回顾性二次分析",
+    "description": "183名成人诱导前的脉率变异性指标经多重校正后未显示可靠组间差异。为个体化预测提供阴性特征证据，不是AI干预试验。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42832003/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10877-026-01506-z"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1007/s10877-026-01506-z"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-29",
+    "site_catalog_id": "pubmed-42832003"
+  },
+  {
     "id": "pubmed-43034676",
     "pmid": "43034676",
     "doi": "10.1016/j.xrrt.2026.100892",
@@ -22059,6 +22661,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-22"
+  },
+  {
+    "id": "pubmed-43245595",
+    "pmid": "43245595",
+    "doi": "10.5005/jp-journals-10005-3626",
+    "title": "Artificial Intelligence-Pediatric Dentistry Perspective: A Review.",
+    "title_zh": "",
+    "journal": "International journal of clinical pediatric dentistry",
+    "date": "2026-09-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245595/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
   },
   {
     "id": "legacy-4",
@@ -23112,6 +23729,72 @@
     "brief_date_sources": {
       "2026-11-16": "麻醉AI科研简报"
     }
+  },
+  {
+    "id": "pubmed-42810147",
+    "title": "Interpretable machine learning for early in-hospital mortality prediction in intensive care unit patients with acute upper gastrointestinal bleeding: Development and multicenter external validation",
+    "doi": "10.1016/j.ijmedinf.2026.106737",
+    "pmid": "42810147",
+    "ingested_date": "2026-12-29",
+    "journal": "International Journal of Medical Informatics",
+    "date": "2026-09-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42810147/",
+    "title_zh": "急性上消化道出血重症患者早期死亡风险预测",
+    "topic": "死亡风险",
+    "study_type": "多中心外部验证",
+    "description": "利用入ICU首日数据，模型在eICU和海南验证集的AUROC分别为0.837和0.848。尚需评估在线工具能否改善临床决策。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42810147/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.ijmedinf.2026.106737"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.ijmedinf.2026.106737"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "PubMed题录日期",
+    "verifiedOn": "2026-12-29",
+    "site_catalog_id": "pubmed-42810147"
+  },
+  {
+    "id": "pubmed-43248808",
+    "pmid": "43248808",
+    "doi": "10.1016/j.ajpc.2026.101839",
+    "title": "Chest X-ray artificial intelligence for cardiovascular risk flagging in younger patients: An AI-CVD study within the Medical Information Mart for Intensive Care (MIMIC).",
+    "title_zh": "",
+    "journal": "American journal of preventive cardiology",
+    "date": "2026-09-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248808/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43246053",
+    "pmid": "43246053",
+    "doi": "10.1016/j.cjco.2026.09.002",
+    "title": "Artificial Intelligence-Generated Daily Care Plans for Family Members of Cardiovascular ICU Patients.",
+    "title_zh": "",
+    "journal": "CJC open",
+    "date": "2026-09-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43246053/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-29"
   },
   {
     "id": "pubmed-42772466",
@@ -27874,6 +28557,42 @@
     "provenance": []
   },
   {
+    "id": "pubmed-42348911",
+    "title": "When Wrong Answers Matter: Consequence-Weighted Evaluation of Large Language Models for ERCP Triage",
+    "doi": "10.1177/00031348261465389",
+    "pmid": "42348911",
+    "ingested_date": "2026-12-29",
+    "journal": "The American Surgeon",
+    "date": "2026-06-25",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42348911/",
+    "title_zh": "按错误后果评估大模型对ERCP患者的分诊",
+    "topic": "操作分诊",
+    "study_type": "模拟病例横断面研究",
+    "description": "100个合成病例中，按延误与安全后果加权能揭示模型低估处置需求的差异。模拟延误并非患者实测结局。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42348911/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1177/00031348261465389"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1177/00031348261465389"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-29",
+    "site_catalog_id": "pubmed-42348911"
+  },
+  {
     "id": "legacy-16",
     "title": "Machine learning vs. traditional methods for predicting postoperative cardiac complications after non-cardiac surgery: a systematic review and Bayesian network meta-analysis",
     "title_zh": "术后心脏并发症预测：机器学习优于传统评分，但没有外部验证",
@@ -28107,6 +28826,42 @@
     "metadata_checked_on": "2026-11-01",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-42309977",
+    "title": "Risk stratification for in-hospital mortality in sepsis-associated acute kidney injury patients receiving continuous renal replacement therapy: an interpretable, externally validated machine learning study",
+    "doi": "10.1080/0886022x.2026.2677246",
+    "pmid": "42309977",
+    "ingested_date": "2026-12-29",
+    "journal": "Renal Failure",
+    "date": "2026-06-17",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42309977/",
+    "title_zh": "脓毒症相关急性肾损伤患者连续肾脏替代治疗期间的死亡风险分层",
+    "topic": "脓毒症",
+    "study_type": "回顾性队列",
+    "description": "尿量、肌酐和年龄是关键预测变量，外部队列中模型优于传统评分。与其他提升树模型差异不显著。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42309977/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/0886022x.2026.2677246"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1080/0886022x.2026.2677246"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-29",
+    "site_catalog_id": "pubmed-42309977"
   },
   {
     "id": "pubmed-42298974",
@@ -30143,6 +30898,42 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-40045084",
+    "title": "Deep reinforcement learning for multi-targets propofol dosing",
+    "doi": "10.1007/s10877-025-01269-z",
+    "pmid": "40045084",
+    "ingested_date": "2026-12-29",
+    "journal": "Journal of Clinical Monitoring and Computing",
+    "date": "2025-03-06",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40045084/",
+    "title_zh": "多目标丙泊酚给药的深度强化学习",
+    "topic": "精准麻醉",
+    "study_type": "PK/PD仿真研究",
+    "description": "研究在药代动力学和药效学仿真中同时控制BIS、心率、呼吸频率和平均动脉压，TD3表现优于对照策略。尚不能据此认定真人给药安全。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40045084/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s10877-025-01269-z"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1007/s10877-025-01269-z"
+      }
+    ],
+    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "verifiedOn": "2026-12-29",
+    "site_catalog_id": "pubmed-40045084"
+  },
+  {
     "id": "pubmed-42932569",
     "pmid": "42932569",
     "doi": "10.1056/AIcs2500239",
@@ -30627,331 +31418,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-40045084",
-    "title": "Deep reinforcement learning for multi-targets propofol dosing",
-    "doi": "10.1007/s10877-025-01269-z",
-    "pmid": "40045084",
-    "ingested_date": "2026-12-29",
-    "journal": "Journal of Clinical Monitoring and Computing",
-    "date": "2025-03-06",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40045084/",
-    "title_zh": "多目标丙泊酚给药的深度强化学习",
-    "topic": "精准麻醉",
-    "study_type": "PK/PD仿真研究",
-    "description": "研究在药代动力学和药效学仿真中同时控制BIS、心率、呼吸频率和平均动脉压，TD3表现优于对照策略。尚不能据此认定真人给药安全。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/40045084/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1007/s10877-025-01269-z"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1007/s10877-025-01269-z"
-      }
-    ],
-    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
-    "dateKind": "出版商在线发表日期",
-    "verifiedOn": "2026-12-29",
-    "site_catalog_id": "pubmed-40045084"
-  },
-  {
-    "id": "pubmed-42832003",
-    "title": "Preoperative pulse rate variability and the hemodynamic response to tracheal intubation: a retrospective secondary analysis",
-    "doi": "10.1007/s10877-026-01506-z",
-    "pmid": "42832003",
-    "ingested_date": "2026-12-29",
-    "journal": "Journal of Clinical Monitoring and Computing",
-    "date": "2026-10-05",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42832003/",
-    "title_zh": "术前脉率变异性能否识别插管血流动力学反应",
-    "topic": "精准麻醉",
-    "study_type": "回顾性二次分析",
-    "description": "183名成人诱导前的脉率变异性指标经多重校正后未显示可靠组间差异。为个体化预测提供阴性特征证据，不是AI干预试验。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42832003/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1007/s10877-026-01506-z"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1007/s10877-026-01506-z"
-      }
-    ],
-    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
-    "dateKind": "出版商在线发表日期",
-    "verifiedOn": "2026-12-29",
-    "site_catalog_id": "pubmed-42832003"
-  },
-  {
-    "id": "pubmed-43158471",
-    "title": "High-Precision Neural Information Detection of Metastable States of Sevoflurane Anesthesia in the Preoptic Area of Mice Based on Microelectrode Arrays",
-    "doi": "10.1021/acssensors.6c02809",
-    "pmid": "43158471",
-    "ingested_date": "2026-12-29",
-    "journal": "ACS Sensors",
-    "date": "2026-12-09",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158471/",
-    "title_zh": "七氟烷麻醉小鼠视前区的脑状态转换",
-    "topic": "精准麻醉",
-    "study_type": "动物电生理研究",
-    "description": "低浓度七氟烷维持期，小鼠视前区信号在浅麻醉与爆发抑制之间交替。可为动态脑状态建模提供依据，未验证人类AI监测。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43158471/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1021/acssensors.6c02809"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1021/acssensors.6c02809"
-      }
-    ],
-    "verification_scope": "PubMed题录和出版商摘要，未精读",
-    "dateKind": "出版商在线发表日期",
-    "verifiedOn": "2026-12-29",
-    "site_catalog_id": "pubmed-43158471"
-  },
-  {
-    "id": "pubmed-43199291",
-    "title": "Clinical prediction models for new-onset atrial fibrillation after cardiac surgery: a multicentre development and prospective external validation study",
-    "doi": "10.1016/j.landig.2026.101065",
-    "pmid": "43199291",
-    "ingested_date": "2026-12-29",
-    "journal": "The Lancet Digital Health",
-    "date": "2026-12-16",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199291/",
-    "title_zh": "心脏手术后新发房颤：术前及术后模型的前瞻性外部验证",
-    "topic": "心脏手术",
-    "study_type": "多中心队列",
-    "description": "5215例外部验证中，术前和术后模型的C统计量分别为0.690和0.701。可作AI模型比较基线，不能证明按评分预防能改善结局。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43199291/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.landig.2026.101065"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1016/j.landig.2026.101065"
-      }
-    ],
-    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
-    "dateKind": "PubMed题录日期",
-    "verifiedOn": "2026-12-29",
-    "site_catalog_id": "pubmed-43199291"
-  },
-  {
-    "id": "pubmed-42810147",
-    "title": "Interpretable machine learning for early in-hospital mortality prediction in intensive care unit patients with acute upper gastrointestinal bleeding: Development and multicenter external validation",
-    "doi": "10.1016/j.ijmedinf.2026.106737",
-    "pmid": "42810147",
-    "ingested_date": "2026-12-29",
-    "journal": "International Journal of Medical Informatics",
-    "date": "2026-09-23",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42810147/",
-    "title_zh": "急性上消化道出血重症患者早期死亡风险预测",
-    "topic": "死亡风险",
-    "study_type": "多中心外部验证",
-    "description": "利用入ICU首日数据，模型在eICU和海南验证集的AUROC分别为0.837和0.848。尚需评估在线工具能否改善临床决策。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42810147/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.ijmedinf.2026.106737"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1016/j.ijmedinf.2026.106737"
-      }
-    ],
-    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
-    "dateKind": "PubMed题录日期",
-    "verifiedOn": "2026-12-29",
-    "site_catalog_id": "pubmed-42810147"
-  },
-  {
-    "id": "pubmed-42309977",
-    "title": "Risk stratification for in-hospital mortality in sepsis-associated acute kidney injury patients receiving continuous renal replacement therapy: an interpretable, externally validated machine learning study",
-    "doi": "10.1080/0886022x.2026.2677246",
-    "pmid": "42309977",
-    "ingested_date": "2026-12-29",
-    "journal": "Renal Failure",
-    "date": "2026-06-17",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42309977/",
-    "title_zh": "脓毒症相关急性肾损伤患者连续肾脏替代治疗期间的死亡风险分层",
-    "topic": "脓毒症",
-    "study_type": "回顾性队列",
-    "description": "尿量、肌酐和年龄是关键预测变量，外部队列中模型优于传统评分。与其他提升树模型差异不显著。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42309977/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1080/0886022x.2026.2677246"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1080/0886022x.2026.2677246"
-      }
-    ],
-    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
-    "dateKind": "出版商在线发表日期",
-    "verifiedOn": "2026-12-29",
-    "site_catalog_id": "pubmed-42309977"
-  },
-  {
-    "id": "pubmed-42348911",
-    "title": "When Wrong Answers Matter: Consequence-Weighted Evaluation of Large Language Models for ERCP Triage",
-    "doi": "10.1177/00031348261465389",
-    "pmid": "42348911",
-    "ingested_date": "2026-12-29",
-    "journal": "The American Surgeon",
-    "date": "2026-06-25",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42348911/",
-    "title_zh": "按错误后果评估大模型对ERCP患者的分诊",
-    "topic": "操作分诊",
-    "study_type": "模拟病例横断面研究",
-    "description": "100个合成病例中，按延误与安全后果加权能揭示模型低估处置需求的差异。模拟延误并非患者实测结局。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42348911/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1177/00031348261465389"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1177/00031348261465389"
-      }
-    ],
-    "verification_scope": "PubMed索引摘要与出版商元数据，未精读",
-    "dateKind": "出版商在线发表日期",
-    "verifiedOn": "2026-12-29",
-    "site_catalog_id": "pubmed-42348911"
-  },
-  {
-    "id": "bis-hand-arm-rct-2026",
-    "title": "BIS-Guided anesthesia and postoperative cognitive recovery in older adults undergoing hand or arm surgery: a randomized controlled trial",
-    "doi": "10.1186/s12871-026-04496-2",
-    "ingested_date": "2026-12-29",
-    "journal": "BMC Anesthesiology",
-    "date": "2026-12-23",
-    "source_url": "https://link.springer.com/article/10.1186/s12871-026-04496-2",
-    "title_zh": "BIS指导麻醉与老年手或上肢手术后认知恢复",
-    "topic": "精准麻醉",
-    "study_type": "随机对照试验",
-    "description": "48小时严格认知恢复率在BIS可见组和盲法组分别为40.7%和45.5%，未显示明确获益。样本不足，组间麻醉暴露和脑电抑制差异小；本试验未评价AI给药。",
-    "status": "期刊索引已核验·未精读",
-    "source_type": "麻醉AI科研简报",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "期刊原文",
-        "url": "https://link.springer.com/article/10.1186/s12871-026-04496-2"
-      }
-    ],
-    "verification_scope": "出版商索引的日期、结果及局限；未精读",
-    "dateKind": "期刊发表日期",
-    "site_catalog_id": "bis-hand-arm-rct-2026",
-    "selection_dates": [
-      "2026-12-29"
-    ],
-    "selection_source": "麻醉AI科研简报",
-    "brief_dates": [
-      "2026-12-29"
-    ],
-    "brief_date_sources": {
-      "2026-12-29": "麻醉AI科研简报"
-    },
-    "verifiedOn": "2026-12-29"
-  },
-  {
-    "id": "nejmai-trial-experience-2026",
-    "title": "AI and the Human Experience of Clinical Trials",
-    "doi": "10.1056/AIra2601054",
-    "ingested_date": "2026-12-29",
-    "journal": "NEJM AI",
-    "date": "2026-12-23",
-    "source_url": "https://www.nejm.org/doi/full/10.1056/AIra2601054",
-    "title_zh": "人工智能与临床试验中的人类体验",
-    "topic": "可迁移方法",
-    "study_type": "叙述性综述",
-    "description": "综述远程测量、临床叙述结构化及沟通辅助在试验中的作用。部分证据来自常规诊疗，不能推断已改善麻醉试验结局。",
-    "status": "期刊索引已核验·未精读",
-    "source_type": "麻醉AI科研简报",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "期刊原文",
-        "url": "https://www.nejm.org/doi/full/10.1056/AIra2601054"
-      }
-    ],
-    "verification_scope": "期刊摘要与Crossref题录，未精读",
-    "dateKind": "期刊发表日期",
-    "site_catalog_id": "nejmai-trial-experience-2026",
-    "selection_dates": [
-      "2026-12-29"
-    ],
-    "selection_source": "麻醉AI科研简报",
-    "brief_dates": [
-      "2026-12-29"
-    ],
-    "brief_date_sources": {
-      "2026-12-29": "麻醉AI科研简报"
-    },
-    "verifiedOn": "2026-12-29"
   }
 ]
