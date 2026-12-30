@@ -205,6 +205,21 @@
     "ingested_date": "2026-12-23"
   },
   {
+    "id": "pubmed-43251881",
+    "pmid": "43251881",
+    "doi": "10.1080/02713683.2026.2777131",
+    "title": "A Review of Ultrasound Biomicroscopy for Assessing Posterior Chamber Parameters and Implantable Collamer Lens Position.",
+    "title_zh": "",
+    "journal": "Current eye research",
+    "date": "2026-12-29",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251881/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-30"
+  },
+  {
     "id": "pubmed-43245328",
     "pmid": "43245328",
     "doi": "10.1109/TBME.2026.3768587",
@@ -293,6 +308,51 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43251462",
+    "pmid": "43251462",
+    "doi": "10.1177/00031348261519925",
+    "title": "Artificial Intelligence Guided Thematic Analysis of Medical Student Reflections While Taking Trauma Call.",
+    "title_zh": "",
+    "journal": "The American surgeon",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251462/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-30"
+  },
+  {
+    "id": "pubmed-43250671",
+    "pmid": "43250671",
+    "doi": "10.1111/hdi.70162",
+    "title": "Guideline-Based Nursing Pathway for Early Recognition and Closed-Loop Management of Heparin-Induced Thrombocytopenia During Hemodialysis: Report of Four Cases.",
+    "title_zh": "",
+    "journal": "Hemodialysis international. International Symposium on Home Hemodialysis",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250671/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-30"
+  },
+  {
+    "id": "pubmed-43252043",
+    "pmid": "43252043",
+    "doi": "10.1155/anrp/3458669",
+    "title": "Bibliometric Analysis of Artificial Intelligence and Machine Learning Applications in Pediatric Anesthesia: Evaluation of Research Trends, Collaborative Networks, and Clinical Outcomes.",
+    "title_zh": "",
+    "journal": "Anesthesiology research and practice",
+    "date": "2026-12-28",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43252043/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-30"
   },
   {
     "id": "pubmed-43243596",
@@ -422,6 +482,21 @@
     "ingested_date": "2026-12-28"
   },
   {
+    "id": "pubmed-43250393",
+    "pmid": "43250393",
+    "doi": "10.1016/j.ejrad.2026.113440",
+    "title": "A multimodal transformer integrating arterial- and capillary-phase DSA for predicting malignant cerebral edema after mechanical thrombectomy.",
+    "title_zh": "",
+    "journal": "European journal of radiology",
+    "date": "2026-12-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250393/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-30"
+  },
+  {
     "id": "pubmed-43241248",
     "pmid": "43241248",
     "doi": "10.3760/cma.j.cn112139-20260626-00282",
@@ -487,6 +562,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "pubmed-43250500",
+    "pmid": "43250500",
+    "doi": "10.1016/j.media.2026.104439",
+    "title": "Temporal diffusion bridge model for vessel extraction using physics-informed synthetic data.",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-12-25",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250500/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-30"
   },
   {
     "id": "pubmed-43239893",
@@ -1042,6 +1132,58 @@
     "verifiedOn": "2026-12-29"
   },
   {
+    "id": "nejmai-peer-review-2026",
+    "title": "A New Standard for AI-Augmented Peer Review at NEJM AI",
+    "doi": "10.1056/AIe2601578",
+    "ingested_date": "2026-12-30",
+    "journal": "NEJM AI",
+    "date": "2026-12-23",
+    "source_url": "https://www.nejm.org/doi/full/10.1056/AIe2601578",
+    "title_zh": "NEJM AI公布人工智能辅助同行评审新标准",
+    "topic": "可迁移方法",
+    "study_type": "期刊政策社论",
+    "description": "期刊对原创研究要求至少一份外部人工评审和一份由经办编辑制作的AI辅助评审。这是期刊政策，不是评审准确性或临床效果研究。",
+    "status": "摘要已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.nejm.org/doi/full/10.1056/AIe2601578"
+      }
+    ],
+    "verification_scope": "期刊官网题录及摘要，未精读",
+    "dateKind": "期刊在线发表日期",
+    "site_catalog_id": "nejmai-peer-review-2026",
+    "verifiedOn": "2026-12-30",
+    "brief_dates": [
+      "2026-12-30"
+    ],
+    "brief_date_sources": {
+      "2026-12-30": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-30"
+    ],
+    "selection_source": "麻醉AI科研简报"
+  },
+  {
+    "id": "pubmed-43252739",
+    "pmid": "43252739",
+    "doi": "10.31083/BJHM58345",
+    "title": "Validation, Comparability, and Vigilance: A Staged Framework for Clinical AI Evidence and Evaluation.",
+    "title_zh": "",
+    "journal": "British journal of hospital medicine (London, England : 2005)",
+    "date": "2026-12-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43252739/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-30"
+  },
+  {
     "id": "pubmed-43223750",
     "pmid": "43223750",
     "doi": "10.1016/j.bja.2026.10.034",
@@ -1388,6 +1530,43 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-29"
+  },
+  {
+    "id": "npj-medai-7ps-2026",
+    "title": "A framework for building a sustainable ecosystem for medical AI implementation in healthcare institutes",
+    "doi": "10.1038/s41746-026-03733-9",
+    "ingested_date": "2026-12-30",
+    "journal": "npj Digital Medicine",
+    "date": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41746-026-03733-9",
+    "title_zh": "医疗机构如何持续实施医疗AI：7Ps框架",
+    "topic": "可迁移方法",
+    "study_type": "实施框架",
+    "description": "作者把人员、产品、平台、流程、支付、伙伴关系与政策纳入从设计到上线监测的五阶段决策。可用于规划围术期AI部署，框架本身不能证明实施效果。",
+    "status": "摘要已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.nature.com/articles/s41746-026-03733-9"
+      }
+    ],
+    "verification_scope": "期刊官网题录及摘要，未精读",
+    "dateKind": "期刊在线发表日期",
+    "site_catalog_id": "npj-medai-7ps-2026",
+    "verifiedOn": "2026-12-30",
+    "brief_dates": [
+      "2026-12-30"
+    ],
+    "brief_date_sources": {
+      "2026-12-30": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-30"
+    ],
+    "selection_source": "麻醉AI科研简报"
   },
   {
     "id": "pubmed-43216976",
@@ -2074,6 +2253,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-25"
+  },
+  {
+    "id": "pubmed-43252745",
+    "pmid": "43252745",
+    "doi": "10.31083/BJHM58015",
+    "title": "Quantifying the Carbon Burden of Intensive Care and the Case for Behavioural Change: A Narrative Review.",
+    "title_zh": "",
+    "journal": "British journal of hospital medicine (London, England : 2005)",
+    "date": "2026-12-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43252745/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2026-12-30"
   },
   {
     "id": "pubmed-43203202",
@@ -5155,6 +5349,42 @@
     "dateKind": "出版商在线发表日期",
     "verifiedOn": "2026-12-28",
     "site_catalog_id": "pubmed-43155410"
+  },
+  {
+    "id": "pubmed-43159387",
+    "title": "Changes in the Aperiodic Electroencephalogram Spectral Exponent Between Responsive and Unresponsive States During Remimazolam Induction: A Prospective Study",
+    "doi": "10.1213/ane.0000000000008470",
+    "ingested_date": "2026-12-30",
+    "journal": "Anesthesia & Analgesia",
+    "date": "2026-12-08",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159387/",
+    "pmid": "43159387",
+    "title_zh": "瑞马唑仑诱导时反应消失与脑电非周期谱指数变化",
+    "topic": "精准麻醉",
+    "study_type": "单中心前瞻性观察",
+    "description": "23名女性受试者从有反应转为无反应时，非周期指数中位数从1.39升至5.07。样本小，不能据此设定实时给药阈值。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159387/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1213/ane.0000000000008470"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1213/ane.0000000000008470"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-43159387",
+    "verifiedOn": "2026-12-30"
   },
   {
     "id": "pubmed-43147239",
@@ -13666,6 +13896,42 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-11-21"
+  },
+  {
+    "id": "pubmed-42968671",
+    "title": "Beyond completeness: The case for safety-focused evaluation of large language models in peri-operative antithrombotic management",
+    "doi": "10.1097/eja.0000000000002477",
+    "ingested_date": "2026-12-30",
+    "journal": "European Journal of Anaesthesiology",
+    "date": "2026-11-04",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42968671/",
+    "pmid": "42968671",
+    "title_zh": "围术期抗栓管理中的大模型评价：从完整性到安全性",
+    "topic": "用药安全",
+    "study_type": "方法学题录",
+    "description": "文章关注围术期抗栓管理中大模型回答的安全性评价。未取得摘要，不推断模型性能。",
+    "status": "题录待复核",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42968671/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1097/eja.0000000000002477"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1097/eja.0000000000002477"
+      }
+    ],
+    "verification_scope": "PubMed与出版商元数据，仅核题录，内容待复核",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-42968671",
+    "verifiedOn": "2026-12-30"
   },
   {
     "id": "pubmed-42967647",
@@ -24957,6 +25223,42 @@
     "ingested_date": "2026-12-03"
   },
   {
+    "id": "pubmed-42761253",
+    "title": "Mortality risk ranking after medical emergency team review: External validation and redevelopment of predictive models",
+    "doi": "10.1016/j.ccrj.2026.100217",
+    "ingested_date": "2026-12-30",
+    "journal": "Critical Care and Resuscitation",
+    "date": "2026-09-11",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42761253/",
+    "pmid": "42761253",
+    "title_zh": "快速反应团队评估后的死亡风险排序",
+    "topic": "病情恶化",
+    "study_type": "多中心队列",
+    "description": "澳大利亚四家医院1937例普通病房患者中，COMFORTER风险排序优于REMAIN和NEWS。各医院绝对死亡风险估计仍不一致。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42761253/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.ccrj.2026.100217"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.ccrj.2026.100217"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "PubMed题录日期",
+    "site_catalog_id": "pubmed-42761253",
+    "verifiedOn": "2026-12-30"
+  },
+  {
     "id": "pubmed-43114228",
     "pmid": "43114228",
     "doi": "10.1186/s12885-026-16964-6",
@@ -27575,6 +27877,42 @@
     "ingested_date": "2026-11-20"
   },
   {
+    "id": "pubmed-42958184",
+    "title": "Development and internal validation of a perioperative nomogram for predicting moderate-to-severe acute postoperative pain after hepatectomy for hepatocellular carcinoma",
+    "doi": "10.1186/s12893-026-04075-9",
+    "ingested_date": "2026-12-30",
+    "journal": "BMC Surgery",
+    "date": "2026-08-03",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42958184/",
+    "pmid": "42958184",
+    "title_zh": "肝癌切除术后中重度急性疼痛的围术期预测",
+    "topic": "术后疼痛",
+    "study_type": "回顾队列",
+    "description": "301例训练、129例留出验证，术前和术中变量共同用于术后疼痛分层。完整变量到手术结束才可用，不能当作术前模型。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42958184/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1186/s12893-026-04075-9"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1186/s12893-026-04075-9"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-42958184",
+    "verifiedOn": "2026-12-30"
+  },
+  {
     "id": "pubmed-42541389",
     "title": "Physician-Supervised ChatGPT-Assisted Versus Physician-Led Informed Consent for Reducing Preoperative Anxiety: A Randomized Controlled Trial.",
     "pmid": "42541389",
@@ -29133,6 +29471,42 @@
     ]
   },
   {
+    "id": "pubmed-42243301",
+    "title": "Predicting depth of anaesthesia from single-channel EEG using a deep TCN-BiLSTM-attention model with EWMA",
+    "doi": "10.1038/s41598-026-54608-8",
+    "ingested_date": "2026-12-30",
+    "journal": "Scientific Reports",
+    "date": "2026-06-04",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42243301/",
+    "pmid": "42243301",
+    "title_zh": "单通道脑电预测麻醉深度：时序网络与指数加权平滑",
+    "topic": "精准麻醉",
+    "study_type": "公开数据二次分析",
+    "description": "随机片段切分时预测BIS的MAE为4.499，按受试者分组验证时最佳平滑模型MAE为6.03。跨患者泛化较弱；拟合BIS不等于测量意识。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42243301/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s41598-026-54608-8"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1038/s41598-026-54608-8"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-42243301",
+    "verifiedOn": "2026-12-30"
+  },
+  {
     "id": "legacy-18",
     "title": "Prospective validation and real-time implementation of an automated machine learning postoperative mortality prediction model",
     "title_zh": "术后死亡风险模型：从回顾性验证走到实时实施",
@@ -30071,6 +30445,51 @@
     "needs_review": true
   },
   {
+    "id": "paper_36d17b0ee38f",
+    "title": "Contextualizing AI Evaluation in Anesthesiology: Interpreting Predictive Modeling and Reinforcement Learning Metrics Across Clinical Use Cases—An Expert Statement From the Society of Technology in Anesthesia",
+    "title_zh": "麻醉AI评价：如何按临床场景解读预测和强化学习指标",
+    "journal": "Anesthesia & Analgesia",
+    "date": "2026-03-12",
+    "doi": "10.1213/ANE.0000000000007992",
+    "topic": "强化学习与数字孪生",
+    "categories": [
+      "强化学习与数字孪生"
+    ],
+    "study_type": "专家声明",
+    "description": "专家声明：分临床场景解释预测与RL评价指标，关联数字孪生论文指标设计。",
+    "source_url": "https://doi.org/10.1213/ANE.0000000000007992",
+    "lookup_url": "https://doi.org/10.1213/ANE.0000000000007992",
+    "link_kind": "original",
+    "status": "历史简报归档·待人工复核",
+    "origin": "历史简报归档",
+    "archive": true,
+    "archive_id": "paper_36d17b0ee38f",
+    "archive_review_required": true,
+    "brief_dates": [],
+    "pmid": "41824893",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41824893/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1213/ane.0000000000007992"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1213/ane.0000000000007992"
+      }
+    ],
+    "verification_scope": "PubMed与出版商元数据，仅核题录，内容待复核",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "paper_36d17b0ee38f",
+    "verifiedOn": "2026-12-30"
+  },
+  {
     "id": "pubmed-42932480",
     "pmid": "42932480",
     "doi": "10.1056/AIoa2500833",
@@ -30672,6 +31091,42 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-41427628",
+    "title": "Range Restriction Bias in Bispectral Index-Propofol Data: Implications for Detecting Interindividual Variability",
+    "doi": "10.1097/aln.0000000000005848",
+    "ingested_date": "2026-12-30",
+    "journal": "Anesthesiology",
+    "date": "2025-12-22",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41427628/",
+    "pmid": "41427628",
+    "title_zh": "BIS与丙泊酚数据的范围限制偏倚及其对个体差异检测的影响",
+    "topic": "精准麻醉",
+    "study_type": "方法学题录",
+    "description": "文章讨论数据取值范围受限对识别个体间变异的影响。未取得摘要，不推断偏倚方向或大小。",
+    "status": "题录待复核",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41427628/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1097/aln.0000000000005848"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1097/aln.0000000000005848"
+      }
+    ],
+    "verification_scope": "PubMed与出版商元数据，仅核题录，内容待复核",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-41427628",
+    "verifiedOn": "2026-12-30"
+  },
+  {
     "id": "pubmed-41419723",
     "title": "Development and validation of machine learning tools for predicting postoperative complications in acute calculous cholecystitis.",
     "doi": "10.1007/s13304-025-02476-8",
@@ -31207,6 +31662,42 @@
     "site_catalog_id": "pubmed-36889025"
   },
   {
+    "id": "pubmed-34998516",
+    "title": "Continuous action deep reinforcement learning for propofol dosing during general anesthesia",
+    "doi": "10.1016/j.artmed.2021.102227",
+    "ingested_date": "2026-12-30",
+    "journal": "Artificial Intelligence in Medicine",
+    "date": "2021-12-02",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34998516/",
+    "pmid": "34998516",
+    "title_zh": "连续动作深度强化学习调节全麻丙泊酚输注",
+    "topic": "精准麻醉",
+    "study_type": "仿真与病例回放",
+    "description": "研究比较三种奖励函数，在仿真中强化学习策略的控制误差低于PID。仅用9例全麻记录回顾测试，不能证明临床闭环安全。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34998516/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.artmed.2021.102227"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.artmed.2021.102227"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "PubMed题录日期",
+    "site_catalog_id": "pubmed-34998516",
+    "verifiedOn": "2026-12-30"
+  },
+  {
     "id": "paper_d20bc100ab8a",
     "title": "Review of open foundation models and datasets for ECG and PPG waveforms",
     "title_zh": "",
@@ -31407,51 +31898,6 @@
     ]
   },
   {
-    "id": "paper_36d17b0ee38f",
-    "title": "Contextualizing AI Evaluation in Anesthesiology: Interpreting Predictive Modeling and Reinforcement Learning Metrics Across Clinical Use Cases—An Expert Statement From the Society of Technology in Anesthesia",
-    "title_zh": "麻醉AI评价：如何按临床场景解读预测和强化学习指标",
-    "journal": "Anesthesia & Analgesia",
-    "date": "2026-03-12",
-    "doi": "10.1213/ANE.0000000000007992",
-    "topic": "强化学习与数字孪生",
-    "categories": [
-      "强化学习与数字孪生"
-    ],
-    "study_type": "专家声明",
-    "description": "专家声明：分临床场景解释预测与RL评价指标，关联数字孪生论文指标设计。",
-    "source_url": "https://doi.org/10.1213/ANE.0000000000007992",
-    "lookup_url": "https://doi.org/10.1213/ANE.0000000000007992",
-    "link_kind": "original",
-    "status": "题录待复核",
-    "origin": "历史简报归档",
-    "archive": true,
-    "archive_id": "paper_36d17b0ee38f",
-    "archive_review_required": true,
-    "brief_dates": [],
-    "pmid": "41824893",
-    "source_type": "独立检索",
-    "needs_review": true,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41824893/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1213/ane.0000000000007992"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1213/ane.0000000000007992"
-      }
-    ],
-    "verification_scope": "PubMed与出版商元数据，仅核题录，内容待复核",
-    "dateKind": "出版商在线发表日期",
-    "site_catalog_id": "paper_36d17b0ee38f",
-    "verifiedOn": "2026-12-30"
-  },
-  {
     "id": "paper_875870c0bf29",
     "title": "Artificial intelligence in anaesthesiology: why don't we have it in our hands after a decade of innovation? A systematic review and perspective",
     "title_zh": "",
@@ -31538,331 +31984,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-43159387",
-    "title": "Changes in the Aperiodic Electroencephalogram Spectral Exponent Between Responsive and Unresponsive States During Remimazolam Induction: A Prospective Study",
-    "doi": "10.1213/ane.0000000000008470",
-    "ingested_date": "2026-12-30",
-    "journal": "Anesthesia & Analgesia",
-    "date": "2026-12-08",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159387/",
-    "pmid": "43159387",
-    "title_zh": "瑞马唑仑诱导时反应消失与脑电非周期谱指数变化",
-    "topic": "精准麻醉",
-    "study_type": "单中心前瞻性观察",
-    "description": "23名女性受试者从有反应转为无反应时，非周期指数中位数从1.39升至5.07。样本小，不能据此设定实时给药阈值。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43159387/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1213/ane.0000000000008470"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1213/ane.0000000000008470"
-      }
-    ],
-    "verification_scope": "PubMed摘要与出版商元数据，未精读",
-    "dateKind": "出版商在线发表日期",
-    "site_catalog_id": "pubmed-43159387",
-    "verifiedOn": "2026-12-30"
-  },
-  {
-    "id": "pubmed-42243301",
-    "title": "Predicting depth of anaesthesia from single-channel EEG using a deep TCN-BiLSTM-attention model with EWMA",
-    "doi": "10.1038/s41598-026-54608-8",
-    "ingested_date": "2026-12-30",
-    "journal": "Scientific Reports",
-    "date": "2026-06-04",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42243301/",
-    "pmid": "42243301",
-    "title_zh": "单通道脑电预测麻醉深度：时序网络与指数加权平滑",
-    "topic": "精准麻醉",
-    "study_type": "公开数据二次分析",
-    "description": "随机片段切分时预测BIS的MAE为4.499，按受试者分组验证时最佳平滑模型MAE为6.03。跨患者泛化较弱；拟合BIS不等于测量意识。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42243301/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1038/s41598-026-54608-8"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1038/s41598-026-54608-8"
-      }
-    ],
-    "verification_scope": "PubMed摘要与出版商元数据，未精读",
-    "dateKind": "出版商在线发表日期",
-    "site_catalog_id": "pubmed-42243301",
-    "verifiedOn": "2026-12-30"
-  },
-  {
-    "id": "pubmed-34998516",
-    "title": "Continuous action deep reinforcement learning for propofol dosing during general anesthesia",
-    "doi": "10.1016/j.artmed.2021.102227",
-    "ingested_date": "2026-12-30",
-    "journal": "Artificial Intelligence in Medicine",
-    "date": "2021-12-02",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34998516/",
-    "pmid": "34998516",
-    "title_zh": "连续动作深度强化学习调节全麻丙泊酚输注",
-    "topic": "精准麻醉",
-    "study_type": "仿真与病例回放",
-    "description": "研究比较三种奖励函数，在仿真中强化学习策略的控制误差低于PID。仅用9例全麻记录回顾测试，不能证明临床闭环安全。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/34998516/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.artmed.2021.102227"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1016/j.artmed.2021.102227"
-      }
-    ],
-    "verification_scope": "PubMed摘要与出版商元数据，未精读",
-    "dateKind": "PubMed题录日期",
-    "site_catalog_id": "pubmed-34998516",
-    "verifiedOn": "2026-12-30"
-  },
-  {
-    "id": "pubmed-41427628",
-    "title": "Range Restriction Bias in Bispectral Index-Propofol Data: Implications for Detecting Interindividual Variability",
-    "doi": "10.1097/aln.0000000000005848",
-    "ingested_date": "2026-12-30",
-    "journal": "Anesthesiology",
-    "date": "2025-12-22",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41427628/",
-    "pmid": "41427628",
-    "title_zh": "BIS与丙泊酚数据的范围限制偏倚及其对个体差异检测的影响",
-    "topic": "精准麻醉",
-    "study_type": "方法学题录",
-    "description": "文章讨论数据取值范围受限对识别个体间变异的影响。未取得摘要，不推断偏倚方向或大小。",
-    "status": "题录待复核",
-    "source_type": "独立检索",
-    "needs_review": true,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41427628/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1097/aln.0000000000005848"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1097/aln.0000000000005848"
-      }
-    ],
-    "verification_scope": "PubMed与出版商元数据，仅核题录，内容待复核",
-    "dateKind": "出版商在线发表日期",
-    "site_catalog_id": "pubmed-41427628",
-    "verifiedOn": "2026-12-30"
-  },
-  {
-    "id": "pubmed-42968671",
-    "title": "Beyond completeness: The case for safety-focused evaluation of large language models in peri-operative antithrombotic management",
-    "doi": "10.1097/eja.0000000000002477",
-    "ingested_date": "2026-12-30",
-    "journal": "European Journal of Anaesthesiology",
-    "date": "2026-11-04",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42968671/",
-    "pmid": "42968671",
-    "title_zh": "围术期抗栓管理中的大模型评价：从完整性到安全性",
-    "topic": "用药安全",
-    "study_type": "方法学题录",
-    "description": "文章关注围术期抗栓管理中大模型回答的安全性评价。未取得摘要，不推断模型性能。",
-    "status": "题录待复核",
-    "source_type": "独立检索",
-    "needs_review": true,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42968671/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1097/eja.0000000000002477"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1097/eja.0000000000002477"
-      }
-    ],
-    "verification_scope": "PubMed与出版商元数据，仅核题录，内容待复核",
-    "dateKind": "出版商在线发表日期",
-    "site_catalog_id": "pubmed-42968671",
-    "verifiedOn": "2026-12-30"
-  },
-  {
-    "id": "pubmed-42958184",
-    "title": "Development and internal validation of a perioperative nomogram for predicting moderate-to-severe acute postoperative pain after hepatectomy for hepatocellular carcinoma",
-    "doi": "10.1186/s12893-026-04075-9",
-    "ingested_date": "2026-12-30",
-    "journal": "BMC Surgery",
-    "date": "2026-08-03",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42958184/",
-    "pmid": "42958184",
-    "title_zh": "肝癌切除术后中重度急性疼痛的围术期预测",
-    "topic": "术后疼痛",
-    "study_type": "回顾队列",
-    "description": "301例训练、129例留出验证，术前和术中变量共同用于术后疼痛分层。完整变量到手术结束才可用，不能当作术前模型。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42958184/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1186/s12893-026-04075-9"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1186/s12893-026-04075-9"
-      }
-    ],
-    "verification_scope": "PubMed摘要与出版商元数据，未精读",
-    "dateKind": "出版商在线发表日期",
-    "site_catalog_id": "pubmed-42958184",
-    "verifiedOn": "2026-12-30"
-  },
-  {
-    "id": "pubmed-42761253",
-    "title": "Mortality risk ranking after medical emergency team review: External validation and redevelopment of predictive models",
-    "doi": "10.1016/j.ccrj.2026.100217",
-    "ingested_date": "2026-12-30",
-    "journal": "Critical Care and Resuscitation",
-    "date": "2026-09-11",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42761253/",
-    "pmid": "42761253",
-    "title_zh": "快速反应团队评估后的死亡风险排序",
-    "topic": "病情恶化",
-    "study_type": "多中心队列",
-    "description": "澳大利亚四家医院1937例普通病房患者中，COMFORTER风险排序优于REMAIN和NEWS。各医院绝对死亡风险估计仍不一致。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42761253/"
-      },
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1016/j.ccrj.2026.100217"
-      },
-      {
-        "label": "出版商元数据",
-        "url": "https://api.crossref.org/works/10.1016/j.ccrj.2026.100217"
-      }
-    ],
-    "verification_scope": "PubMed摘要与出版商元数据，未精读",
-    "dateKind": "PubMed题录日期",
-    "site_catalog_id": "pubmed-42761253",
-    "verifiedOn": "2026-12-30"
-  },
-  {
-    "id": "npj-medai-7ps-2026",
-    "title": "A framework for building a sustainable ecosystem for medical AI implementation in healthcare institutes",
-    "doi": "10.1038/s41746-026-03733-9",
-    "ingested_date": "2026-12-30",
-    "journal": "npj Digital Medicine",
-    "date": "2026-12-22",
-    "source_url": "https://www.nature.com/articles/s41746-026-03733-9",
-    "title_zh": "医疗机构如何持续实施医疗AI：7Ps框架",
-    "topic": "可迁移方法",
-    "study_type": "实施框架",
-    "description": "作者把人员、产品、平台、流程、支付、伙伴关系与政策纳入从设计到上线监测的五阶段决策。可用于规划围术期AI部署，框架本身不能证明实施效果。",
-    "status": "摘要已核验·未精读",
-    "source_type": "麻醉AI科研简报",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "期刊原文",
-        "url": "https://www.nature.com/articles/s41746-026-03733-9"
-      }
-    ],
-    "verification_scope": "期刊官网题录及摘要，未精读",
-    "dateKind": "期刊在线发表日期",
-    "site_catalog_id": "npj-medai-7ps-2026",
-    "verifiedOn": "2026-12-30",
-    "brief_dates": [
-      "2026-12-30"
-    ],
-    "brief_date_sources": {
-      "2026-12-30": "麻醉AI科研简报"
-    },
-    "selection_dates": [
-      "2026-12-30"
-    ],
-    "selection_source": "麻醉AI科研简报"
-  },
-  {
-    "id": "nejmai-peer-review-2026",
-    "title": "A New Standard for AI-Augmented Peer Review at NEJM AI",
-    "doi": "10.1056/AIe2601578",
-    "ingested_date": "2026-12-30",
-    "journal": "NEJM AI",
-    "date": "2026-12-23",
-    "source_url": "https://www.nejm.org/doi/full/10.1056/AIe2601578",
-    "title_zh": "NEJM AI公布人工智能辅助同行评审新标准",
-    "topic": "可迁移方法",
-    "study_type": "期刊政策社论",
-    "description": "期刊对原创研究要求至少一份外部人工评审和一份由经办编辑制作的AI辅助评审。这是期刊政策，不是评审准确性或临床效果研究。",
-    "status": "摘要已核验·未精读",
-    "source_type": "麻醉AI科研简报",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "期刊原文",
-        "url": "https://www.nejm.org/doi/full/10.1056/AIe2601578"
-      }
-    ],
-    "verification_scope": "期刊官网题录及摘要，未精读",
-    "dateKind": "期刊在线发表日期",
-    "site_catalog_id": "nejmai-peer-review-2026",
-    "verifiedOn": "2026-12-30",
-    "brief_dates": [
-      "2026-12-30"
-    ],
-    "brief_date_sources": {
-      "2026-12-30": "麻醉AI科研简报"
-    },
-    "selection_dates": [
-      "2026-12-30"
-    ],
-    "selection_source": "麻醉AI科研简报"
   }
 ]
