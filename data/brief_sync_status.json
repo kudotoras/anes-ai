@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2026-12-30",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "本期3篇中，神经网络综述已于12月22日精选、25日提及，本次仅记引用。新增精选2篇（实施框架和社论），不足3篇。",
   "selected_paper_ids": [
     "npj-medai-7ps-2026",
@@ -62,14 +62,17 @@
     "revision": "9bd7032a-64fc-4af2-bb4d-b607a80f2a43"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "5abea5c72480ed9b763806e97c1dd1f821c8ea3f",
+    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "主站1603篇、60项机会，交接及历史索引回读通过，原站两个入口指向主站。"
   },
   "brief_catchup": {
-    "window_start": "2026-12-23",
-    "window_end": "2026-12-29",
+    "window_start": "2026-12-24",
+    "window_end": "2026-12-30",
     "status": "success",
     "scope": "7期交接条目与日期双端匹配"
   },
@@ -83,7 +86,8 @@
     "github_added": 9,
     "github_updated": 5,
     "opportunities_added": 2,
-    "opportunities_updated": 20
+    "opportunities_updated": 20,
+    "auto_pubmed_added": 8
   },
   "previous_syncs": [
     {
