@@ -224,15 +224,33 @@
     "pmid": "43253225",
     "doi": "10.2196/107425",
     "title": "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning.",
-    "title_zh": "",
+    "title_zh": "机械通气患者连续胸片预测氧合分级变化",
     "journal": "JMIR medical informatics",
     "date": "2026-12-29",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "机械通气",
+    "study_type": "影像组学研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43253225/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-30"
+    "ingested_date": "2026-12-30",
+    "description": "联合两次胸片及其变化特征，模型对跨两级氧合变化方向的判别AUC为0.768。应用于仅变化一级的样本时AUC降至0.700，尚需外部验证。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://medinform.jmir.org/2026/1/e107425"
+      },
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43253225/"
+      }
+    ],
+    "verification_scope": "期刊题录及结果段，未精读",
+    "dateKind": "期刊在线发表日期",
+    "site_catalog_id": "pubmed-43253225",
+    "verifiedOn": "2026-12-31"
   },
   {
     "id": "pubmed-43253581",
@@ -254,15 +272,33 @@
     "pmid": "43253216",
     "doi": "10.2196/110785",
     "title": "Digital Twin Technology in Postoperative Patient Monitoring, Applications, Nursing Implications, and Research Gaps: Scoping Review.",
-    "title_zh": "",
+    "title_zh": "术后监护中的数字孪生：应用、护理及证据空白",
     "journal": "JMIR nursing",
     "date": "2026-12-29",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "术后监护",
+    "study_type": "范围综述",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43253216/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-30"
+    "ingested_date": "2026-12-30",
+    "description": "11项纳入来源中，没有一项实现术后实时双向数字孪生，7项为静态或周期更新的数字模型。单人筛选，不能据此推断临床干预获益。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊原文",
+        "url": "https://nursing.jmir.org/2026/1/e110785"
+      },
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43253216/"
+      }
+    ],
+    "verification_scope": "期刊题录和出版商PDF摘要，未精读",
+    "dateKind": "期刊在线发表日期",
+    "site_catalog_id": "pubmed-43253216",
+    "verifiedOn": "2026-12-31"
   },
   {
     "id": "pubmed-43245328",
@@ -13353,15 +13389,38 @@
     "pmid": "42986174",
     "doi": "10.1080/14737159.2026.2760899",
     "title": "Creation and verification of an interpretable machine learning model for forecasting in-hospital results in Cardiorenal syndrome patients in critical condition.",
-    "title_zh": "",
+    "title_zh": "心肾综合征重症患者院内死亡风险预测",
     "journal": "Expert review of molecular diagnostics",
-    "date": "2026-11-05",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "date": "2026-11-11",
+    "topic": "死亡风险",
+    "study_type": "双数据库研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/42986174/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-11-06"
+    "ingested_date": "2026-11-06",
+    "description": "模型使用入ICU首日信息，内部验证AUC为0.810，外部验证为0.704。外部区分度下降，且仅适用于至少在ICU停留24小时的研究人群。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42986174/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/14737159.2026.2760899"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1080/14737159.2026.2760899"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-42986174",
+    "previous_index_date": "2026-11-05",
+    "verifiedOn": "2026-12-31"
   },
   {
     "id": "pubmed-42986467",
@@ -32029,5 +32088,221 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-41790820",
+    "title": "Inferring preoperative cognitive function from intraoperative electroencephalography in elderly patients using machine learning",
+    "doi": "10.1109/tbme.2026.3671187",
+    "ingested_date": "2026-12-31",
+    "journal": "IEEE Transactions on Biomedical Engineering",
+    "date": "2026-03-06",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41790820/",
+    "pmid": "41790820",
+    "title_zh": "用术中脑电推测术前认知功能",
+    "topic": "精准麻醉",
+    "study_type": "回顾性机器学习研究",
+    "description": "在306名心脏手术患者中训练，在92名非心脏手术患者中外测；外测预测值与MoCA的秩相关仅0.14。外测相关性未达统计学显著，不能替代术前认知测评。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41790820/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/tbme.2026.3671187"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1109/tbme.2026.3671187"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "PubMed题录日期",
+    "site_catalog_id": "pubmed-41790820",
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "pubmed-42258106",
+    "title": "Deep learning based depth of anaesthesia monitoring using EEG: a 4-layer CNN model with PSD and BSR correlation features",
+    "doi": "10.1007/s13246-026-01753-z",
+    "ingested_date": "2026-12-31",
+    "journal": "Physical and Engineering Sciences in Medicine",
+    "date": "2026-06-08",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42258106/",
+    "pmid": "42258106",
+    "title_zh": "利用四层卷积网络和脑电监测麻醉深度",
+    "topic": "精准麻醉",
+    "study_type": "脑电分类研究",
+    "description": "研究将脑电转换成时频图，模型较易识别深麻醉和清醒两种稳定状态。过渡期频谱重叠影响灵敏度。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42258106/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s13246-026-01753-z"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1007/s13246-026-01753-z"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-42258106",
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "pubmed-41910643",
+    "title": "Automated hemodynamic management system for the prevention of hypotension and cardiac output reduction during general anesthesia: preclinical experimental validation",
+    "doi": "10.1007/s00540-026-03720-0",
+    "ingested_date": "2026-12-31",
+    "journal": "Journal of Anesthesia",
+    "date": "2026-03-30",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41910643/",
+    "pmid": "41910643",
+    "title_zh": "预防低血压和心输出量下降的自动血流动力学管理系统",
+    "topic": "精准麻醉",
+    "study_type": "动物实验",
+    "description": "麻醉犬实验中，系统调节去甲肾上腺素及输液，相较于停用系统缩短低血压时间。不能从动物实验推断患者获益。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41910643/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1007/s00540-026-03720-0"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1007/s00540-026-03720-0"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-41910643",
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "pubmed-42045572",
+    "title": "Plasma concentration of dexmedetomidine combined with fixed remifentanil for nociceptive and hemodynamic control during skull pin fixation",
+    "doi": "10.1038/s41598-026-50692-y",
+    "ingested_date": "2026-12-31",
+    "journal": "Scientific Reports",
+    "date": "2026-04-27",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42045572/",
+    "pmid": "42045572",
+    "title_zh": "固定瑞芬太尼效应室浓度下右美托咪定对置入头钉反应的影响",
+    "topic": "精准麻醉",
+    "study_type": "前瞻性浓度探索",
+    "description": "24例神经外科患者中，研究以镇痛伤害感受指数和循环指标联合评估剂量反应。小样本且刺激场景固定，可作建模参考，未验证AI给药。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42045572/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1038/s41598-026-50692-y"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1038/s41598-026-50692-y"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-42045572",
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "pubmed-42802088",
+    "title": "Machine learning-based nomogram for acute kidney injury after liver transplantation",
+    "doi": "10.1080/0886022x.2026.2698148",
+    "ingested_date": "2026-12-31",
+    "journal": "Renal Failure",
+    "date": "2026-09-27",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42802088/",
+    "pmid": "42802088",
+    "title_zh": "利用围术期变量预测肝移植后急性肾损伤",
+    "topic": "急性肾损伤",
+    "study_type": "回顾性队列",
+    "description": "127例患者的术后早期模型中，估算肾小球滤过率是主要预测因子。依赖术后首次血检，仍需外部验证。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42802088/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/0886022x.2026.2698148"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1080/0886022x.2026.2698148"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "出版商在线发表日期",
+    "site_catalog_id": "pubmed-42802088",
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "pubmed-42414171",
+    "title": "Machine learning-based prediction of adverse events following colorectal resection to guide optimal surgeon-hospital selection",
+    "doi": "10.1016/j.amjsurg.2026.117106",
+    "ingested_date": "2026-12-31",
+    "journal": "The American Journal of Surgery",
+    "date": "2026-06-17",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42414171/",
+    "pmid": "42414171",
+    "title_zh": "结直肠手术并发症预测与转诊模拟",
+    "topic": "术后并发症",
+    "study_type": "回顾性建模和模拟",
+    "description": "研究根据4689例手术的患者与医疗服务特征预测并发症，模拟不同术者及医院组合。模拟风险下降不能当作实际转诊效果。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42414171/"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.amjsurg.2026.117106"
+      },
+      {
+        "label": "出版商元数据",
+        "url": "https://api.crossref.org/works/10.1016/j.amjsurg.2026.117106"
+      }
+    ],
+    "verification_scope": "PubMed摘要与出版商元数据，未精读",
+    "dateKind": "PubMed题录日期",
+    "site_catalog_id": "pubmed-42414171",
+    "verifiedOn": "2026-12-31"
   }
 ]

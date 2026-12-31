@@ -61,7 +61,7 @@
         "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
     "needs_review": false,
     "category": "conference",
@@ -444,7 +444,7 @@
         "url": "https://miccai.org/2026/12/01/miccai-2027-abstract-deadline/"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
     "needs_review": false,
     "category": "conference",
@@ -1200,7 +1200,7 @@
     "closure_note": "按原有2026-10-30截止日期归档；未取得延期证据，保留原规则与核验范围。"
   },
   {
-    "region": "美国华盛顿",
+    "region": "线上评测；主会在美国巴尔的摩",
     "organizer": "IEEE ICHI 2027",
     "topics": [
       "医疗信息学",
@@ -1210,11 +1210,15 @@
       {
         "label": "Health Data Challenge 官方时间表",
         "url": "https://trialscreen-challenge.org/"
+      },
+      {
+        "label": "ICHI主会官网",
+        "url": "https://ichi2027.github.io/ICHI2027/"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "deadline_timezone": "AoE",
-    "verificationNote": "配套挑战赛页面暂定时间，主会规则待核。",
+    "verificationNote": "主会确认报名已于12月18日截止，已报名队伍1月8日交系统。挑战赛页列出的华盛顿及会期与主会冲突，以主会公告为准。",
     "id": "ichi-2027-trialscreen",
     "title": "IEEE ICHI 2027 · 患者与临床试验匹配挑战赛",
     "date": "2026-10-28",
@@ -1510,7 +1514,7 @@
         "url": "https://www.holdings.cas.cn/tzgg2015/202609/t20260916_8283567.html"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "2026-11-02 北京科委公告起点赛全年征集，独立于已截止企业领域赛。 北京市科委公告明确起点赛全年常态征集，无统一截止。",
     "site_catalog_id": "competition-zgc-qidian-2026",
     "brief_dates": [
@@ -1845,7 +1849,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -2011,7 +2015,7 @@
         "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "site_catalog_id": "sca2027-late-breaking",
     "category": "conference",
     "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
@@ -2103,7 +2107,7 @@
       }
     ],
     "status": "open",
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
     "needs_review": false,
     "brief_dates": [
@@ -2155,7 +2159,7 @@
         "url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "官网列明两轮可任选，普通轮截止2027-01-18；未列时区。",
     "needs_review": true,
     "category": "conference",
@@ -2209,7 +2213,7 @@
         "url": "https://meetings.iars.org/abstracts/submissions/"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "主办方核验：2027-01-19，时刻和时区未明示",
     "needs_review": true,
     "category": "conference",
@@ -2256,7 +2260,7 @@
         "url": "https://www.esicm.org/events/40th-annual-congress-copenhagen/"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "已核实开放日，第二日期的含义待确认。",
     "needs_review": true,
     "category": "conference",
@@ -2282,7 +2286,7 @@
         "url": "https://asm.anzca.edu.au/asm-call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "麻醉；疼痛；围术期",
@@ -2335,7 +2339,7 @@
         "url": "https://www.conferenceabstracts.com/uploads/documents/28147/2027TASAbstractSubmissionGuidelines-Late-BreakingResearch.pdf"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "胸科麻醉",
@@ -2390,7 +2394,7 @@
         "url": "https://www.auahq.org/assets/annual-meeting/2027/AUA_AM27_AbstractSubmissionGuidelines.pdf"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": "EST",
@@ -2445,7 +2449,7 @@
         "url": "https://members.fsahq.org/ap/Form/Fill/r4NNKSQP"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2482,7 +2486,7 @@
         "url": "https://asansc.com.au/call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2490,7 +2494,7 @@
     "description": "限原创，未在期刊发表或在澳大利亚及国际主要会议展示；全部作者须同意。600词含参考文献，最多3条。禁止用大语言模型生成摘要；仅可校对作者撰写的内容，使用须声明。"
   },
   {
-    "region": "美国华盛顿",
+    "region": "美国巴尔的摩",
     "organizer": "IEEE ICHI 2027",
     "topics": [
       "医疗信息学",
@@ -2498,28 +2502,36 @@
     ],
     "sources": [
       {
+        "label": "ICHI主会官网",
+        "url": "https://ichi2027.github.io/ICHI2027/"
+      },
+      {
+        "label": "正式征稿",
+        "url": "https://ichi2027.github.io/ICHI2027/call-for-papers.html"
+      },
+      {
         "label": "Health Data Challenge 官方时间表",
         "url": "https://trialscreen-challenge.org/"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "deadline_timezone": "AoE",
-    "verificationNote": "配套挑战赛页面暂定时间，主会规则待核。",
+    "verificationNote": "主会公告与征稿页确认日期和地点。旧挑战赛页会址和会期已由主会信息更正，23:59为原挑战赛时间表所列。",
     "id": "ieee-ichi-2027-papers",
-    "title": "IEEE ICHI 2027 · 医疗信息学主会论文（暂定）",
-    "date": null,
-    "status": "unknown",
+    "title": "IEEE ICHI 2027 · 医疗信息学主会论文",
+    "date": "2026-12-16",
+    "status": "open",
     "format": "论文摘要及全文",
     "deadline": "2027-02-01",
     "deadlineInstant": "2027-02-01T23:59:00-12:00",
-    "deadlineLabel": "暂定2027年1月25日摘要、2月1日全文，均为23:59 AoE",
+    "deadlineLabel": "2027年1月25日摘要、2月1日全文（AoE）",
     "abstractDeadline": "2027-01-25T23:59:00-12:00",
-    "summary": "会议计划于6月21日至24日举行。配套挑战赛页面列出与主会一致的论文日程。",
-    "takeaway": "主会正式征稿、资格和费用尚待确认。",
+    "summary": "主会2027年6月27日至30日在巴尔的摩举行。常规论文最多10页，短文最多6页，均含参考文献。",
+    "takeaway": "通过OpenReview提交。临床AI稿件需说明评价基线、验证和临床意义。",
     "category": "conference",
     "topic": "医疗信息学",
-    "source_url": "https://trialscreen-challenge.org/",
-    "description": "会议计划于6月21日至24日举行。配套挑战赛页面列出与主会一致的论文日程。主会正式征稿、资格和费用尚待确认。",
+    "source_url": "https://ichi2027.github.io/ICHI2027/",
+    "description": "主会2027年6月27日至30日在巴尔的摩举行。常规论文最多10页，短文最多6页，均含参考文献。通过OpenReview提交。临床AI稿件需说明评价基线、验证和临床意义。",
     "brief_dates": [
       "2026-12-24",
       "2026-12-25",
@@ -2529,7 +2541,8 @@
       "2026-12-24": "麻醉AI科研简报",
       "2026-12-25": "麻醉AI科研简报",
       "2026-12-26": "麻醉AI科研简报"
-    }
+    },
+    "needs_review": false
   },
   {
     "id": "atm-human-in-loop-anesthesiology-2026",
@@ -2554,7 +2567,7 @@
         "url": "https://aua.memberclicks.net/index.php?catid=24%3Anewsletter-articles&id=451%3A2026-winter-educational-advisory-board-update&option=com_content&view=article"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "needs_review": true,
     "category": "conference",
     "topic": "麻醉",
@@ -2597,7 +2610,7 @@
         "url": "https://fana.memberclicks.net/fana-2027-sand-surf-anesthesia-symposium-abstract"
       }
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "sourceType": "独立检索",
     "category": "conference",
     "topic": "麻醉",
@@ -2634,7 +2647,7 @@
     "briefDateSources": {
       "2026-12-29": "麻醉AI科研简报"
     },
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "category": "conference",
     "topic": "麻醉",
     "source_url": "https://wcacongress.org/abstracts/",
@@ -2678,7 +2691,7 @@
     "briefDateSources": {
       "2026-12-29": "麻醉AI科研简报"
     },
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "category": "conference",
     "topic": "麻醉",
     "source_url": "https://wcacongress.org/abstracts/",
@@ -2719,7 +2732,7 @@
       }
     ],
     "verificationNote": "已核对官方规则和注册页，未见公告日。",
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "sourceType": "独立检索",
     "needs_review": false,
     "category": "competition",
@@ -2753,12 +2766,48 @@
       }
     ],
     "verificationNote": "官网列明两项截止均不延期，公告日未列。",
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "sourceType": "独立检索",
     "needs_review": false,
     "category": "conference",
     "topic": "区域麻醉",
     "source_url": "https://asra.com/events-education/ra-acute-meeting/abstracts---eposters",
     "description": "会议于2027年5月13日至15日举行。区域麻醉和急性疼痛研究可按大会类别投稿。录用后须注册并展示。电子墙报期限不适用于初次提交摘要。"
+  },
+  {
+    "id": "apagbi-cpas-2027-abstracts",
+    "title": "APAGBI 与 CPAS 2027 联合年会 · 儿科麻醉摘要与墙报",
+    "organizer": "APAGBI / CPAS",
+    "date": null,
+    "status": "open",
+    "deadline": "2027-03-07",
+    "deadline_timezone": "GMT",
+    "deadlineInstant": "2027-03-07T23:59:00Z",
+    "deadlineLabel": "2027年3月7日23:59 GMT（北京时间3月8日07:59）",
+    "region": "英国牛津",
+    "format": "摘要及墙报",
+    "topics": [
+      "儿科麻醉"
+    ],
+    "summary": "2027年6月24日至25日召开，征集儿科麻醉研究、创新与临床经验。3月29日通知结果。",
+    "takeaway": "按要求列明伦理审批信息。申请培训人员奖须核对报告人资格。",
+    "verificationNote": "已核实学会投稿页及会议日程，未见公告日。",
+    "verifiedOn": "2026-12-31",
+    "needs_review": false,
+    "sourceType": "独立检索",
+    "sources": [
+      {
+        "label": "学会征稿页",
+        "url": "https://www.apagbi.org.uk/apagbi-annual-scientific-meeting/submit-your-abstract"
+      },
+      {
+        "label": "联合年会",
+        "url": "https://www.apagbi.org.uk/apagbi-annual-scientific-meeting/overview"
+      }
+    ],
+    "category": "conference",
+    "topic": "儿科麻醉",
+    "source_url": "https://www.apagbi.org.uk/apagbi-annual-scientific-meeting/submit-your-abstract",
+    "description": "2027年6月24日至25日召开，征集儿科麻醉研究、创新与临床经验。3月29日通知结果。按要求列明伦理审批信息。申请培训人员奖须核对报告人资格。"
   }
 ]

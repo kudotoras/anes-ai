@@ -1,37 +1,22 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-30",
-  "overall_status": "success",
-  "brief_status": "本期3篇中，神经网络综述已于12月22日精选、25日提及，本次仅记引用。新增精选2篇（实施框架和社论），不足3篇。",
-  "selected_paper_ids": [
-    "npj-medai-7ps-2026",
-    "nejmai-peer-review-2026"
-  ],
-  "referenced_paper_ids": [
-    "pubmed-43198700"
-  ],
-  "competition_ids": [
-    "competition_df92d1669e"
-  ],
-  "conference_ids": [
-    "cas2027-abstracts",
-    "wcpm2027-posters",
-    "anzca2027-asm",
-    "aua2027-abstracts",
-    "wca2028-round-1"
-  ],
+  "brief_date": "2026-12-31",
+  "overall_status": "partial",
+  "brief_status": "当日简报待生成/待对齐",
+  "selected_paper_ids": [],
+  "referenced_paper_ids": [],
+  "competition_ids": [],
+  "conference_ids": [],
   "independent_paper_ids": [
-    "pubmed-43159387",
-    "pubmed-42243301",
-    "pubmed-34998516",
-    "pubmed-41427628",
-    "paper_36d17b0ee38f",
-    "pubmed-42968671",
-    "pubmed-43117435",
-    "pubmed-43142444",
-    "pubmed-42958184",
-    "pubmed-43199395",
-    "pubmed-42761253"
+    "pubmed-43253225",
+    "pubmed-43253216",
+    "pubmed-41790820",
+    "pubmed-42258106",
+    "pubmed-41910643",
+    "pubmed-42045572",
+    "pubmed-42802088",
+    "pubmed-42414171",
+    "pubmed-42986174"
   ],
   "independent_opportunity_ids": [
     "wcpm2027-posters",
@@ -55,20 +40,18 @@
     "wca2028-round-1",
     "wca2028-round-2",
     "esicm-datathon-2027",
-    "asra-acute-2027"
+    "asra-acute-2027",
+    "apagbi-cpas-2027-abstracts"
   ],
   "sites": {
-    "status": "success",
-    "revision": "9bd7032a-64fc-4af2-bb4d-b607a80f2a43"
+    "status": "partial",
+    "revision": "8454c613-3753-4250-8671-235dbe5a00ba"
   },
   "github": {
-    "status": "success",
-    "data_commit": "5abea5c72480ed9b763806e97c1dd1f821c8ea3f",
-    "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "主站1603篇、60项机会，交接及历史索引回读通过，原站两个入口指向主站。"
+    "status": "partial"
   },
   "brief_catchup": {
     "window_start": "2026-12-24",
@@ -77,17 +60,17 @@
     "scope": "7期交接条目与日期双端匹配"
   },
   "pending_items": [
-    "仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f",
-    "北京赛区截止及ICHI主会日期待核，FANA墙报两页期限冲突。"
+    "当日简报待生成/待对齐",
+    "北京赛区截止和FANA墙报日期冲突待核，ICHI配套挑战赛页仍有旧会址。",
+    "既往仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f"
   ],
   "counts": {
-    "site_added": 13,
-    "site_updated": 1,
-    "github_added": 9,
-    "github_updated": 5,
-    "opportunities_added": 2,
-    "opportunities_updated": 20,
-    "auto_pubmed_added": 8
+    "site_added": 9,
+    "site_updated": 0,
+    "github_added": 6,
+    "github_updated": 3,
+    "opportunities_added": 1,
+    "opportunities_updated": 22
   },
   "previous_syncs": [
     {
@@ -1992,6 +1975,98 @@
         "opportunities_added": 3,
         "opportunities_updated": 17,
         "auto_pubmed_added": 31
+      }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-30",
+      "overall_status": "success",
+      "brief_status": "本期3篇中，神经网络综述已于12月22日精选、25日提及，本次仅记引用。新增精选2篇（实施框架和社论），不足3篇。",
+      "selected_paper_ids": [
+        "npj-medai-7ps-2026",
+        "nejmai-peer-review-2026"
+      ],
+      "referenced_paper_ids": [
+        "pubmed-43198700"
+      ],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "cas2027-abstracts",
+        "wcpm2027-posters",
+        "anzca2027-asm",
+        "aua2027-abstracts",
+        "wca2028-round-1"
+      ],
+      "independent_paper_ids": [
+        "pubmed-43159387",
+        "pubmed-42243301",
+        "pubmed-34998516",
+        "pubmed-41427628",
+        "paper_36d17b0ee38f",
+        "pubmed-42968671",
+        "pubmed-43117435",
+        "pubmed-43142444",
+        "pubmed-42958184",
+        "pubmed-43199395",
+        "pubmed-42761253"
+      ],
+      "independent_opportunity_ids": [
+        "wcpm2027-posters",
+        "miccai2027-papers",
+        "ichi-2027-trialscreen",
+        "competition-zgc-qidian-2026",
+        "competition_df92d1669e",
+        "sca2027-late-breaking",
+        "ijcai2027-ai-health",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "esicm-lives-2027-abstracts",
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "aua2027-abstracts",
+        "fsa2027-abstracts",
+        "asa-nsc-2027-kyoto",
+        "ieee-ichi-2027-papers",
+        "atm-human-in-loop-anesthesiology-2026",
+        "fana-2027-sand-surf-posters",
+        "wca2028-round-1",
+        "wca2028-round-2",
+        "esicm-datathon-2027",
+        "asra-acute-2027"
+      ],
+      "sites": {
+        "status": "success",
+        "revision": "9bd7032a-64fc-4af2-bb4d-b607a80f2a43"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "5abea5c72480ed9b763806e97c1dd1f821c8ea3f",
+        "verification": "main六个数据文件回读一致，原条目全部保留，人工摘要文件SHA未变。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "主站1603篇、60项机会，交接及历史索引回读通过，原站两个入口指向主站。"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-24",
+        "window_end": "2026-12-30",
+        "status": "success",
+        "scope": "7期交接条目与日期双端匹配"
+      },
+      "pending_items": [
+        "仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f",
+        "北京赛区截止及ICHI主会日期待核，FANA墙报两页期限冲突。"
+      ],
+      "counts": {
+        "site_added": 13,
+        "site_updated": 1,
+        "github_added": 9,
+        "github_updated": 5,
+        "opportunities_added": 2,
+        "opportunities_updated": 20,
+        "auto_pubmed_added": 8
       }
     }
   ]
