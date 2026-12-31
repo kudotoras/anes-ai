@@ -45,13 +45,20 @@
   ],
   "sites": {
     "status": "partial",
-    "revision": "8454c613-3753-4250-8671-235dbe5a00ba"
+    "revision": "8454c613-3753-4250-8671-235dbe5a00ba",
+    "independent_status": "success",
+    "verification": "已回读325篇、50项，独立更新及旧ID核对通过；当日简报待对齐。"
   },
   "github": {
-    "status": "partial"
+    "status": "partial",
+    "independent_status": "success",
+    "data_commit": "43df7204a7e8706bb228fb4d62ee35111616c357",
+    "verification": "三文件提交回读一致，原条目全部保留，人工摘要文件SHA未变；当日简报待对齐。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "partial",
+    "independent_status": "success",
+    "verification": "主站1626篇、61项，两个入口指向主站，独立更新已公开；当日简报待对齐。"
   },
   "brief_catchup": {
     "window_start": "2026-12-24",
@@ -70,7 +77,8 @@
     "github_added": 6,
     "github_updated": 3,
     "opportunities_added": 1,
-    "opportunities_updated": 22
+    "opportunities_updated": 22,
+    "auto_pubmed_added": 14
   },
   "previous_syncs": [
     {
