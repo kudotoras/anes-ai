@@ -44,6 +44,57 @@
     "eventEndInstant": "2026-12-18T23:59:59Z"
   },
   {
+    "region": "美国巴尔的摩",
+    "organizer": "IEEE ICHI 2027",
+    "topics": [
+      "医疗信息学",
+      "临床AI"
+    ],
+    "sources": [
+      {
+        "label": "ICHI主会官网",
+        "url": "https://ichi2027.github.io/ICHI2027/"
+      },
+      {
+        "label": "正式征稿",
+        "url": "https://ichi2027.github.io/ICHI2027/call-for-papers.html"
+      },
+      {
+        "label": "Health Data Challenge 官方时间表",
+        "url": "https://trialscreen-challenge.org/"
+      }
+    ],
+    "verifiedOn": "2026-12-31",
+    "deadline_timezone": "AoE",
+    "verificationNote": "主会公告与征稿页确认日期和地点。旧挑战赛页会址和会期已由主会信息更正，23:59为原挑战赛时间表所列。",
+    "id": "ieee-ichi-2027-papers",
+    "title": "IEEE ICHI 2027 · 医疗信息学主会论文",
+    "date": "2026-12-16",
+    "status": "open",
+    "format": "论文摘要及全文",
+    "deadline": "2027-02-01",
+    "deadlineInstant": "2027-02-01T23:59:00-12:00",
+    "deadlineLabel": "2027年1月25日摘要、2月1日全文（AoE）",
+    "abstractDeadline": "2027-01-25T23:59:00-12:00",
+    "summary": "主会2027年6月27日至30日在巴尔的摩举行。常规论文最多10页，短文最多6页，均含参考文献。",
+    "takeaway": "通过OpenReview提交。临床AI稿件需说明评价基线、验证和临床意义。",
+    "category": "conference",
+    "topic": "医疗信息学",
+    "source_url": "https://ichi2027.github.io/ICHI2027/",
+    "description": "主会2027年6月27日至30日在巴尔的摩举行。常规论文最多10页，短文最多6页，均含参考文献。通过OpenReview提交。临床AI稿件需说明评价基线、验证和临床意义。",
+    "brief_dates": [
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26"
+    ],
+    "brief_date_sources": {
+      "2026-12-24": "麻醉AI科研简报",
+      "2026-12-25": "麻醉AI科研简报",
+      "2026-12-26": "麻醉AI科研简报"
+    },
+    "needs_review": false
+  },
+  {
     "id": "wcpm2027-posters",
     "title": "首届世界围术期医学大会 · 墙报摘要",
     "organizer": "S.C.A.R.E. / ASA",
@@ -2492,57 +2543,6 @@
     "deadline_timezone": null,
     "source_url": "https://asansc.com.au/call-for-abstracts/",
     "description": "限原创，未在期刊发表或在澳大利亚及国际主要会议展示；全部作者须同意。600词含参考文献，最多3条。禁止用大语言模型生成摘要；仅可校对作者撰写的内容，使用须声明。"
-  },
-  {
-    "region": "美国巴尔的摩",
-    "organizer": "IEEE ICHI 2027",
-    "topics": [
-      "医疗信息学",
-      "临床AI"
-    ],
-    "sources": [
-      {
-        "label": "ICHI主会官网",
-        "url": "https://ichi2027.github.io/ICHI2027/"
-      },
-      {
-        "label": "正式征稿",
-        "url": "https://ichi2027.github.io/ICHI2027/call-for-papers.html"
-      },
-      {
-        "label": "Health Data Challenge 官方时间表",
-        "url": "https://trialscreen-challenge.org/"
-      }
-    ],
-    "verifiedOn": "2026-12-31",
-    "deadline_timezone": "AoE",
-    "verificationNote": "主会公告与征稿页确认日期和地点。旧挑战赛页会址和会期已由主会信息更正，23:59为原挑战赛时间表所列。",
-    "id": "ieee-ichi-2027-papers",
-    "title": "IEEE ICHI 2027 · 医疗信息学主会论文",
-    "date": "2026-12-16",
-    "status": "open",
-    "format": "论文摘要及全文",
-    "deadline": "2027-02-01",
-    "deadlineInstant": "2027-02-01T23:59:00-12:00",
-    "deadlineLabel": "2027年1月25日摘要、2月1日全文（AoE）",
-    "abstractDeadline": "2027-01-25T23:59:00-12:00",
-    "summary": "主会2027年6月27日至30日在巴尔的摩举行。常规论文最多10页，短文最多6页，均含参考文献。",
-    "takeaway": "通过OpenReview提交。临床AI稿件需说明评价基线、验证和临床意义。",
-    "category": "conference",
-    "topic": "医疗信息学",
-    "source_url": "https://ichi2027.github.io/ICHI2027/",
-    "description": "主会2027年6月27日至30日在巴尔的摩举行。常规论文最多10页，短文最多6页，均含参考文献。通过OpenReview提交。临床AI稿件需说明评价基线、验证和临床意义。",
-    "brief_dates": [
-      "2026-12-24",
-      "2026-12-25",
-      "2026-12-26"
-    ],
-    "brief_date_sources": {
-      "2026-12-24": "麻醉AI科研简报",
-      "2026-12-25": "麻醉AI科研简报",
-      "2026-12-26": "麻醉AI科研简报"
-    },
-    "needs_review": false
   },
   {
     "id": "atm-human-in-loop-anesthesiology-2026",
