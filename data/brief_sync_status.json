@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2027-01-01",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "当日简报3篇均已收录，补标原条目。髋部骨折研究新增正式卷期信息。",
   "independent_paper_ids": [
     "pubmed-43258125",
@@ -31,18 +31,21 @@
   "sites": {
     "status": "success",
     "revision": "8eafd299-23a2-42c2-b298-e86d0c363b16",
-    "verification": "334篇、53项，增量字段及旧ID回读通过。"
+    "verification": "2027-01-01回读334篇、53项，旧ID完整，简报条目及日期核对通过。"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "242ea8befb777a59c44fee72250ca0832fa3f443",
+    "verification": "已回读目录、历史与交接，人工摘要SHA不变。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "2027-01-01公开目录1646篇、64项，两期交接及精选ID已回读。"
   },
   "brief_catchup": {
     "window_start": "2026-12-26",
     "window_end": "2027-01-01",
-    "status": "partial"
+    "status": "success"
   },
   "pending_items": [
     "北京赛区截止和FANA墙报日期冲突待核，ICHI配套挑战赛页仍有旧会址。",
@@ -2058,7 +2061,7 @@
     {
       "schema_version": 1,
       "brief_date": "2026-12-31",
-      "overall_status": "partial",
+      "overall_status": "success",
       "brief_status": "1篇论文，不足3篇。另有1场术后谵妄报告单列于会议，非期刊论文。",
       "selected_paper_ids": [
         "biomedinformatics6050080"
@@ -2109,21 +2112,21 @@
         "apagbi-cpas-2027-abstracts"
       ],
       "sites": {
-        "status": "partial",
-        "revision": "8454c613-3753-4250-8671-235dbe5a00ba",
+        "status": "success",
+        "revision": "8eafd299-23a2-42c2-b298-e86d0c363b16",
         "independent_status": "success",
-        "verification": "已回读325篇、50项，独立更新及旧ID核对通过；当日简报待对齐。"
+        "verification": "2027-01-01回读334篇、53项，旧ID完整，简报条目及日期核对通过。"
       },
       "github": {
-        "status": "partial",
+        "status": "success",
         "independent_status": "success",
-        "data_commit": "43df7204a7e8706bb228fb4d62ee35111616c357",
-        "verification": "三文件提交回读一致，原条目全部保留，人工摘要文件SHA未变；当日简报待对齐。"
+        "data_commit": "242ea8befb777a59c44fee72250ca0832fa3f443",
+        "verification": "已回读目录、历史与交接，人工摘要SHA不变。",
+        "brief_commit": "842f2a6dde276c9e4d436685d0cf1930e6fba2db"
       },
       "frontend": {
-        "status": "partial",
-        "independent_status": "success",
-        "verification": "主站1626篇、61项，两个入口指向主站，独立更新已公开；当日简报待对齐。"
+        "status": "success",
+        "verification": "2027-01-01公开目录1646篇、64项，两期交接及精选ID已回读。"
       },
       "brief_catchup": {
         "window_start": "2026-12-24",
@@ -2132,7 +2135,6 @@
         "scope": "7期交接条目与日期双端匹配"
       },
       "pending_items": [
-        "当日简报待生成/待对齐",
         "北京赛区截止和FANA墙报日期冲突待核，ICHI配套挑战赛页仍有旧会址。",
         "既往仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f"
       ],
@@ -2144,7 +2146,8 @@
         "opportunities_added": 1,
         "opportunities_updated": 22,
         "auto_pubmed_added": 14
-      }
+      },
+      "catchup_date": "2027-01-01"
     }
   ]
 }
