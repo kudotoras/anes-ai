@@ -1,5 +1,42 @@
 [
   {
+    "deadline_timezone": null,
+    "date": "2026-12-30",
+    "deadline": null,
+    "topics": [
+      "临床决策支持"
+    ],
+    "needs_review": false,
+    "id": "grand-rounds-pod-20261218",
+    "title": "AI-Driven Decision Support to Prevent Postoperative Delirium",
+    "organizer": "NIH Pragmatic Trials Collaboratory Grand Rounds",
+    "event_date": "2026-12-18",
+    "status": "closed",
+    "deadlineLabel": "已结束，非征稿",
+    "region": "线上",
+    "format": "公开学术报告（非期刊论文）",
+    "summary": "Ira Hofer 报告术后谵妄预防研究：AI 能识别目标患者，但被动提示未能改变麻醉团队实践。",
+    "takeaway": "需同时评估提示采纳和结局测量，不能由识别能力推断干预获益。",
+    "verificationNote": "主办方报告纪要，12月18日演讲，12月30日发布。非论文，不计入精选篇数。",
+    "sources": [
+      {
+        "label": "Grand Rounds 纪要",
+        "url": "https://rethinkingclinicaltrials.org/news/grand-rounds-december-18-2026-ai-driven-decision-support-to-prevent-postoperative-delirium-ira-hofer-md/"
+      }
+    ],
+    "verifiedOn": "2027-01-01",
+    "category": "conference",
+    "topic": "临床决策支持",
+    "source_url": "https://rethinkingclinicaltrials.org/news/grand-rounds-december-18-2026-ai-driven-decision-support-to-prevent-postoperative-delirium-ira-hofer-md/",
+    "description": "Ira Hofer 报告术后谵妄预防研究：AI 能识别目标患者，但被动提示未能改变麻醉团队实践。需同时评估提示采纳和结局测量，不能由识别能力推断干预获益。",
+    "brief_dates": [
+      "2026-12-31"
+    ],
+    "brief_date_sources": {
+      "2026-12-31": "麻醉AI科研简报"
+    }
+  },
+  {
     "id": "gi-ai4h-benchmarking2026-trackb",
     "title": "GI-AI4H Benchmarking Challenge · Track B / Phase 1",
     "organizer": "ITU / WHO / WIPO Global Initiative on AI for Health；CAICT与清华大学协作",
@@ -2848,43 +2885,6 @@
     "topic": "生成式AI",
     "source_url": "https://ic-gaish.com/call-for-papers",
     "description": "1月9日在广州广东大厦举行。生成式AI临床应用及医疗研究可按征文通知投稿，1月5日通知录用，1月7日交终稿。投稿前向会务组确认出版安排。",
-    "brief_dates": [
-      "2026-12-31"
-    ],
-    "brief_date_sources": {
-      "2026-12-31": "麻醉AI科研简报"
-    }
-  },
-  {
-    "deadline_timezone": null,
-    "date": "2026-12-30",
-    "deadline": null,
-    "topics": [
-      "临床决策支持"
-    ],
-    "needs_review": false,
-    "id": "grand-rounds-pod-20261218",
-    "title": "AI-Driven Decision Support to Prevent Postoperative Delirium",
-    "organizer": "NIH Pragmatic Trials Collaboratory Grand Rounds",
-    "event_date": "2026-12-18",
-    "status": "closed",
-    "deadlineLabel": "已结束，非征稿",
-    "region": "线上",
-    "format": "公开学术报告（非期刊论文）",
-    "summary": "Ira Hofer 报告术后谵妄预防研究：AI 能识别目标患者，但被动提示未能改变麻醉团队实践。",
-    "takeaway": "需同时评估提示采纳和结局测量，不能由识别能力推断干预获益。",
-    "verificationNote": "主办方报告纪要，12月18日演讲，12月30日发布。非论文，不计入精选篇数。",
-    "sources": [
-      {
-        "label": "Grand Rounds 纪要",
-        "url": "https://rethinkingclinicaltrials.org/news/grand-rounds-december-18-2026-ai-driven-decision-support-to-prevent-postoperative-delirium-ira-hofer-md/"
-      }
-    ],
-    "verifiedOn": "2027-01-01",
-    "category": "conference",
-    "topic": "临床决策支持",
-    "source_url": "https://rethinkingclinicaltrials.org/news/grand-rounds-december-18-2026-ai-driven-decision-support-to-prevent-postoperative-delirium-ira-hofer-md/",
-    "description": "Ira Hofer 报告术后谵妄预防研究：AI 能识别目标患者，但被动提示未能改变麻醉团队实践。需同时评估提示采纳和结局测量，不能由识别能力推断干预获益。",
     "brief_dates": [
       "2026-12-31"
     ],

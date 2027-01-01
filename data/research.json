@@ -253,6 +253,21 @@
     "verifiedOn": "2027-01-01"
   },
   {
+    "id": "pubmed-43259038",
+    "pmid": "43259038",
+    "doi": "10.1016/j.bja.2026.11.026",
+    "title": "Beyond benchmark performance: safety, complexity stratification and methodological comparability for clinical readiness of perioperative large language models.",
+    "title_zh": "",
+    "journal": "British journal of anaesthesia",
+    "date": "2026-12-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259038/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
     "id": "pubmed-43251881",
     "pmid": "43251881",
     "doi": "10.1080/02713683.2026.2777131",
@@ -380,6 +395,21 @@
     "dateKind": "在线发表日期",
     "site_catalog_id": "pubmed-43256801",
     "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43260728",
+    "pmid": "43260728",
+    "doi": "10.7759/cureus.121937",
+    "title": "Closed-Loop Small Bowel Obstruction Due to Internal Herniation Beneath the Right Common Iliac Artery After Radical Cystoprostatectomy: A Case Report.",
+    "title_zh": "",
+    "journal": "Cureus",
+    "date": "2026-12-29",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43260728/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
   },
   {
     "id": "pubmed-43245328",
@@ -1396,6 +1426,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-30"
+  },
+  {
+    "id": "pubmed-43258192",
+    "pmid": "43258192",
+    "doi": "10.1016/j.media.2026.104447",
+    "title": "High-fidelity 3D multi-slab diffusion MRI using Slab-shifting for Harmonized 3D Acquisition and Reconstruction with Profile Encoding Networks (SHARPEN).",
+    "title_zh": "",
+    "journal": "Medical image analysis",
+    "date": "2026-12-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258192/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
   },
   {
     "id": "pubmed-43223750",
@@ -2514,6 +2559,21 @@
     "ingested_date": "2026-12-31"
   },
   {
+    "id": "pubmed-43261216",
+    "pmid": "43261216",
+    "doi": "10.1136/bmjdh-2026-000107",
+    "title": "External validation of an early warning machine learning model for late-onset neonatal sepsis and necrotising enterocolitis.",
+    "title_zh": "",
+    "journal": "BMJ digital health & AI",
+    "date": "2026-12-18",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261216/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
     "id": "pubmed-43203202",
     "pmid": "43203202",
     "doi": "10.23736/S0021-9509.26.13678-7",
@@ -3115,6 +3175,111 @@
     "dateKind": "PubMed题录日期",
     "verifiedOn": "2026-12-29",
     "site_catalog_id": "pubmed-43199291"
+  },
+  {
+    "id": "pubmed-43259951",
+    "pmid": "43259951",
+    "doi": "10.3389/fnut.2026.2020390",
+    "title": "Incremental predictive value of the geriatric nutritional risk index for prolonged postoperative hospital stay in older orthopedic patients: a retrospective cohort study with external evaluation.",
+    "title_zh": "",
+    "journal": "Frontiers in nutrition",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259951/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43260369",
+    "pmid": "43260369",
+    "doi": "10.3389/fneur.2026.2033421",
+    "title": "A dual-stage machine learning framework for predicting early and incident deep venous thrombosis in ICU patients with intracranial hemorrhage.",
+    "title_zh": "",
+    "journal": "Frontiers in neurology",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43260369/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43260248",
+    "pmid": "43260248",
+    "doi": "10.3389/fmed.2026.1960584",
+    "title": "XGBoost algorithm promotes the accuracy of actigraphy for sleep-wake prediction in surgical patients at high risk of obstructive sleep apnea: a secondary analysis.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43260248/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43260358",
+    "pmid": "43260358",
+    "doi": "10.3389/fmed.2026.1985568",
+    "title": "Triglyceride-glucose glycemic variability index predicts mortality in critically ill patients with acute pancreatitis and sepsis: an explainable machine learning study with external validation.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43260358/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43261117",
+    "pmid": "43261117",
+    "doi": "10.3389/fmed.2026.2037866",
+    "title": "Case Report: sequential endoscopic resections of recurrent tracheal adenoid cystic carcinoma under VV-ECMO: evolving heparin anticoagulation.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261117/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43259859",
+    "pmid": "43259859",
+    "doi": "10.3389/fonc.2026.2025246",
+    "title": "From pathology reports to lung cancer stage: a large language model workflow and exploratory treatment analysis.",
+    "title_zh": "",
+    "journal": "Frontiers in oncology",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259859/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43260947",
+    "pmid": "43260947",
+    "doi": "10.3389/fonc.2026.1978485",
+    "title": "Liquid biopsies in colorectal cancer: an update on methylation-based approaches.",
+    "title_zh": "",
+    "journal": "Frontiers in oncology",
+    "date": "2026-12-16",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43260947/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
   },
   {
     "id": "pubmed-43188900",
@@ -6624,6 +6789,21 @@
     "ingested_date": "2026-12-25"
   },
   {
+    "id": "pubmed-43259709",
+    "pmid": "43259709",
+    "doi": "10.64898/2026.12.01.26368844",
+    "title": "Predicting Hospital Length of Stay After ICU Admission for Sepsis: A Discrete-Time Competing-Risks Model.",
+    "title_zh": "",
+    "journal": "medRxiv : the preprint server for health sciences",
+    "date": "2026-12-03",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259709/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
     "id": "pubmed-43125966",
     "pmid": "43125966",
     "doi": "10.1016/j.jocn.2026.112451",
@@ -7713,6 +7893,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-31"
+  },
+  {
+    "id": "pubmed-43261334",
+    "pmid": "43261334",
+    "doi": "10.1016/j.aicoj.2026.100216",
+    "title": "Temporal and external validation of a deep learning-based early warning system for clinical deterioration in general ward patients at two tertiary hospitals.",
+    "title_zh": "",
+    "journal": "Annals of intensive care",
+    "date": "2026-12-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261334/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
   },
   {
     "id": "pubmed-42969324",
@@ -9135,6 +9330,21 @@
     "ingested_date": "2026-12-25"
   },
   {
+    "id": "pubmed-43261594",
+    "pmid": "43261594",
+    "doi": "10.21037/tlcr-2026-1230",
+    "title": "Development and validation of an explainable machine learning model for major postoperative complications after lung cancer surgery in patients aged 60 years or older.",
+    "title_zh": "",
+    "journal": "Translational lung cancer research",
+    "date": "2026-11-26",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261594/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
     "id": "pubmed-43085747",
     "pmid": "43085747",
     "doi": "10.1055/a-3009-2757",
@@ -10258,6 +10468,36 @@
     "ingested_date": "2026-12-07"
   },
   {
+    "id": "pubmed-43261549",
+    "pmid": "43261549",
+    "doi": "10.21037/tlcr-2026-1178",
+    "title": "Plan-execution discordance in anatomical lung resection and the potential value of artificial intelligence-driven three-dimensional reconstruction: an operative-video study.",
+    "title_zh": "",
+    "journal": "Translational lung cancer research",
+    "date": "2026-11-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261549/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43261554",
+    "pmid": "43261554",
+    "doi": "10.21037/tlcr-2026-1157",
+    "title": "Spread through air spaces in lung adenocarcinoma: biological insights and clinical translation toward precision thoracic oncology: a narrative review.",
+    "title_zh": "",
+    "journal": "Translational lung cancer research",
+    "date": "2026-11-20",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261554/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
+  },
+  {
     "id": "pubmed-43056268",
     "pmid": "43056268",
     "doi": "10.1109/TMI.2026.3755232",
@@ -11319,6 +11559,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-03"
+  },
+  {
+    "id": "pubmed-43261124",
+    "pmid": "43261124",
+    "doi": "10.1016/j.jsea.2026.100136",
+    "title": "Artificial intelligence to automatically calculate the glenoid and humeral lateralization and distalization.",
+    "title_zh": "",
+    "journal": "Journal of shoulder and elbow arthroplasty",
+    "date": "2026-11-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261124/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-01"
   },
   {
     "id": "pubmed-43037770",
@@ -24372,6 +24627,44 @@
     ]
   },
   {
+    "id": "biomedinformatics6050080",
+    "title": "Real-Time EEG-Based Anaesthesia Monitoring Using Neural Networks on Edge-AI Hardware",
+    "doi": "10.3390/biomedinformatics6050080",
+    "pmid": "",
+    "ingested_date": "2027-01-01",
+    "journal": "BioMedInformatics",
+    "date": "2026-09-24",
+    "source_url": "https://www.mdpi.com/2673-7426/6/5/80",
+    "title_zh": "在边缘硬件上实时运行麻醉脑电神经网络",
+    "topic": "精准麻醉；脑电监测",
+    "study_type": "工程验证",
+    "description": "跨受试者评估准确率为90%，网络量化至8位后在FPGA模块上运行。硬件可行性不能替代术中前瞻性临床验证。",
+    "status": "摘要已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊官网",
+        "url": "https://www.mdpi.com/2673-7426/6/5/80"
+      }
+    ],
+    "verification_scope": "出版商题录与摘要，未精读",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "biomedinformatics6050080",
+    "verifiedOn": "2027-01-01",
+    "brief_dates": [
+      "2026-12-31"
+    ],
+    "brief_date_sources": {
+      "2026-12-31": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-31"
+    ],
+    "selection_source": "麻醉AI科研简报"
+  },
+  {
     "id": "legacy-7",
     "title": "AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial",
     "title_zh": "规则辅助术前评估：600 例非劣效随机试验",
@@ -29345,6 +29638,34 @@
     "ingested_date": "2026-12-24"
   },
   {
+    "id": "pubmed-42418377",
+    "title": "Forecasting Excessive Anesthesia Depth Using EEG α-Spindle Dynamics and Machine Learning",
+    "doi": "10.1109/TNSRE.2026.3711533",
+    "pmid": "42418377",
+    "ingested_date": "2027-01-01",
+    "journal": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "date": "2026-07",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42418377/",
+    "title_zh": "利用额部脑电α纺锤波预测麻醉过深",
+    "topic": "精准麻醉；脑电监测",
+    "study_type": "脑电预测模型",
+    "description": "研究从额部脑电提取纺锤波振幅、频率及抑制间隔，预测过深麻醉相关的电静息。尚不能据此确定个体化给药的安全阈值。",
+    "status": "题录待复核",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42418377/"
+      }
+    ],
+    "verification_scope": "PubMed 题录及摘要片段，作者稿标注7月",
+    "dateKind": "卷年及作者公开稿月份，具体日待核",
+    "site_catalog_id": "pubmed-42418377",
+    "verifiedOn": "2027-01-01"
+  },
+  {
     "id": "pubmed-43054546",
     "pmid": "43054546",
     "doi": "10.5812/aapm-176180",
@@ -31843,6 +32164,34 @@
     "ingested_date": "2026-10-27"
   },
   {
+    "id": "pubmed-41385421",
+    "title": "EEG-Based Cross-Subject Prediction for Consciousness State Transitions Under Sedation Using a Deep Learning Framework",
+    "doi": "10.1109/JBHI.2025.3643895",
+    "pmid": "41385421",
+    "ingested_date": "2027-01-01",
+    "journal": "IEEE Journal of Biomedical and Health Informatics",
+    "date": "2025-12-12",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41385421/",
+    "title_zh": "镇静中跨受试者识别意识状态转换",
+    "topic": "精准麻醉；镇静深度",
+    "study_type": "脑电分类研究",
+    "description": "Deep-ConTrans 对丙泊酚和咪达唑仑镇静的三状态分类平均准确率分别为93.93%和97.42%。行为反应标签下的分类表现尚不能证明能预防术中知晓。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41385421/"
+      }
+    ],
+    "verification_scope": "PubMed 在线优先题录和摘要，历史补看",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "pubmed-41385421",
+    "verifiedOn": "2027-01-01"
+  },
+  {
     "id": "legacy-27",
     "title": "Ethical and inclusive challenges of machine learning in anaesthesia",
     "title_zh": "麻醉机器学习中的伦理与包容性挑战",
@@ -32622,99 +32971,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-42418377",
-    "title": "Forecasting Excessive Anesthesia Depth Using EEG α-Spindle Dynamics and Machine Learning",
-    "doi": "10.1109/TNSRE.2026.3711533",
-    "pmid": "42418377",
-    "ingested_date": "2027-01-01",
-    "journal": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
-    "date": "2026-07",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42418377/",
-    "title_zh": "利用额部脑电α纺锤波预测麻醉过深",
-    "topic": "精准麻醉；脑电监测",
-    "study_type": "脑电预测模型",
-    "description": "研究从额部脑电提取纺锤波振幅、频率及抑制间隔，预测过深麻醉相关的电静息。尚不能据此确定个体化给药的安全阈值。",
-    "status": "题录待复核",
-    "source_type": "独立检索",
-    "needs_review": true,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42418377/"
-      }
-    ],
-    "verification_scope": "PubMed 题录及摘要片段，作者稿标注7月",
-    "dateKind": "卷年及作者公开稿月份，具体日待核",
-    "site_catalog_id": "pubmed-42418377",
-    "verifiedOn": "2027-01-01"
-  },
-  {
-    "id": "pubmed-41385421",
-    "title": "EEG-Based Cross-Subject Prediction for Consciousness State Transitions Under Sedation Using a Deep Learning Framework",
-    "doi": "10.1109/JBHI.2025.3643895",
-    "pmid": "41385421",
-    "ingested_date": "2027-01-01",
-    "journal": "IEEE Journal of Biomedical and Health Informatics",
-    "date": "2025-12-12",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41385421/",
-    "title_zh": "镇静中跨受试者识别意识状态转换",
-    "topic": "精准麻醉；镇静深度",
-    "study_type": "脑电分类研究",
-    "description": "Deep-ConTrans 对丙泊酚和咪达唑仑镇静的三状态分类平均准确率分别为93.93%和97.42%。行为反应标签下的分类表现尚不能证明能预防术中知晓。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41385421/"
-      }
-    ],
-    "verification_scope": "PubMed 在线优先题录和摘要，历史补看",
-    "dateKind": "在线发表日期",
-    "site_catalog_id": "pubmed-41385421",
-    "verifiedOn": "2027-01-01"
-  },
-  {
-    "id": "biomedinformatics6050080",
-    "title": "Real-Time EEG-Based Anaesthesia Monitoring Using Neural Networks on Edge-AI Hardware",
-    "doi": "10.3390/biomedinformatics6050080",
-    "pmid": "",
-    "ingested_date": "2027-01-01",
-    "journal": "BioMedInformatics",
-    "date": "2026-09-24",
-    "source_url": "https://www.mdpi.com/2673-7426/6/5/80",
-    "title_zh": "在边缘硬件上实时运行麻醉脑电神经网络",
-    "topic": "精准麻醉；脑电监测",
-    "study_type": "工程验证",
-    "description": "跨受试者评估准确率为90%，网络量化至8位后在FPGA模块上运行。硬件可行性不能替代术中前瞻性临床验证。",
-    "status": "摘要已核验·未精读",
-    "source_type": "麻醉AI科研简报",
-    "needs_review": false,
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "期刊官网",
-        "url": "https://www.mdpi.com/2673-7426/6/5/80"
-      }
-    ],
-    "verification_scope": "出版商题录与摘要，未精读",
-    "dateKind": "在线发表日期",
-    "site_catalog_id": "biomedinformatics6050080",
-    "verifiedOn": "2027-01-01",
-    "brief_dates": [
-      "2026-12-31"
-    ],
-    "brief_date_sources": {
-      "2026-12-31": "麻醉AI科研简报"
-    },
-    "selection_dates": [
-      "2026-12-31"
-    ],
-    "selection_source": "麻醉AI科研简报"
   }
 ]
