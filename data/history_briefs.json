@@ -1629,5 +1629,43 @@
       "pubmed-42414171",
       "pubmed-42986174"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "record_status": "麻醉AI科研简报",
+    "paper_ids": [
+      "pubmed-43191626",
+      "pubmed-42268736",
+      "pubmed-42549798"
+    ],
+    "selected_paper_ids": [
+      "pubmed-43191626",
+      "pubmed-42268736",
+      "pubmed-42549798"
+    ],
+    "paper_count": 3,
+    "selected_paper_count": 3,
+    "referenced_paper_ids": [],
+    "competition_ids": [
+      "competition_df92d1669e"
+    ],
+    "conference_ids": [
+      "aua2027-abstracts",
+      "genai-smarthealth-2027",
+      "aime-2027-papers"
+    ],
+    "competition_count": 1,
+    "conference_count": 3,
+    "source_url": "data/daily_briefs/2027-01-01.json",
+    "independent_paper_ids": [
+      "pubmed-43258125",
+      "pubmed-43256801",
+      "pubmed-43255606",
+      "pubmed-43118171",
+      "pubmed-43088118",
+      "pubmed-43253823",
+      "pubmed-42418377",
+      "pubmed-41385421"
+    ]
   }
 ]

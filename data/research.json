@@ -3770,9 +3770,9 @@
     "ingested_date": "2026-12-16",
     "dateKind": "在线发表",
     "description": "4个模型在150例术前病例中准确复现ASA分级的比例为55.3%至66.0%；在34例全麻患者的681个报警片段中，对临床相关性的判断与规则标签一致性较低（κ 0.11至0.24）。规则标签并非独立临床裁决，术中样本小。",
-    "verification_scope": "Crossref出版商题录及摘要；PubMed直读失败，未精读全文",
-    "verifiedOn": "2026-12-22",
-    "needs_review": true,
+    "verification_scope": "Crossref出版商题录及摘要；PubMed直读失败，未精读全文；2027-01-01 复核PubMed题录及摘要",
+    "verifiedOn": "2027-01-01",
+    "needs_review": false,
     "sources": [
       {
         "label": "原始来源",
@@ -3785,20 +3785,27 @@
       {
         "label": "Crossref出版商记录",
         "url": "https://api.crossref.org/works/10.1213/ane.0000000000008501"
+      },
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43191626/"
       }
     ],
     "source_type": "独立检索",
     "selected": true,
     "selection_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2027-01-01"
     ],
-    "selection_source": "独立检索精选；当日简报待生成/待对齐",
+    "selection_source": "麻醉AI科研简报",
     "site_catalog_id": "pubmed-43191626",
     "brief_dates": [
-      "2026-12-22"
+      "2026-12-22",
+      "2027-01-01"
     ],
     "brief_date_sources": {
-      "2026-12-22": "麻醉AI科研简报"
+      "2026-12-22": "麻醉AI科研简报",
+      "2027-01-01": "麻醉AI科研简报"
     }
   },
   {
@@ -28530,11 +28537,11 @@
     "origin": "PubMed",
     "ingested_date": "2026-12-04",
     "description": "研究纳入2001—2022年超过200家医院的203434次ICU入院。结构化数据模型AUROC为0.92，eICU八家机构外部验证AUROC为0.84–0.92；在同时有文本和影像的患者中加入临床笔记与胸片后，AUROC由0.87升至0.89。 对麻醉数字孪生的启示是把时序生理、文本和影像分层验证，并同时报告AUROC、AUPRC与Brier分数。局限是回顾性数据库研究、24小时单一预测时点、模态缺失造成选择性子样本，尚未证明能改善临床决策或结局。",
-    "verifiedOn": "2026-12-25",
-    "verification_scope": "2026-12-04核验PubMed题录、Anesthesiology正式卷期与PMC全文；样本、效应量及外部验证来自原始摘要/全文。 2026-12-20复核PubMed和PMC题录。",
+    "verifiedOn": "2027-01-01",
+    "verification_scope": "2026-12-04核验PubMed题录、Anesthesiology正式卷期与PMC全文；样本、效应量及外部验证来自原始摘要/全文。 2026-12-20复核PubMed和PMC题录。；2027-01-01 复核PubMed题录与卷期",
     "needs_review": false,
     "selected": true,
-    "selection_source": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
+    "selection_source": "麻醉AI科研简报",
     "sources": [
       {
         "label": "PubMed原始题录",
@@ -28552,15 +28559,18 @@
     "brief_dates": [
       "2026-12-04",
       "2026-12-20",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "selection_dates": [
-      "2026-12-04"
+      "2026-12-04",
+      "2027-01-01"
     ],
     "brief_date_sources": {
       "2026-12-04": "独立检索精选；当日聊天简报尚未生成，待后续对齐",
       "2026-12-20": "麻醉AI科研简报",
-      "2026-12-25": "麻醉AI科研简报"
+      "2026-12-25": "麻醉AI科研简报",
+      "2027-01-01": "麻醉AI科研简报"
     },
     "site_catalog_id": "pubmed-42549798"
   },
@@ -30228,19 +30238,22 @@
     "status": "PubMed与出版商页面已核验·高价值补看",
     "origin": "PubMed",
     "description": "216个髋部骨折手术析因情景、5种通用大模型各重复采样50次，共54000个回答。模型选择椎管内麻醉的比例为76.1%–88.6%，部分理由所称获益与近期随机试验证据不一致。局限：纯情景模拟，无真实患者结局、外部临床验证或前瞻性部署。",
-    "verification_scope": "PubMed题录与摘要、Anesthesia & Analgesia DOI出版商页面",
-    "verifiedOn": "2026-11-28",
+    "verification_scope": "PubMed题录、摘要及Anesthesia & Analgesia出版商页面核验；2027-01-01 复核PubMed题录及摘要",
+    "verifiedOn": "2027-01-01",
     "selected": true,
-    "selection_source": "独立检索高价值补看",
+    "selection_source": "麻醉AI科研简报",
     "needs_review": false,
     "brief_dates": [
-      "2026-11-28"
+      "2026-11-28",
+      "2027-01-01"
     ],
     "selection_dates": [
-      "2026-11-28"
+      "2026-11-28",
+      "2027-01-01"
     ],
     "brief_date_sources": {
-      "2026-11-28": "独立检索高价值补看"
+      "2026-11-28": "独立检索高价值补看",
+      "2027-01-01": "麻醉AI科研简报"
     },
     "sources": [
       {
@@ -30251,7 +30264,9 @@
         "label": "Anesthesia & Analgesia DOI页",
         "url": "https://doi.org/10.1213/ANE.0000000000008148"
       }
-    ]
+    ],
+    "issue_date": "2027-01-01",
+    "issue_citation": "144(1):184–195"
   },
   {
     "id": "pubmed-42258106",
