@@ -224,15 +224,33 @@
     "pmid": "43258125",
     "doi": "10.2196/94523",
     "title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation.",
-    "title_zh": "",
+    "title_zh": "用专家知识和因果结构学习精简儿童重症急性脑功能障碍预测模型",
     "journal": "JMIR medical informatics",
     "date": "2026-12-30",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "儿童重症；脑功能障碍",
+    "study_type": "模型开发与验证",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258125/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-31"
+    "ingested_date": "2026-12-31",
+    "description": "专家共识与 PC-MB 结合的模型比相关性筛选少用 23 种生物标志物，但衍生特征更多。检测项目减少不等于计算负担降低，图结构也不能直接证明因果。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊官网",
+        "url": "https://medinform.jmir.org/2026/1/e94523/"
+      },
+      {
+        "label": "PubMed 题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258125/"
+      }
+    ],
+    "verification_scope": "出版商题录与摘要，未精读",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "pubmed-43258125",
+    "verifiedOn": "2027-01-01"
   },
   {
     "id": "pubmed-43251881",
@@ -335,15 +353,33 @@
     "pmid": "43256801",
     "doi": "10.4274/TJAR.2026.262702",
     "title": "Anaesthesiologists' Knowledge, Attitudes, and Ethical Perceptions of Artificial Intelligence: A Cross-sectional Survey in Türkiye.",
-    "title_zh": "",
+    "title_zh": "土耳其麻醉医生对人工智能的知识、态度与伦理认知",
     "journal": "Turkish journal of anaesthesiology and reanimation",
     "date": "2026-12-29",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "临床工作流；AI伦理",
+    "study_type": "横断面问卷",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43256801/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-31"
+    "ingested_date": "2026-12-31",
+    "description": "423名受访者中，65.5%每周至少数次使用AI，但仅6.6%接受过正式培训。自报使用频率不能代表临床能力或患者获益。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊官网",
+        "url": "https://turkjanaesthesiolreanim.org/article/10.4274/TJAR.2026.262702"
+      },
+      {
+        "label": "PubMed 题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43256801/"
+      }
+    ],
+    "verification_scope": "出版商题录与摘要，未精读",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "pubmed-43256801",
+    "verifiedOn": "2027-01-01"
   },
   {
     "id": "pubmed-43245328",
@@ -642,15 +678,37 @@
     "pmid": "43253823",
     "doi": "10.1016/j.artmed.2026.103606",
     "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in clinical decision support system.",
-    "title_zh": "",
+    "title_zh": "TRIAGE：临床决策支持中基于检索与拒答的解释",
     "journal": "Artificial intelligence in medicine",
     "date": "2026-12-26",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "可迁移方法；临床决策支持",
+    "study_type": "方法比较",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43253823/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "题录待复核",
     "origin": "PubMed",
-    "ingested_date": "2026-12-31"
+    "ingested_date": "2026-12-31",
+    "description": "在五个医疗分类数据集上比较预测和解释，传统机器学习表现出较好的可靠性。尚不能推断在重症床旁场景的效果。",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "正式论文",
+        "url": "https://doi.org/10.1016/j.artmed.2026.103606"
+      },
+      {
+        "label": "作者预印本",
+        "url": "https://arxiv.org/abs/2612.48712"
+      },
+      {
+        "label": "PubMed 题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43253823/"
+      }
+    ],
+    "verification_scope": "期刊题录及同名预印本摘要；期刊版本差异待核",
+    "dateKind": "期刊题录日期",
+    "site_catalog_id": "pubmed-43253823",
+    "verifiedOn": "2027-01-01"
   },
   {
     "id": "pubmed-43241248",
@@ -3337,15 +3395,33 @@
     "pmid": "43255606",
     "doi": "10.3389/fpubh.2026.1875441",
     "title": "Development of machine learning-based prediction models for early postoperative kinesiophobia in older patients after hip fracture surgery.",
-    "title_zh": "",
+    "title_zh": "预测老年髋部骨折术后早期恐动症",
     "journal": "Frontiers in public health",
     "date": "2026-12-15",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "术后康复；恐动症",
+    "study_type": "单中心回顾性研究",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43255606/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-31"
+    "ingested_date": "2026-12-31",
+    "description": "1203例患者中，四类模型利用术后前两日信息预测第三日恐动症，区分度未见显著差异。预测窗口短，外院适用性待验证。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊官网",
+        "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1875441/full"
+      },
+      {
+        "label": "PubMed 题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43255606/"
+      }
+    ],
+    "verification_scope": "出版商题录与摘要，未精读",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "pubmed-43255606",
+    "verifiedOn": "2027-01-01"
   },
   {
     "id": "pubmed-43187372",
@@ -7023,15 +7099,29 @@
     "pmid": "43118171",
     "doi": "10.1371/journal.pdig.0001847",
     "title": "An explainable machine learning model for predicting in-hospital mortality in critically ill patients with urinary tract infection: A multicenter cohort study.",
-    "title_zh": "",
+    "title_zh": "重症尿路感染患者院内死亡的可解释预测",
     "journal": "PLOS digital health",
     "date": "2026-12-01",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "感染；外部验证",
+    "study_type": "多中心回顾性队列",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43118171/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-12-02"
+    "ingested_date": "2026-12-02",
+    "description": "4682例患者中，12特征模型在两个外部队列的AUC为0.822和0.834。回顾性区分度不能证明干预有效。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118171/"
+      }
+    ],
+    "verification_scope": "PubMed 题录和摘要，未精读",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "pubmed-43118171",
+    "verifiedOn": "2027-01-01"
   },
   {
     "id": "pubmed-43117435",
@@ -10034,15 +10124,33 @@
     "pmid": "43088118",
     "doi": "10.3390/bioengineering13111395",
     "title": "Artificial Intelligence-Driven Continuous Biosignal Analysis in Anesthesia and Critical Care: Detection, State Assessment, and Adverse-Event Prediction: A Critical Narrative Review.",
-    "title_zh": "",
+    "title_zh": "麻醉与重症连续生理信号的AI分析",
     "journal": "Bioengineering (Basel, Switzerland)",
     "date": "2026-11-20",
-    "topic": "自动题录",
-    "study_type": "未人工精读",
+    "topic": "精准麻醉；生理监测",
+    "study_type": "批判性叙述综述",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/43088118/",
-    "status": "PubMed 自动收录·待人工精读",
+    "status": "摘要已核验·未精读",
     "origin": "PubMed",
-    "ingested_date": "2026-11-27"
+    "ingested_date": "2026-11-27",
+    "description": "19项研究涵盖状态评估、事件检测和预警。预测时窗和验证设计差异大。不能按各研究报告的AUROC直接给模型排名。",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊官网",
+        "url": "https://www.mdpi.com/2306-5354/13/11/1395"
+      },
+      {
+        "label": "PubMed 题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43088118/"
+      }
+    ],
+    "verification_scope": "出版商题录与摘要，未精读",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "pubmed-43088118",
+    "verifiedOn": "2027-01-01"
   },
   {
     "id": "pubmed-43092089",
@@ -32514,5 +32622,99 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
+  },
+  {
+    "id": "pubmed-42418377",
+    "title": "Forecasting Excessive Anesthesia Depth Using EEG α-Spindle Dynamics and Machine Learning",
+    "doi": "10.1109/TNSRE.2026.3711533",
+    "pmid": "42418377",
+    "ingested_date": "2027-01-01",
+    "journal": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "date": "2026-07",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42418377/",
+    "title_zh": "利用额部脑电α纺锤波预测麻醉过深",
+    "topic": "精准麻醉；脑电监测",
+    "study_type": "脑电预测模型",
+    "description": "研究从额部脑电提取纺锤波振幅、频率及抑制间隔，预测过深麻醉相关的电静息。尚不能据此确定个体化给药的安全阈值。",
+    "status": "题录待复核",
+    "source_type": "独立检索",
+    "needs_review": true,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42418377/"
+      }
+    ],
+    "verification_scope": "PubMed 题录及摘要片段，作者稿标注7月",
+    "dateKind": "卷年及作者公开稿月份，具体日待核",
+    "site_catalog_id": "pubmed-42418377",
+    "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "pubmed-41385421",
+    "title": "EEG-Based Cross-Subject Prediction for Consciousness State Transitions Under Sedation Using a Deep Learning Framework",
+    "doi": "10.1109/JBHI.2025.3643895",
+    "pmid": "41385421",
+    "ingested_date": "2027-01-01",
+    "journal": "IEEE Journal of Biomedical and Health Informatics",
+    "date": "2025-12-12",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41385421/",
+    "title_zh": "镇静中跨受试者识别意识状态转换",
+    "topic": "精准麻醉；镇静深度",
+    "study_type": "脑电分类研究",
+    "description": "Deep-ConTrans 对丙泊酚和咪达唑仑镇静的三状态分类平均准确率分别为93.93%和97.42%。行为反应标签下的分类表现尚不能证明能预防术中知晓。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41385421/"
+      }
+    ],
+    "verification_scope": "PubMed 在线优先题录和摘要，历史补看",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "pubmed-41385421",
+    "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "biomedinformatics6050080",
+    "title": "Real-Time EEG-Based Anaesthesia Monitoring Using Neural Networks on Edge-AI Hardware",
+    "doi": "10.3390/biomedinformatics6050080",
+    "pmid": "",
+    "ingested_date": "2027-01-01",
+    "journal": "BioMedInformatics",
+    "date": "2026-09-24",
+    "source_url": "https://www.mdpi.com/2673-7426/6/5/80",
+    "title_zh": "在边缘硬件上实时运行麻醉脑电神经网络",
+    "topic": "精准麻醉；脑电监测",
+    "study_type": "工程验证",
+    "description": "跨受试者评估准确率为90%，网络量化至8位后在FPGA模块上运行。硬件可行性不能替代术中前瞻性临床验证。",
+    "status": "摘要已核验·未精读",
+    "source_type": "麻醉AI科研简报",
+    "needs_review": false,
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "期刊官网",
+        "url": "https://www.mdpi.com/2673-7426/6/5/80"
+      }
+    ],
+    "verification_scope": "出版商题录与摘要，未精读",
+    "dateKind": "在线发表日期",
+    "site_catalog_id": "biomedinformatics6050080",
+    "verifiedOn": "2027-01-01",
+    "brief_dates": [
+      "2026-12-31"
+    ],
+    "brief_date_sources": {
+      "2026-12-31": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2026-12-31"
+    ],
+    "selection_source": "麻醉AI科研简报"
   }
 ]

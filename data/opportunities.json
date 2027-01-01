@@ -64,7 +64,7 @@
         "url": "https://trialscreen-challenge.org/"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "deadline_timezone": "AoE",
     "verificationNote": "主会公告与征稿页确认日期和地点。旧挑战赛页会址和会期已由主会信息更正，23:59为原挑战赛时间表所列。",
     "id": "ieee-ichi-2027-papers",
@@ -112,7 +112,7 @@
         "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
     "needs_review": false,
     "category": "conference",
@@ -495,7 +495,7 @@
         "url": "https://miccai.org/2026/12/01/miccai-2027-abstract-deadline/"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
     "needs_review": false,
     "category": "conference",
@@ -1267,7 +1267,7 @@
         "url": "https://ichi2027.github.io/ICHI2027/"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "deadline_timezone": "AoE",
     "verificationNote": "主会确认报名已于12月18日截止，已报名队伍1月8日交系统。挑战赛页列出的华盛顿及会期与主会冲突，以主会公告为准。",
     "id": "ichi-2027-trialscreen",
@@ -1565,7 +1565,7 @@
         "url": "https://www.holdings.cas.cn/tzgg2015/202609/t20260916_8283567.html"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "2026-11-02 北京科委公告起点赛全年征集，独立于已截止企业领域赛。 北京市科委公告明确起点赛全年常态征集，无统一截止。",
     "site_catalog_id": "competition-zgc-qidian-2026",
     "brief_dates": [
@@ -1900,7 +1900,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1945,7 +1945,8 @@
       "2026-12-25",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "site_catalog_id": "shic",
     "provenance": [],
@@ -1971,7 +1972,8 @@
       "2026-12-25": "麻醉AI科研简报",
       "2026-12-28": "麻醉AI科研简报",
       "2026-12-29": "麻醉AI科研简报",
-      "2026-12-30": "麻醉AI科研简报"
+      "2026-12-30": "麻醉AI科研简报",
+      "2026-12-31": "麻醉AI科研简报"
     },
     "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。 官网索引确认第九届赛事，未确认北京赛区截止。",
     "regional_deadlines": {
@@ -2066,7 +2068,7 @@
         "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "site_catalog_id": "sca2027-late-breaking",
     "category": "conference",
     "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
@@ -2158,7 +2160,7 @@
       }
     ],
     "status": "open",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
     "needs_review": false,
     "brief_dates": [
@@ -2210,7 +2212,7 @@
         "url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "官网列明两轮可任选，普通轮截止2027-01-18；未列时区。",
     "needs_review": true,
     "category": "conference",
@@ -2264,7 +2266,7 @@
         "url": "https://meetings.iars.org/abstracts/submissions/"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "主办方核验：2027-01-19，时刻和时区未明示",
     "needs_review": true,
     "category": "conference",
@@ -2311,7 +2313,7 @@
         "url": "https://www.esicm.org/events/40th-annual-congress-copenhagen/"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "已核实开放日，第二日期的含义待确认。",
     "needs_review": true,
     "category": "conference",
@@ -2337,7 +2339,7 @@
         "url": "https://asm.anzca.edu.au/asm-call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "麻醉；疼痛；围术期",
@@ -2390,7 +2392,7 @@
         "url": "https://www.conferenceabstracts.com/uploads/documents/28147/2027TASAbstractSubmissionGuidelines-Late-BreakingResearch.pdf"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "胸科麻醉",
@@ -2445,7 +2447,7 @@
         "url": "https://www.auahq.org/assets/annual-meeting/2027/AUA_AM27_AbstractSubmissionGuidelines.pdf"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": "EST",
@@ -2459,7 +2461,8 @@
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "brief_date_sources": {
       "2026-12-23": "麻醉AI科研简报",
@@ -2469,7 +2472,8 @@
       "2026-12-27": "麻醉AI科研简报",
       "2026-12-28": "麻醉AI科研简报",
       "2026-12-29": "麻醉AI科研简报",
-      "2026-12-30": "麻醉AI科研简报"
+      "2026-12-30": "麻醉AI科研简报",
+      "2026-12-31": "麻醉AI科研简报"
     }
   },
   {
@@ -2500,7 +2504,7 @@
         "url": "https://members.fsahq.org/ap/Form/Fill/r4NNKSQP"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2537,7 +2541,7 @@
         "url": "https://asansc.com.au/call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2567,7 +2571,7 @@
         "url": "https://aua.memberclicks.net/index.php?catid=24%3Anewsletter-articles&id=451%3A2026-winter-educational-advisory-board-update&option=com_content&view=article"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "needs_review": true,
     "category": "conference",
     "topic": "麻醉",
@@ -2610,7 +2614,7 @@
         "url": "https://fana.memberclicks.net/fana-2027-sand-surf-anesthesia-symposium-abstract"
       }
     ],
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "sourceType": "独立检索",
     "category": "conference",
     "topic": "麻醉",
@@ -2647,7 +2651,7 @@
     "briefDateSources": {
       "2026-12-29": "麻醉AI科研简报"
     },
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "category": "conference",
     "topic": "麻醉",
     "source_url": "https://wcacongress.org/abstracts/",
@@ -2691,7 +2695,7 @@
     "briefDateSources": {
       "2026-12-29": "麻醉AI科研简报"
     },
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "category": "conference",
     "topic": "麻醉",
     "source_url": "https://wcacongress.org/abstracts/",
@@ -2732,7 +2736,7 @@
       }
     ],
     "verificationNote": "已核对官方规则和注册页，未见公告日。",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "sourceType": "独立检索",
     "needs_review": false,
     "category": "competition",
@@ -2766,7 +2770,7 @@
       }
     ],
     "verificationNote": "官网列明两项截止均不延期，公告日未列。",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "sourceType": "独立检索",
     "needs_review": false,
     "category": "conference",
@@ -2792,7 +2796,7 @@
     "summary": "2027年6月24日至25日召开，征集儿科麻醉研究、创新与临床经验。3月29日通知结果。",
     "takeaway": "按要求列明伦理审批信息。申请培训人员奖须核对报告人资格。",
     "verificationNote": "已核实学会投稿页及会议日程，未见公告日。",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "needs_review": false,
     "sourceType": "独立检索",
     "sources": [
@@ -2809,5 +2813,83 @@
     "topic": "儿科麻醉",
     "source_url": "https://www.apagbi.org.uk/apagbi-annual-scientific-meeting/submit-your-abstract",
     "description": "2027年6月24日至25日召开，征集儿科麻醉研究、创新与临床经验。3月29日通知结果。按要求列明伦理审批信息。申请培训人员奖须核对报告人资格。"
+  },
+  {
+    "deadline_timezone": null,
+    "date": null,
+    "deadline": "2027-01-03",
+    "topics": [
+      "生成式AI",
+      "智慧医疗"
+    ],
+    "needs_review": true,
+    "id": "genai-smarthealth-2027",
+    "title": "2027 International Conference on Generative AI Empowering Smart Healthcare",
+    "organizer": "广东省卫生信息网络协会",
+    "status": "open",
+    "deadlineLabel": "2027-01-03（官网未列时刻和时区）",
+    "region": "中国广州",
+    "format": "会议论文征集",
+    "summary": "1月9日在广州广东大厦举行。生成式AI临床应用及医疗研究可按征文通知投稿，1月5日通知录用，1月7日交终稿。",
+    "takeaway": "投稿前向会务组确认出版安排。",
+    "verificationNote": "已核主办方、会址和征文日程；公告日、出版与检索安排待核。",
+    "sources": [
+      {
+        "label": "征文通知",
+        "url": "https://ic-gaish.com/call-for-papers"
+      },
+      {
+        "label": "大会官网",
+        "url": "https://ic-gaish.com/"
+      }
+    ],
+    "verifiedOn": "2027-01-01",
+    "category": "conference",
+    "topic": "生成式AI",
+    "source_url": "https://ic-gaish.com/call-for-papers",
+    "description": "1月9日在广州广东大厦举行。生成式AI临床应用及医疗研究可按征文通知投稿，1月5日通知录用，1月7日交终稿。投稿前向会务组确认出版安排。",
+    "brief_dates": [
+      "2026-12-31"
+    ],
+    "brief_date_sources": {
+      "2026-12-31": "麻醉AI科研简报"
+    }
+  },
+  {
+    "deadline_timezone": null,
+    "date": "2026-12-30",
+    "deadline": null,
+    "topics": [
+      "临床决策支持"
+    ],
+    "needs_review": false,
+    "id": "grand-rounds-pod-20261218",
+    "title": "AI-Driven Decision Support to Prevent Postoperative Delirium",
+    "organizer": "NIH Pragmatic Trials Collaboratory Grand Rounds",
+    "event_date": "2026-12-18",
+    "status": "closed",
+    "deadlineLabel": "已结束，非征稿",
+    "region": "线上",
+    "format": "公开学术报告（非期刊论文）",
+    "summary": "Ira Hofer 报告术后谵妄预防研究：AI 能识别目标患者，但被动提示未能改变麻醉团队实践。",
+    "takeaway": "需同时评估提示采纳和结局测量，不能由识别能力推断干预获益。",
+    "verificationNote": "主办方报告纪要，12月18日演讲，12月30日发布。非论文，不计入精选篇数。",
+    "sources": [
+      {
+        "label": "Grand Rounds 纪要",
+        "url": "https://rethinkingclinicaltrials.org/news/grand-rounds-december-18-2026-ai-driven-decision-support-to-prevent-postoperative-delirium-ira-hofer-md/"
+      }
+    ],
+    "verifiedOn": "2027-01-01",
+    "category": "conference",
+    "topic": "临床决策支持",
+    "source_url": "https://rethinkingclinicaltrials.org/news/grand-rounds-december-18-2026-ai-driven-decision-support-to-prevent-postoperative-delirium-ira-hofer-md/",
+    "description": "Ira Hofer 报告术后谵妄预防研究：AI 能识别目标患者，但被动提示未能改变麻醉团队实践。需同时评估提示采纳和结局测量，不能由识别能力推断干预获益。",
+    "brief_dates": [
+      "2026-12-31"
+    ],
+    "brief_date_sources": {
+      "2026-12-31": "麻醉AI科研简报"
+    }
   }
 ]

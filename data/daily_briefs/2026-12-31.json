@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "brief_date": "2026-12-31",
+  "source": "麻醉AI科研简报",
+  "papers": [
+    {
+      "id": "biomedinformatics6050080",
+      "title": "Real-Time EEG-Based Anaesthesia Monitoring Using Neural Networks on Edge-AI Hardware",
+      "doi": "10.3390/biomedinformatics6050080",
+      "pmid": "",
+      "ingested_date": "2027-01-01",
+      "journal": "BioMedInformatics",
+      "date": "2026-09-24",
+      "source_url": "https://www.mdpi.com/2673-7426/6/5/80",
+      "title_zh": "在边缘硬件上实时运行麻醉脑电神经网络",
+      "topic": "精准麻醉；脑电监测",
+      "study_type": "工程验证",
+      "description": "跨受试者评估准确率为90%，网络量化至8位后在FPGA模块上运行。硬件可行性不能替代术中前瞻性临床验证。",
+      "status": "摘要已核验·未精读",
+      "source_type": "麻醉AI科研简报",
+      "needs_review": false,
+      "full_text_review_pending": true,
+      "sources": [
+        {
+          "label": "期刊官网",
+          "url": "https://www.mdpi.com/2673-7426/6/5/80"
+        }
+      ],
+      "verification_scope": "出版商题录与摘要，未精读",
+      "dateKind": "在线发表日期",
+      "site_catalog_id": "biomedinformatics6050080",
+      "verifiedOn": "2027-01-01",
+      "brief_dates": [
+        "2026-12-31"
+      ],
+      "brief_date_sources": {
+        "2026-12-31": "麻醉AI科研简报"
+      },
+      "selection_dates": [
+        "2026-12-31"
+      ],
+      "selection_source": "麻醉AI科研简报",
+      "selected": true
+    }
+  ],
+  "referenced_papers": [],
+  "competitions": [
+    {
+      "id": "competition_df92d1669e",
+      "title": "第九届智慧医疗创新大赛 · AI 与智慧医疗成果报名",
+      "organizer": "SHIC 全国智慧医疗创新大赛",
+      "journal": "SHIC 全国智慧医疗创新大赛",
+      "date": "",
+      "deadline": "",
+      "category": "competition",
+      "topic": "医疗大模型",
+      "description": "第九届于2026年9月启动，全国报名期为2026年9月至2027年4月，各分赛区分别截止。广东截至2027年1月15日，河北和天津截至2027年3月15日；安徽12月4日、深圳11月15日、四川11月8日、海南10月15日已过；北京尚未公布明确日期。官网提供报名表、路演PPT模板和项目承诺书。",
+      "source_url": "https://www.shic.org.cn/overview/",
+      "status": "open",
+      "historical_status": "deadline_unknown_or_disputed",
+      "archive": false,
+      "announcement_date": null,
+      "archive_review_required": false,
+      "verifiedOn": "2027-01-01",
+      "sources": [
+        {
+          "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "赛事官方入口",
+          "url": "https://www.shic.org.cn/"
+        },
+        {
+          "label": "2026-10-27官方概况复核",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "SHIC第九届官方概况、报名事项与分赛区截止表（2026-11-17核验）",
+          "url": "https://www.shic.org.cn/overview/"
+        },
+        {
+          "label": "组委会正式第一轮通知",
+          "url": "https://shic.org.cn/wp-content/uploads/sites/2/2020/10/%E7%AC%AC%E4%B9%9D%E5%B1%8A%E6%99%BA%E6%85%A7%E5%8C%BB%E7%96%97%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B%E7%AC%AC%E4%B8%80%E8%BD%AE%E9%80%9A%E7%9F%A50909V2%E7%9B%96%E7%AB%A0%E7%89%88.pdf"
+        }
+      ],
+      "deadlineLabel": "全国报名期2026-09至2027-04，按赛区通知；广东2027-01-15、河北/天津2027-03-15；北京待通知",
+      "format": "创新项目竞赛",
+      "brief_dates": [
+        "2026-10-27",
+        "2026-11-05",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "site_catalog_id": "shic",
+      "provenance": [],
+      "verification_attempted_on": "2026-12-06",
+      "verification_failure": null,
+      "brief_date_sources": {
+        "2026-10-27": "麻醉AI科研简报",
+        "2026-11-05": "麻醉AI科研简报",
+        "2026-12-05": "麻醉AI科研简报 ∪ 独立检索（主办方官网复核）",
+        "2026-12-06": "麻醉AI科研简报 ∪ 独立检索",
+        "2026-12-07": "独立检索精选；12月7日简报待生成/待对齐",
+        "2026-12-08": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-09": "麻醉AI科研简报 ∪ 独立核验",
+        "2026-12-15": "麻醉AI科研简报",
+        "2026-12-14": "麻醉AI科研简报",
+        "2026-12-17": "麻醉AI科研简报",
+        "2026-12-19": "麻醉AI科研简报",
+        "2026-12-20": "麻醉AI科研简报",
+        "2026-12-21": "麻醉AI科研简报",
+        "2026-12-22": "麻醉AI科研简报",
+        "2026-12-23": "麻醉AI科研简报",
+        "2026-12-24": "麻醉AI科研简报",
+        "2026-12-25": "麻醉AI科研简报",
+        "2026-12-28": "麻醉AI科研简报",
+        "2026-12-29": "麻醉AI科研简报",
+        "2026-12-30": "麻醉AI科研简报",
+        "2026-12-31": "麻醉AI科研简报"
+      },
+      "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。 官网索引确认第九届赛事，未确认北京赛区截止。",
+      "regional_deadlines": {
+        "深圳": "2026-11-15",
+        "安徽": "2026-12-04",
+        "广东": "2027-01-15",
+        "海南": "2026-10-15",
+        "河北": "2027-03-15",
+        "四川": "2026-11-08",
+        "天津": "2027-03-15",
+        "北京": null
+      },
+      "regional_deadlines_source": "https://www.shic.org.cn/overview/",
+      "verification_scope": "2026-12-06 SHIC第九届官方概况、报名规则、赛区截止表与材料下载页。",
+      "needs_review": false,
+      "opportunity_type": "competition"
+    }
+  ],
+  "conferences": [
+    {
+      "id": "aua2027-abstracts",
+      "title": "AUA 2027 · 美国大学麻醉医师协会年会科学摘要",
+      "organizer": "Association of University Anesthesiologists",
+      "date": null,
+      "status": "open",
+      "deadline": "2027-01-04",
+      "deadlineInstant": "2027-01-04T23:59:00-05:00",
+      "deadlineLabel": "2027-01-04 23:59 EST（北京1月5日12:59）",
+      "region": "美国休斯敦",
+      "format": "科学摘要、口头报告、墙报",
+      "topics": [
+        "麻醉",
+        "围术期"
+      ],
+      "summary": "4月2日至4日举行。面向学术麻醉研究，评选优秀摘要及口头报告，设现场墙报。",
+      "takeaway": "须指定一名现场报告人。",
+      "verificationNote": "会务页、现行指南及投稿系统均确认1月4日截止；公告日未明示。",
+      "sources": [
+        {
+          "label": "会议官网",
+          "url": "https://www.auahq.org/2027-annual-meeting"
+        },
+        {
+          "label": "投稿系统",
+          "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=WGLDANSI"
+        },
+        {
+          "label": "投稿指南",
+          "url": "https://www.auahq.org/assets/annual-meeting/2027/AUA_AM27_AbstractSubmissionGuidelines.pdf"
+        }
+      ],
+      "verifiedOn": "2027-01-01",
+      "category": "conference",
+      "topic": "麻醉",
+      "deadline_timezone": "EST",
+      "source_url": "https://www.auahq.org/2027-annual-meeting",
+      "description": "4月2日至4日举行。面向学术麻醉研究，评选优秀摘要及口头报告，设现场墙报。须指定一名现场报告人。",
+      "brief_dates": [
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "brief_date_sources": {
+        "2026-12-23": "麻醉AI科研简报",
+        "2026-12-24": "麻醉AI科研简报",
+        "2026-12-25": "麻醉AI科研简报",
+        "2026-12-26": "麻醉AI科研简报",
+        "2026-12-27": "麻醉AI科研简报",
+        "2026-12-28": "麻醉AI科研简报",
+        "2026-12-29": "麻醉AI科研简报",
+        "2026-12-30": "麻醉AI科研简报",
+        "2026-12-31": "麻醉AI科研简报"
+      }
+    },
+    {
+      "deadline_timezone": null,
+      "date": null,
+      "deadline": "2027-01-03",
+      "topics": [
+        "生成式AI",
+        "智慧医疗"
+      ],
+      "needs_review": true,
+      "id": "genai-smarthealth-2027",
+      "title": "2027 International Conference on Generative AI Empowering Smart Healthcare",
+      "organizer": "广东省卫生信息网络协会",
+      "status": "open",
+      "deadlineLabel": "2027-01-03（官网未列时刻和时区）",
+      "region": "中国广州",
+      "format": "会议论文征集",
+      "summary": "1月9日在广州广东大厦举行。生成式AI临床应用及医疗研究可按征文通知投稿，1月5日通知录用，1月7日交终稿。",
+      "takeaway": "投稿前向会务组确认出版安排。",
+      "verificationNote": "已核主办方、会址和征文日程；公告日、出版与检索安排待核。",
+      "sources": [
+        {
+          "label": "征文通知",
+          "url": "https://ic-gaish.com/call-for-papers"
+        },
+        {
+          "label": "大会官网",
+          "url": "https://ic-gaish.com/"
+        }
+      ],
+      "verifiedOn": "2027-01-01",
+      "category": "conference",
+      "topic": "生成式AI",
+      "source_url": "https://ic-gaish.com/call-for-papers",
+      "description": "1月9日在广州广东大厦举行。生成式AI临床应用及医疗研究可按征文通知投稿，1月5日通知录用，1月7日交终稿。投稿前向会务组确认出版安排。",
+      "brief_dates": [
+        "2026-12-31"
+      ],
+      "brief_date_sources": {
+        "2026-12-31": "麻醉AI科研简报"
+      }
+    },
+    {
+      "deadline_timezone": null,
+      "date": "2026-12-30",
+      "deadline": null,
+      "topics": [
+        "临床决策支持"
+      ],
+      "needs_review": false,
+      "id": "grand-rounds-pod-20261218",
+      "title": "AI-Driven Decision Support to Prevent Postoperative Delirium",
+      "organizer": "NIH Pragmatic Trials Collaboratory Grand Rounds",
+      "event_date": "2026-12-18",
+      "status": "closed",
+      "deadlineLabel": "已结束，非征稿",
+      "region": "线上",
+      "format": "公开学术报告（非期刊论文）",
+      "summary": "Ira Hofer 报告术后谵妄预防研究：AI 能识别目标患者，但被动提示未能改变麻醉团队实践。",
+      "takeaway": "需同时评估提示采纳和结局测量，不能由识别能力推断干预获益。",
+      "verificationNote": "主办方报告纪要，12月18日演讲，12月30日发布。非论文，不计入精选篇数。",
+      "sources": [
+        {
+          "label": "Grand Rounds 纪要",
+          "url": "https://rethinkingclinicaltrials.org/news/grand-rounds-december-18-2026-ai-driven-decision-support-to-prevent-postoperative-delirium-ira-hofer-md/"
+        }
+      ],
+      "verifiedOn": "2027-01-01",
+      "category": "conference",
+      "topic": "临床决策支持",
+      "source_url": "https://rethinkingclinicaltrials.org/news/grand-rounds-december-18-2026-ai-driven-decision-support-to-prevent-postoperative-delirium-ira-hofer-md/",
+      "description": "Ira Hofer 报告术后谵妄预防研究：AI 能识别目标患者，但被动提示未能改变麻醉团队实践。需同时评估提示采纳和结局测量，不能由识别能力推断干预获益。",
+      "brief_dates": [
+        "2026-12-31"
+      ],
+      "brief_date_sources": {
+        "2026-12-31": "麻醉AI科研简报"
+      }
+    }
+  ],
+  "selection_note": "1篇论文，不足3篇。另有1场术后谵妄报告单列于会议，非期刊论文。"
+}

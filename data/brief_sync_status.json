@@ -1,84 +1,51 @@
 {
   "schema_version": 1,
-  "brief_date": "2026-12-31",
+  "brief_date": "2027-01-01",
   "overall_status": "partial",
   "brief_status": "当日简报待生成/待对齐",
+  "independent_paper_ids": [
+    "pubmed-43258125",
+    "pubmed-43256801",
+    "pubmed-43255606",
+    "pubmed-43118171",
+    "pubmed-43088118",
+    "pubmed-43253823",
+    "pubmed-42418377",
+    "pubmed-41385421"
+  ],
   "selected_paper_ids": [],
   "referenced_paper_ids": [],
   "competition_ids": [],
   "conference_ids": [],
-  "independent_paper_ids": [
-    "pubmed-43253225",
-    "pubmed-43253216",
-    "pubmed-41790820",
-    "pubmed-42258106",
-    "pubmed-41910643",
-    "pubmed-42045572",
-    "pubmed-42802088",
-    "pubmed-42414171",
-    "pubmed-42986174"
-  ],
-  "independent_opportunity_ids": [
-    "wcpm2027-posters",
-    "miccai2027-papers",
-    "ichi-2027-trialscreen",
-    "competition-zgc-qidian-2026",
-    "competition_df92d1669e",
-    "sca2027-late-breaking",
-    "ijcai2027-ai-health",
-    "cas2027-abstracts",
-    "iars2027-late-breaking",
-    "esicm-lives-2027-abstracts",
-    "anzca2027-asm",
-    "tas2027-late-breaking",
-    "aua2027-abstracts",
-    "fsa2027-abstracts",
-    "asa-nsc-2027-kyoto",
-    "ieee-ichi-2027-papers",
-    "atm-human-in-loop-anesthesiology-2026",
-    "fana-2027-sand-surf-posters",
-    "wca2028-round-1",
-    "wca2028-round-2",
-    "esicm-datathon-2027",
-    "asra-acute-2027",
-    "apagbi-cpas-2027-abstracts"
-  ],
+  "independent_opportunity_ids": [],
   "sites": {
-    "status": "partial",
-    "revision": "8454c613-3753-4250-8671-235dbe5a00ba",
-    "independent_status": "success",
-    "verification": "已回读325篇、50项，独立更新及旧ID核对通过；当日简报待对齐。"
+    "status": "success",
+    "revision": "7f681f96-610b-4b06-8f37-3f8ef8ad3b7f"
   },
   "github": {
-    "status": "partial",
-    "independent_status": "success",
-    "data_commit": "43df7204a7e8706bb228fb4d62ee35111616c357",
-    "verification": "三文件提交回读一致，原条目全部保留，人工摘要文件SHA未变；当日简报待对齐。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "partial",
-    "independent_status": "success",
-    "verification": "主站1626篇、61项，两个入口指向主站，独立更新已公开；当日简报待对齐。"
+    "status": "partial"
   },
   "brief_catchup": {
-    "window_start": "2026-12-24",
-    "window_end": "2026-12-30",
-    "status": "success",
-    "scope": "7期交接条目与日期双端匹配"
+    "window_start": "2026-12-25",
+    "window_end": "2026-12-31",
+    "status": "partial"
   },
   "pending_items": [
     "当日简报待生成/待对齐",
     "北京赛区截止和FANA墙报日期冲突待核，ICHI配套挑战赛页仍有旧会址。",
-    "既往仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f"
+    "既往仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f",
+    "pubmed-43253823 期刊版本与预印本差异、pubmed-42418377具体日期、广州会议出版安排待核；部分PubMed直连失败，已改查出版商及索引。"
   ],
   "counts": {
     "site_added": 9,
     "site_updated": 0,
-    "github_added": 6,
-    "github_updated": 3,
-    "opportunities_added": 1,
-    "opportunities_updated": 22,
-    "auto_pubmed_added": 14
+    "github_added": 3,
+    "github_updated": 6,
+    "opportunities_added": 2,
+    "opportunities_updated": 23
   },
   "previous_syncs": [
     {
@@ -2075,6 +2042,97 @@
         "opportunities_added": 2,
         "opportunities_updated": 20,
         "auto_pubmed_added": 8
+      }
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2026-12-31",
+      "overall_status": "partial",
+      "brief_status": "1篇论文，不足3篇。另有1场术后谵妄报告单列于会议，非期刊论文。",
+      "selected_paper_ids": [
+        "biomedinformatics6050080"
+      ],
+      "referenced_paper_ids": [],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "aua2027-abstracts",
+        "genai-smarthealth-2027",
+        "grand-rounds-pod-20261218"
+      ],
+      "independent_paper_ids": [
+        "pubmed-43253225",
+        "pubmed-43253216",
+        "pubmed-41790820",
+        "pubmed-42258106",
+        "pubmed-41910643",
+        "pubmed-42045572",
+        "pubmed-42802088",
+        "pubmed-42414171",
+        "pubmed-42986174"
+      ],
+      "independent_opportunity_ids": [
+        "wcpm2027-posters",
+        "miccai2027-papers",
+        "ichi-2027-trialscreen",
+        "competition-zgc-qidian-2026",
+        "competition_df92d1669e",
+        "sca2027-late-breaking",
+        "ijcai2027-ai-health",
+        "cas2027-abstracts",
+        "iars2027-late-breaking",
+        "esicm-lives-2027-abstracts",
+        "anzca2027-asm",
+        "tas2027-late-breaking",
+        "aua2027-abstracts",
+        "fsa2027-abstracts",
+        "asa-nsc-2027-kyoto",
+        "ieee-ichi-2027-papers",
+        "atm-human-in-loop-anesthesiology-2026",
+        "fana-2027-sand-surf-posters",
+        "wca2028-round-1",
+        "wca2028-round-2",
+        "esicm-datathon-2027",
+        "asra-acute-2027",
+        "apagbi-cpas-2027-abstracts"
+      ],
+      "sites": {
+        "status": "partial",
+        "revision": "8454c613-3753-4250-8671-235dbe5a00ba",
+        "independent_status": "success",
+        "verification": "已回读325篇、50项，独立更新及旧ID核对通过；当日简报待对齐。"
+      },
+      "github": {
+        "status": "partial",
+        "independent_status": "success",
+        "data_commit": "43df7204a7e8706bb228fb4d62ee35111616c357",
+        "verification": "三文件提交回读一致，原条目全部保留，人工摘要文件SHA未变；当日简报待对齐。"
+      },
+      "frontend": {
+        "status": "partial",
+        "independent_status": "success",
+        "verification": "主站1626篇、61项，两个入口指向主站，独立更新已公开；当日简报待对齐。"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-24",
+        "window_end": "2026-12-30",
+        "status": "success",
+        "scope": "7期交接条目与日期双端匹配"
+      },
+      "pending_items": [
+        "当日简报待生成/待对齐",
+        "北京赛区截止和FANA墙报日期冲突待核，ICHI配套挑战赛页仍有旧会址。",
+        "既往仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f"
+      ],
+      "counts": {
+        "site_added": 9,
+        "site_updated": 0,
+        "github_added": 6,
+        "github_updated": 3,
+        "opportunities_added": 1,
+        "opportunities_updated": 22,
+        "auto_pubmed_added": 14
       }
     }
   ]
