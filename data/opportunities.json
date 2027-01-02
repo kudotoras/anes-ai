@@ -101,7 +101,7 @@
         "url": "https://trialscreen-challenge.org/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "deadline_timezone": "AoE",
     "verificationNote": "主会公告与征稿页确认日期和地点。旧挑战赛页会址和会期已由主会信息更正，23:59为原挑战赛时间表所列。",
     "id": "ieee-ichi-2027-papers",
@@ -149,7 +149,7 @@
         "url": "https://perioperativeworldcongress.com/news-call-for-abstracts-perioperative-2027.html"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "主办方核验：2027-02-15 23:59 UTC−5（北京时间2月16日12:59）",
     "needs_review": false,
     "category": "conference",
@@ -532,7 +532,7 @@
         "url": "https://miccai.org/2026/12/01/miccai-2027-abstract-deadline/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "官网核验公告日、平台开放日、摘要、审稿注册及全文期限。",
     "needs_review": false,
     "category": "conference",
@@ -1304,7 +1304,7 @@
         "url": "https://ichi2027.github.io/ICHI2027/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "deadline_timezone": "AoE",
     "verificationNote": "主会确认报名已于12月18日截止，已报名队伍1月8日交系统。挑战赛页列出的华盛顿及会期与主会冲突，以主会公告为准。",
     "id": "ichi-2027-trialscreen",
@@ -1602,7 +1602,7 @@
         "url": "https://www.holdings.cas.cn/tzgg2015/202609/t20260916_8283567.html"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "2026-11-02 北京科委公告起点赛全年征集，独立于已截止企业领域赛。 北京市科委公告明确起点赛全年常态征集，无统一截止。",
     "site_catalog_id": "competition-zgc-qidian-2026",
     "brief_dates": [
@@ -1937,7 +1937,7 @@
     "archive": false,
     "announcement_date": null,
     "archive_review_required": false,
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "sources": [
       {
         "label": "第九届官方概况、报名规则及通知下载（页面更新 2026-10-08）",
@@ -1984,7 +1984,8 @@
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "site_catalog_id": "shic",
     "provenance": [],
@@ -2012,7 +2013,8 @@
       "2026-12-29": "麻醉AI科研简报",
       "2026-12-30": "麻醉AI科研简报",
       "2026-12-31": "麻醉AI科研简报",
-      "2027-01-01": "麻醉AI科研简报"
+      "2027-01-01": "麻醉AI科研简报",
+      "2027-01-02": "麻醉AI科研简报"
     },
     "verificationNote": "主办方赛区表仍未列北京截止；广东2027年1月15日，河北及天津2027年3月15日。 主办方确认第九届拟于2027年6月总决赛，北京赛区截止仍待核。 官网索引确认第九届赛事，未确认北京赛区截止。",
     "regional_deadlines": {
@@ -2107,7 +2109,7 @@
         "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IIFKVPGV"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "site_catalog_id": "sca2027-late-breaking",
     "category": "conference",
     "source_url": "https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/",
@@ -2199,7 +2201,7 @@
       }
     ],
     "status": "open",
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "官方专题征稿完整页面核验；具体注册费用、评奖未核实。 官网确认全文及作者信息截止2027年1月11日。 官网确认全文截止1月11日23:59 AoE。",
     "needs_review": false,
     "brief_dates": [
@@ -2251,7 +2253,7 @@
         "url": "https://www.cas.ca/en/annual-meeting/cas-annual-meeting/call-for-abstracts"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "官网列明两轮可任选，普通轮截止2027-01-18；未列时区。",
     "needs_review": true,
     "category": "conference",
@@ -2305,7 +2307,7 @@
         "url": "https://meetings.iars.org/abstracts/submissions/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "主办方核验：2027-01-19，时刻和时区未明示",
     "needs_review": true,
     "category": "conference",
@@ -2352,7 +2354,7 @@
         "url": "https://www.esicm.org/events/40th-annual-congress-copenhagen/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "已核实开放日，第二日期的含义待确认。",
     "needs_review": true,
     "category": "conference",
@@ -2378,7 +2380,7 @@
         "url": "https://asm.anzca.edu.au/asm-call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "麻醉；疼痛；围术期",
@@ -2431,7 +2433,7 @@
         "url": "https://www.conferenceabstracts.com/uploads/documents/28147/2027TASAbstractSubmissionGuidelines-Late-BreakingResearch.pdf"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "verificationNote": "已核对官方投稿页面及截止时区，公告日未确认。",
     "category": "conference",
     "topic": "胸科麻醉",
@@ -2486,7 +2488,7 @@
         "url": "https://www.auahq.org/assets/annual-meeting/2027/AUA_AM27_AbstractSubmissionGuidelines.pdf"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": "EST",
@@ -2502,7 +2504,8 @@
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "brief_date_sources": {
       "2026-12-23": "麻醉AI科研简报",
@@ -2514,7 +2517,8 @@
       "2026-12-29": "麻醉AI科研简报",
       "2026-12-30": "麻醉AI科研简报",
       "2026-12-31": "麻醉AI科研简报",
-      "2027-01-01": "麻醉AI科研简报"
+      "2027-01-01": "麻醉AI科研简报",
+      "2027-01-02": "麻醉AI科研简报"
     }
   },
   {
@@ -2545,7 +2549,7 @@
         "url": "https://members.fsahq.org/ap/Form/Fill/r4NNKSQP"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2582,7 +2586,7 @@
         "url": "https://asansc.com.au/call-for-abstracts/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "category": "conference",
     "topic": "麻醉",
     "deadline_timezone": null,
@@ -2612,7 +2616,7 @@
         "url": "https://aua.memberclicks.net/index.php?catid=24%3Anewsletter-articles&id=451%3A2026-winter-educational-advisory-board-update&option=com_content&view=article"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "needs_review": true,
     "category": "conference",
     "topic": "麻醉",
@@ -2631,9 +2635,9 @@
     "title": "FANA 2027 Sand & Surf Anesthesia Symposium · 墙报征集",
     "organizer": "Florida Association of Nurse Anesthesiology",
     "date": null,
-    "status": "open",
+    "status": "unknown",
     "deadline": "2027-01-22",
-    "deadlineLabel": "墙报专页列2027年1月22日，普通征稿页列1月1日，时区未明，建议1月1日前确认",
+    "deadlineLabel": "墙报专页列2027-01-22，综合页列2027-01-01（已过），时区未明，开放状态待确认",
     "deadline_timezone": null,
     "region": "美国奥兰多",
     "format": "墙报",
@@ -2655,7 +2659,7 @@
         "url": "https://fana.memberclicks.net/fana-2027-sand-surf-anesthesia-symposium-abstract"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "sourceType": "独立检索",
     "category": "conference",
     "topic": "麻醉",
@@ -2692,7 +2696,7 @@
     "briefDateSources": {
       "2026-12-29": "麻醉AI科研简报"
     },
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "category": "conference",
     "topic": "麻醉",
     "source_url": "https://wcacongress.org/abstracts/",
@@ -2736,7 +2740,7 @@
     "briefDateSources": {
       "2026-12-29": "麻醉AI科研简报"
     },
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "category": "conference",
     "topic": "麻醉",
     "source_url": "https://wcacongress.org/abstracts/",
@@ -2777,7 +2781,7 @@
       }
     ],
     "verificationNote": "已核对官方规则和注册页，未见公告日。",
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "sourceType": "独立检索",
     "needs_review": false,
     "category": "competition",
@@ -2811,7 +2815,7 @@
       }
     ],
     "verificationNote": "官网列明两项截止均不延期，公告日未列。",
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "sourceType": "独立检索",
     "needs_review": false,
     "category": "conference",
@@ -2837,7 +2841,7 @@
     "summary": "2027年6月24日至25日召开，征集儿科麻醉研究、创新与临床经验。3月29日通知结果。",
     "takeaway": "按要求列明伦理审批信息。申请培训人员奖须核对报告人资格。",
     "verificationNote": "已核实学会投稿页及会议日程，未见公告日。",
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "needs_review": false,
     "sourceType": "独立检索",
     "sources": [
@@ -2884,18 +2888,20 @@
         "url": "https://ic-gaish.com/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "category": "conference",
     "topic": "生成式AI",
     "source_url": "https://ic-gaish.com/call-for-papers",
     "description": "1月9日在广州广东大厦举行。生成式AI临床应用及医疗研究可按征文通知投稿，1月5日通知录用，1月7日交终稿。投稿前向会务组确认出版安排。",
     "brief_dates": [
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "brief_date_sources": {
       "2026-12-31": "麻醉AI科研简报",
-      "2027-01-01": "麻醉AI科研简报"
+      "2027-01-01": "麻醉AI科研简报",
+      "2027-01-02": "麻醉AI科研简报"
     }
   },
   {
@@ -2916,9 +2922,9 @@
       "多模态分析",
       "可信AI"
     ],
-    "summary": "大会7月5日至8日举行。征集原创医学AI方法、系统和应用研究，包括多模态分析及临床评估。",
+    "summary": "大会7月5日至8日举行。征集原创医学AI方法、系统和应用研究，包括多模态分析及临床评估。 长文最多10页，短文与演示论文最多5页，均含参考文献。按LNCS模板提交，录用后纳入Springer LNAI论文集。",
     "takeaway": "先交摘要，随后提交全文；投稿应说明方法创新与医疗应用价值。",
-    "verificationNote": "官网确认两阶段截止及AoE时区，11月2日为开放投稿日，未见公告发布日期。",
+    "verificationNote": "官网确认两阶段截止及AoE时区，11月2日为开放投稿日，未见公告发布日期。 已复核三类篇幅与出版规则。",
     "needs_review": false,
     "sources": [
       {
@@ -2930,16 +2936,84 @@
         "url": "https://aime27.aimedicine.info/"
       }
     ],
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "category": "conference",
     "topic": "医学人工智能",
     "source_url": "https://aime27.aimedicine.info/call-for-papers/",
-    "description": "大会7月5日至8日举行。征集原创医学AI方法、系统和应用研究，包括多模态分析及临床评估。先交摘要，随后提交全文；投稿应说明方法创新与医疗应用价值。",
+    "description": "大会7月5日至8日举行。征集原创医学AI方法、系统和应用研究，包括多模态分析及临床评估。 长文最多10页，短文与演示论文最多5页，均含参考文献。按LNCS模板提交，录用后纳入Springer LNAI论文集。先交摘要，随后提交全文；投稿应说明方法创新与医疗应用价值。",
     "brief_dates": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "brief_date_sources": {
-      "2027-01-01": "麻醉AI科研简报"
+      "2027-01-01": "麻醉AI科研简报",
+      "2027-01-02": "麻醉AI科研简报"
     }
+  },
+  {
+    "organizer": "AIME 2027 组委会",
+    "date": null,
+    "status": "open",
+    "deadline_timezone": "AoE (UTC-12)",
+    "region": "荷兰阿姆斯特丹",
+    "topics": [
+      "医学人工智能"
+    ],
+    "needs_review": false,
+    "verifiedOn": "2027-01-02",
+    "verificationNote": "已核官方征稿、截止日期及AoE时区；未见公告发布日期或精确时刻。",
+    "id": "aime-2027-dc",
+    "title": "AIME 2027 Doctoral Consortium",
+    "deadline": "2027-03-31",
+    "deadlineLabel": "2027-03-31（AoE，UTC−12）",
+    "format": "博士生研讨会",
+    "summary": "7月5日举办，征集医学AI博士研究计划，2000–2500词，约4–5页。可由学生独署或与导师署名，并提出希望讨论的问题。",
+    "takeaway": "拟选约6项，每项配两名学术导师。入选稿件收入研讨会资料。",
+    "sources": [
+      {
+        "label": "博士生研讨会征稿",
+        "url": "https://aime27.aimedicine.info/call-for-dc/"
+      }
+    ],
+    "category": "conference",
+    "topic": "医学人工智能",
+    "source_url": "https://aime27.aimedicine.info/call-for-dc/",
+    "description": "7月5日举办，征集医学AI博士研究计划，2000–2500词，约4–5页。可由学生独署或与导师署名，并提出希望讨论的问题。拟选约6项，每项配两名学术导师。入选稿件收入研讨会资料。",
+    "brief_dates": [
+      "2027-01-02"
+    ],
+    "brief_date_sources": {
+      "2027-01-02": "麻醉AI科研简报"
+    }
+  },
+  {
+    "organizer": "AIME 2027 组委会",
+    "date": null,
+    "status": "open",
+    "deadline_timezone": "AoE (UTC-12)",
+    "region": "荷兰阿姆斯特丹",
+    "topics": [
+      "医学人工智能"
+    ],
+    "needs_review": false,
+    "verifiedOn": "2027-01-02",
+    "verificationNote": "已核官方征稿、截止日期及AoE时区；未见公告发布日期或精确时刻。",
+    "id": "aime-2027-journal-first",
+    "title": "AIME 2027 Journal First Track",
+    "deadline": "2027-04-04",
+    "deadlineLabel": "2027-04-04（AoE，UTC−12）",
+    "format": "已接收期刊成果展示征集",
+    "summary": "通常面向2025年10月1日至2027年3月31日获期刊接收的原创医学AI论文。提交不超过两页的英文PDF，列明论文、摘要、会议相关性及原文链接。",
+    "takeaway": "不接受既往会议论文的期刊扩展版，也不可在其他会议同类通道已展示或在审。",
+    "sources": [
+      {
+        "label": "Journal First 征集",
+        "url": "https://aime27.aimedicine.info/call-for-papers/call-for-jf/"
+      }
+    ],
+    "category": "conference",
+    "topic": "医学人工智能",
+    "source_url": "https://aime27.aimedicine.info/call-for-papers/call-for-jf/",
+    "description": "通常面向2025年10月1日至2027年3月31日获期刊接收的原创医学AI论文。提交不超过两页的英文PDF，列明论文、摘要、会议相关性及原文链接。不接受既往会议论文的期刊扩展版，也不可在其他会议同类通道已展示或在审。"
   }
 ]

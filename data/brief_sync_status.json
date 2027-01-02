@@ -1,22 +1,24 @@
 {
   "schema_version": 1,
-  "brief_date": "2027-01-01",
-  "overall_status": "success",
-  "brief_status": "当日简报3篇均已收录，补标原条目。髋部骨折研究新增正式卷期信息。",
+  "brief_date": "2027-01-02",
+  "overall_status": "partial",
+  "brief_status": "按简报合并两项HPI随机试验及一篇决策综述，沿用原记录。",
   "independent_paper_ids": [
-    "pubmed-43258125",
-    "pubmed-43256801",
-    "pubmed-43255606",
-    "pubmed-43118171",
-    "pubmed-43088118",
-    "pubmed-43253823",
-    "pubmed-42418377",
-    "pubmed-41385421"
+    "pubmed-41701784",
+    "pubmed-40006379",
+    "pubmed-31107260",
+    "pubmed-38558038",
+    "pubmed-43261594",
+    "pubmed-43260369",
+    "pubmed-43259709",
+    "pubmed-43261216",
+    "pubmed-43261334",
+    "pubmed-43259038"
   ],
   "selected_paper_ids": [
-    "pubmed-43191626",
-    "pubmed-42268736",
-    "pubmed-42549798"
+    "pubmed-42617035",
+    "legacy-4",
+    "doi-10-3389-fmed-2026-1984028"
   ],
   "referenced_paper_ids": [],
   "competition_ids": [
@@ -25,41 +27,41 @@
   "conference_ids": [
     "aua2027-abstracts",
     "genai-smarthealth-2027",
-    "aime-2027-papers"
+    "aime-2027-papers",
+    "aime-2027-dc"
   ],
-  "independent_opportunity_ids": [],
+  "independent_opportunity_ids": [
+    "aime-2027-journal-first"
+  ],
   "sites": {
     "status": "success",
-    "revision": "8eafd299-23a2-42c2-b298-e86d0c363b16",
-    "verification": "2027-01-01回读334篇、53项，旧ID完整，简报条目及日期核对通过。"
+    "revision": "155d01a8-fefe-49d6-8ab6-5748f8e6a98c"
   },
   "github": {
-    "status": "success",
-    "data_commit": "242ea8befb777a59c44fee72250ca0832fa3f443",
-    "verification": "已回读目录、历史与交接，人工摘要SHA不变。"
+    "status": "partial"
   },
   "frontend": {
-    "status": "success",
-    "verification": "2027-01-01公开目录1646篇、64项，两期交接及精选ID已回读。"
+    "status": "partial"
   },
   "brief_catchup": {
-    "window_start": "2026-12-26",
-    "window_end": "2027-01-01",
-    "status": "success"
+    "window_start": "2026-12-27",
+    "window_end": "2027-01-02",
+    "status": "partial"
   },
   "pending_items": [
     "北京赛区截止和FANA墙报日期冲突待核，ICHI配套挑战赛页仍有旧会址。",
     "既往仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f",
-    "pubmed-43253823 期刊版本与预印本差异、pubmed-42418377具体日期、广州会议出版安排待核；部分PubMed直连失败，已改查出版商及索引。"
+    "pubmed-43253823 期刊版本与预印本差异、pubmed-42418377具体日期、广州会议出版安排待核；部分PubMed直连失败，已改查出版商及索引。",
+    "pubmed-43259038 摘要与在线日、pubmed-43261334 在线日、pubmed-43259709 预印本后续版本待核。"
   ],
   "counts": {
-    "site_added": 9,
+    "site_added": 10,
     "site_updated": 3,
-    "github_added": 3,
+    "github_added": 4,
     "github_updated": 9,
-    "opportunities_added": 3,
-    "opportunities_updated": 23,
-    "auto_pubmed_added": 17
+    "opportunities_added": 2,
+    "opportunities_updated": 25,
+    "auto_pubmed_added": 0
   },
   "previous_syncs": [
     {
@@ -2148,6 +2150,70 @@
         "auto_pubmed_added": 14
       },
       "catchup_date": "2027-01-01"
+    },
+    {
+      "schema_version": 1,
+      "brief_date": "2027-01-01",
+      "overall_status": "success",
+      "brief_status": "当日简报3篇均已收录，补标原条目。髋部骨折研究新增正式卷期信息。",
+      "independent_paper_ids": [
+        "pubmed-43258125",
+        "pubmed-43256801",
+        "pubmed-43255606",
+        "pubmed-43118171",
+        "pubmed-43088118",
+        "pubmed-43253823",
+        "pubmed-42418377",
+        "pubmed-41385421"
+      ],
+      "selected_paper_ids": [
+        "pubmed-43191626",
+        "pubmed-42268736",
+        "pubmed-42549798"
+      ],
+      "referenced_paper_ids": [],
+      "competition_ids": [
+        "competition_df92d1669e"
+      ],
+      "conference_ids": [
+        "aua2027-abstracts",
+        "genai-smarthealth-2027",
+        "aime-2027-papers"
+      ],
+      "independent_opportunity_ids": [],
+      "sites": {
+        "status": "success",
+        "revision": "8eafd299-23a2-42c2-b298-e86d0c363b16",
+        "verification": "2027-01-01回读334篇、53项，旧ID完整，简报条目及日期核对通过。"
+      },
+      "github": {
+        "status": "success",
+        "data_commit": "242ea8befb777a59c44fee72250ca0832fa3f443",
+        "verification": "已回读目录、历史与交接，人工摘要SHA不变。"
+      },
+      "frontend": {
+        "status": "success",
+        "verification": "2027-01-01公开目录1646篇、64项，两期交接及精选ID已回读。"
+      },
+      "brief_catchup": {
+        "window_start": "2026-12-26",
+        "window_end": "2027-01-01",
+        "status": "success"
+      },
+      "pending_items": [
+        "北京赛区截止和FANA墙报日期冲突待核，ICHI配套挑战赛页仍有旧会址。",
+        "既往仅核题录：pubmed-41427628、pubmed-42968671、paper_36d17b0ee38f",
+        "pubmed-43253823 期刊版本与预印本差异、pubmed-42418377具体日期、广州会议出版安排待核；部分PubMed直连失败，已改查出版商及索引。"
+      ],
+      "counts": {
+        "site_added": 9,
+        "site_updated": 3,
+        "github_added": 3,
+        "github_updated": 9,
+        "opportunities_added": 3,
+        "opportunities_updated": 23,
+        "auto_pubmed_added": 17
+      }
     }
   ]
 }
