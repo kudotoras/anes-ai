@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "brief_date": "2027-01-02",
-  "overall_status": "partial",
+  "overall_status": "success",
   "brief_status": "按简报合并两项HPI随机试验及一篇决策综述，沿用原记录。",
   "independent_paper_ids": [
     "pubmed-41701784",
@@ -35,18 +35,22 @@
   ],
   "sites": {
     "status": "success",
-    "revision": "155d01a8-fefe-49d6-8ab6-5748f8e6a98c"
+    "revision": "155d01a8-fefe-49d6-8ab6-5748f8e6a98c",
+    "verification": "344篇、55项；新增和更新逐项回读一致，旧ID全部保留。"
   },
   "github": {
-    "status": "partial"
+    "status": "success",
+    "data_commit": "8939e9aa1ce31d240889ec95cf516cc51e9f30dd",
+    "verification": "6份数据提交回读一致。自动收录后1667篇、66项；旧ID和人工精读摘要保留。"
   },
   "frontend": {
-    "status": "partial"
+    "status": "success",
+    "verification": "公开数据1667篇、66项，交接精选3篇、比赛1项、会议4项。"
   },
   "brief_catchup": {
     "window_start": "2026-12-27",
     "window_end": "2027-01-02",
-    "status": "partial"
+    "status": "success"
   },
   "pending_items": [
     "北京赛区截止和FANA墙报日期冲突待核，ICHI配套挑战赛页仍有旧会址。",
@@ -61,7 +65,7 @@
     "github_updated": 9,
     "opportunities_added": 2,
     "opportunities_updated": 25,
-    "auto_pubmed_added": 0
+    "auto_pubmed_added": 17
   },
   "previous_syncs": [
     {
