@@ -100,6 +100,21 @@
     "ingested_date": "2026-12-31"
   },
   {
+    "id": "pubmed-43265349",
+    "pmid": "43265349",
+    "doi": "10.1097/CCE.0000000000001542",
+    "title": "Clinical Artificial Intelligence Along the Perioperative Trajectory: Adding Time to the Clinician-Builder Framework.",
+    "title_zh": "",
+    "journal": "Critical care explorations",
+    "date": "2027-01-01",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43265349/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
     "id": "pubmed-43000120",
     "pmid": "43000120",
     "doi": "10.1111/aas.70389",
@@ -220,6 +235,81 @@
     "ingested_date": "2026-12-23"
   },
   {
+    "id": "pubmed-43263703",
+    "pmid": "43263703",
+    "doi": "10.1016/j.medcli.2026.107703",
+    "title": "Digital technologies for delirium care in hospitalized older adults: From prevention to continuous monitoring.",
+    "title_zh": "",
+    "journal": "Medicina clinica",
+    "date": "2026-12-31",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43263703/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
+    "id": "pubmed-43262785",
+    "pmid": "43262785",
+    "doi": "10.1016/j.clinsp.2026.101271",
+    "title": "Development and temporal external validation of an interpretable random forest model for predicting 48-hour progression to sepsis in elderly emergency department patients with urinary tract infection.",
+    "title_zh": "",
+    "journal": "Clinics (Sao Paulo, Brazil)",
+    "date": "2026-12-31",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43262785/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
+    "id": "pubmed-43263523",
+    "pmid": "43263523",
+    "doi": "10.1136/bmjopen-2026-125758",
+    "title": "Identifying anatomical-clinical-biological profiles in chronic rhinosinusitis with nasal polyps: protocol for the PREDICTO-POLYP French multicentre observational prospective study.",
+    "title_zh": "",
+    "journal": "BMJ open",
+    "date": "2026-12-31",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43263523/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
+    "id": "pubmed-43263436",
+    "pmid": "43263436",
+    "doi": "10.1016/j.remnie.2026.500365",
+    "title": "Association of Pretreatment 18F-FDG PET/CT Radiomic Features With Histopathological Response Patterns in Rectal Cancer: A Multicenter Machine Learning Study.",
+    "title_zh": "",
+    "journal": "Revista espanola de medicina nuclear e imagen molecular",
+    "date": "2026-12-31",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43263436/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
+    "id": "pubmed-43263719",
+    "pmid": "43263719",
+    "doi": "10.1016/j.bja.2026.10.046",
+    "title": "Preoperative electrocardiography for predicting cardiovascular events after noncardiac surgery: calibration and clinical context before deployment. Comment on Br J Anaesth 2026; 137: 1006-16.",
+    "title_zh": "",
+    "journal": "British journal of anaesthesia",
+    "date": "2026-12-31",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43263719/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
     "id": "pubmed-43258125",
     "pmid": "43258125",
     "doi": "10.2196/94523",
@@ -288,6 +378,21 @@
     "site_catalog_id": "pubmed-43259038",
     "verifiedOn": "2027-01-02",
     "needs_review": true
+  },
+  {
+    "id": "pubmed-43262728",
+    "pmid": "43262728",
+    "doi": "10.1016/j.suronc.2026.102641",
+    "title": "Frailty-stress coupling predicts severe complications after gastrectomy in older adults: An explainable multicenter machine-learning study.",
+    "title_zh": "",
+    "journal": "Surgical oncology",
+    "date": "2026-12-30",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43262728/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
   },
   {
     "id": "pubmed-43251881",
@@ -432,6 +537,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43263101",
+    "pmid": "43263101",
+    "doi": "10.1016/j.artmed.2026.103616",
+    "title": "RLHG: A reinforcement learning framework with LLM guidance for interpretable biomedical hypothesis generation.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-12-29",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43263101/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
   },
   {
     "id": "pubmed-43245328",
@@ -1021,6 +1141,36 @@
     "ingested_date": "2026-12-29"
   },
   {
+    "id": "pubmed-43263103",
+    "pmid": "43263103",
+    "doi": "10.1016/j.artmed.2026.103605",
+    "title": "When to act: Causal methods for the timing of ICU treatment decisions - A scoping review.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-12-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43263103/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
+    "id": "pubmed-43262889",
+    "pmid": "43262889",
+    "doi": "10.1016/j.ijmedinf.2026.106890",
+    "title": "CT radiomics for prognosis prediction in resected Non-Small cell lung cancer.",
+    "title_zh": "",
+    "journal": "International journal of medical informatics",
+    "date": "2026-12-24",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43262889/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
     "id": "pubmed-43230885",
     "pmid": "43230885",
     "doi": "10.1002/aorn.70213",
@@ -1463,6 +1613,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2027-01-01"
+  },
+  {
+    "id": "pubmed-43263102",
+    "pmid": "43263102",
+    "doi": "10.1016/j.artmed.2026.103596",
+    "title": "Enhanced mortality prediction through a unified explainable AI framework in end-stage liver disease and hepatocellular carcinoma.",
+    "title_zh": "",
+    "journal": "Artificial intelligence in medicine",
+    "date": "2026-12-23",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43263102/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
   },
   {
     "id": "pubmed-43223750",
@@ -2804,6 +2969,51 @@
     "site_catalog_id": "pubmed-43212456",
     "selected": false,
     "full_text_review_pending": true
+  },
+  {
+    "id": "pubmed-43264155",
+    "pmid": "43264155",
+    "doi": "10.3389/fneur.2026.1951091",
+    "title": "Development and external validation of an interpretable machine learning model for pneumonia risk stratification in critically ill patients with spontaneous intracerebral hemorrhage: a multicenter study.",
+    "title_zh": "",
+    "journal": "Frontiers in neurology",
+    "date": "2026-12-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43264155/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
+    "id": "pubmed-43264118",
+    "pmid": "43264118",
+    "doi": "10.3389/fmed.2026.2009354",
+    "title": "Machine learning models for predicting ICU mortality in subacute ischemic stroke using data from the first 48 h of intensive care.",
+    "title_zh": "",
+    "journal": "Frontiers in medicine",
+    "date": "2026-12-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43264118/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
+    "id": "pubmed-43264580",
+    "pmid": "43264580",
+    "doi": "10.3389/fnagi.2026.1982366",
+    "title": "A narrative review of frontier prevention and improvement strategies of perioperative neurocognitive disorder.",
+    "title_zh": "",
+    "journal": "Frontiers in aging neuroscience",
+    "date": "2026-12-17",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43264580/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
   },
   {
     "id": "pubmed-43196579",
@@ -5901,6 +6111,21 @@
     "verifiedOn": "2026-12-30"
   },
   {
+    "id": "pubmed-43264879",
+    "pmid": "43264879",
+    "doi": "10.1016/j.bas.2026.107765",
+    "title": "The good neurosurgeon: A decalogue of professionalism, ethics, and humanism in neurosurgery.",
+    "title_zh": "",
+    "journal": "Brain & spine",
+    "date": "2026-12-08",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43264879/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
+  },
+  {
     "id": "pubmed-43147239",
     "pmid": "43147239",
     "doi": "10.1007/s00134-026-08679-w",
@@ -6313,6 +6538,21 @@
     "dateKind": "出版商在线发表日期",
     "verifiedOn": "2026-12-29",
     "site_catalog_id": "pubmed-43098531"
+  },
+  {
+    "id": "pubmed-43259807",
+    "pmid": "43259807",
+    "doi": "10.64898/2026.12.03.26369592",
+    "title": "Protocol for a cluster-randomized trial of an artificial intelligence clinical decision support tool for preoperative blood management.",
+    "title_zh": "",
+    "journal": "medRxiv : the preprint server for health sciences",
+    "date": "2026-12-05",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259807/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
   },
   {
     "id": "pubmed-43138101",
@@ -10990,6 +11230,21 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-12-05"
+  },
+  {
+    "id": "pubmed-43264490",
+    "pmid": "43264490",
+    "doi": "10.21037/jss-2026-0102",
+    "title": "Machine learning-derived predictive risk factors for adverse outcomes after lumbar spine surgery: a systematic review and proposed conceptual framework for prospective validation.",
+    "title_zh": "",
+    "journal": "Journal of spine surgery (Hong Kong)",
+    "date": "2026-11-19",
+    "topic": "自动题录",
+    "study_type": "未人工精读",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43264490/",
+    "status": "PubMed 自动收录·待人工精读",
+    "origin": "PubMed",
+    "ingested_date": "2027-01-02"
   },
   {
     "id": "doi-10.1038-s41598-026-80974-4",
@@ -23845,65 +24100,6 @@
     "ingested_date": "2026-12-29"
   },
   {
-    "id": "legacy-4",
-    "title": "Hypotension Prediction Index versus High Mean Arterial Pressure Target for Preventing Intraoperative Hypotension: A Randomized Controlled Trial.",
-    "title_zh": "HPI 预警与较高 MAP 目标：直接比较两种低血压预防策略",
-    "journal": "Anesthesiology",
-    "date": "2026-08-17",
-    "topic": "血流动力学与低血压 / 临床部署、监管与人机协作",
-    "study_type": "随机对照试验",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42606079/",
-    "status": "摘要已核验·未精读",
-    "origin": "原站目录恢复；站点核验目录",
-    "description": "双中心开放随机试验纳入100例成人。HPI≥85触发干预与MAP≤73 mmHg触发干预相比，MAP低于65 mmHg的时间加权平均低血压分别为0.07和0.16 mmHg（P=0.119）。未证实HPI策略优于主动管理较高MAP目标；优效性未达标不能据此判定两者等效。",
-    "link_kind": "original",
-    "categories": [
-      "血流动力学与低血压",
-      "临床部署、监管与人机协作"
-    ],
-    "archive": true,
-    "archive_review_required": false,
-    "archive_id": "paper_d7dd0e0af198",
-    "brief_dates": [
-      "2027-01-02"
-    ],
-    "pmid": "42606079",
-    "doi": "10.1097/ALN.0000000000006335",
-    "verifiedOn": "2027-01-02",
-    "verification": "PubMed 题录和摘要，未精读",
-    "sources": [
-      {
-        "label": "PubMed 原始题录",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42606079/"
-      }
-    ],
-    "dateKind": "PubMed 在线发表；正式刊期2026-12-01",
-    "stage": "临床干预试验",
-    "domains": [
-      "麻醉",
-      "围术期"
-    ],
-    "methods": [
-      "HPI",
-      "机器学习",
-      "MAP"
-    ],
-    "site_catalog_id": "hpi-rct",
-    "provenance": [],
-    "source_type": "麻醉AI科研简报",
-    "full_text_review_pending": true,
-    "verification_scope": "PubMed 题录和摘要，未精读",
-    "needs_review": false,
-    "issue_date": "2026-12-01",
-    "brief_date_sources": {
-      "2027-01-02": "麻醉AI科研简报"
-    },
-    "selection_dates": [
-      "2027-01-02"
-    ],
-    "selection_source": "麻醉AI科研简报"
-  },
-  {
     "id": "paper_3842eb2749c5",
     "title": "A scalable method for validated data extraction from electronic health records with large language models",
     "title_zh": "可扩展病历抽取：结构化实体关系＋证据支持的清单核验",
@@ -27814,6 +28010,63 @@
     "ingested_date": "2026-12-01"
   },
   {
+    "id": "legacy-4",
+    "title": "Hypotension Prediction Index versus High Mean Arterial Pressure Target for Preventing Intraoperative Hypotension: A Randomized Controlled Trial.",
+    "title_zh": "HPI 预警与较高 MAP 目标：直接比较两种低血压预防策略",
+    "journal": "Anesthesiology",
+    "date": "2026-08-17",
+    "topic": "血流动力学与低血压 / 临床部署、监管与人机协作",
+    "study_type": "随机对照试验",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42606079/",
+    "status": "历史来源曾核验·需检查时效",
+    "origin": "原站目录恢复；站点核验目录",
+    "description": "一项随机试验比较 HPI 预警与较高平均动脉压目标策略，用于预防术中低血压。提供了“算法相对简单临床策略是否有增量价值”的直接比较线索。\n\n本版核验了题录、期刊、日期和摘要背景。详细结局及统计结果请以原文为准。适合从主动比较策略的角度阅读，而不只看模型预测性能。",
+    "link_kind": "original",
+    "categories": [
+      "血流动力学与低血压",
+      "临床部署、监管与人机协作"
+    ],
+    "archive": true,
+    "archive_review_required": false,
+    "archive_id": "paper_d7dd0e0af198",
+    "brief_dates": [],
+    "pmid": "42606079",
+    "doi": "10.1097/ALN.0000000000006335",
+    "verifiedOn": "2027-01-02",
+    "verification": "PubMed 题录和摘要，未精读",
+    "sources": [
+      {
+        "label": "PubMed 原始题录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42606079/"
+      }
+    ],
+    "dateKind": "PubMed 在线发表；正式刊期2026-12-01",
+    "stage": "临床干预试验",
+    "domains": [
+      "麻醉",
+      "围术期"
+    ],
+    "methods": [
+      "HPI",
+      "机器学习",
+      "MAP"
+    ],
+    "site_catalog_id": "hpi-rct",
+    "provenance": [],
+    "source_type": "麻醉AI科研简报",
+    "full_text_review_pending": true,
+    "verification_scope": "PubMed 题录和摘要，未精读",
+    "needs_review": false,
+    "issue_date": "2026-12-01",
+    "brief_date_sources": {
+      "2027-01-02": "麻醉AI科研简报"
+    },
+    "selection_dates": [
+      "2027-01-02"
+    ],
+    "selection_source": "麻醉AI科研简报"
+  },
+  {
     "id": "icm-rl-randomization-perspective-2026",
     "pmid": "",
     "doi": "10.1007/s00134-026-08576-2",
@@ -31715,6 +31968,34 @@
     "ingested_date": "2026-11-13"
   },
   {
+    "id": "pubmed-41701784",
+    "title": "Justifying model complexity: Evaluating transfer learning against classical models for intraoperative nociception monitoring under anesthesia",
+    "ingested_date": "2027-01-02",
+    "journal": "PLOS One",
+    "date": "2026-02-17",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41701784/",
+    "title_zh": "术中伤害性感受监测：迁移学习与传统模型的直接比较",
+    "topic": "精准麻醉；伤害性感受监测",
+    "study_type": "模型比较",
+    "description": "101例手术逐例留出验证，含用药特征的随机森林AUROC为0.716，迁移学习模型为0.649。样本较少且未验证模型指导镇痛能否改善结局。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41701784/"
+      }
+    ],
+    "verification_scope": "PubMed题录及摘要，未精读",
+    "dateKind": "卷期或题录发表日期",
+    "site_catalog_id": "pubmed-41701784",
+    "verifiedOn": "2027-01-02",
+    "needs_review": false,
+    "doi": "10.1371/journal.pone.0342688",
+    "pmid": "41701784"
+  },
+  {
     "id": "doi-10-1038-s44360-025-00048-z",
     "origin": "简报摘要线索与独立核验",
     "ingested_date": "2026-12-17",
@@ -32633,6 +32914,34 @@
     "site_catalog_id": "pubmed-40045084"
   },
   {
+    "id": "pubmed-40006379",
+    "title": "A Multimodal Deep Learning Approach to Intraoperative Nociception Monitoring: Integrating Electroencephalogram, Photoplethysmography, and Electrocardiogram",
+    "ingested_date": "2027-01-02",
+    "journal": "Sensors",
+    "date": "2025-02-13",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40006379/",
+    "title_zh": "联合脑电、脉搏波和心电识别术中伤害性刺激",
+    "topic": "精准麻醉；伤害性感受监测",
+    "study_type": "两院信号分析",
+    "description": "多层感知机更能捕捉刺激后的快速变化，LSTM输出更平滑。信号响应不等同于临床镇痛需求。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40006379/"
+      }
+    ],
+    "verification_scope": "PubMed题录及摘要，未精读",
+    "dateKind": "卷期或题录发表日期",
+    "site_catalog_id": "pubmed-40006379",
+    "verifiedOn": "2027-01-02",
+    "needs_review": false,
+    "doi": "10.3390/s25041150",
+    "pmid": "40006379"
+  },
+  {
     "id": "pubmed-42932569",
     "pmid": "42932569",
     "doi": "10.1056/AIcs2500239",
@@ -32646,6 +32955,34 @@
     "status": "PubMed 自动收录·待人工精读",
     "origin": "PubMed",
     "ingested_date": "2026-10-27"
+  },
+  {
+    "id": "pubmed-38558038",
+    "title": "Hypotension Prediction Index Is Equally Effective in Predicting Intraoperative Hypotension during Noncardiac Surgery Compared to a Mean Arterial Pressure Threshold: A Prospective Observational Study",
+    "ingested_date": "2027-01-02",
+    "journal": "Anesthesiology",
+    "date": "2024-09-01",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38558038/",
+    "title_zh": "非心脏手术中HPI与MAP阈值的低血压预警比较",
+    "topic": "精准麻醉；低血压预警",
+    "study_type": "前瞻性观察研究",
+    "description": "100例患者中，MAP 73 mmHg阈值与默认HPI报警的一致率为97%。报警一致性不能证明两种干预对患者结局的影响相同。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38558038/"
+      }
+    ],
+    "verification_scope": "PubMed题录及摘要，未精读",
+    "dateKind": "卷期或题录发表日期",
+    "site_catalog_id": "pubmed-38558038",
+    "verifiedOn": "2027-01-02",
+    "needs_review": false,
+    "doi": "10.1097/ALN.0000000000004990",
+    "pmid": "38558038"
   },
   {
     "id": "pubmed-38376589",
@@ -32842,6 +33179,34 @@
     "dateKind": "PubMed题录日期",
     "site_catalog_id": "pubmed-34998516",
     "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "pubmed-31107260",
+    "title": "Influence of Remifentanil on the Control Performance of the Bispectral Index Controlled Bayesian-Based Closed-Loop System for Propofol Administration",
+    "ingested_date": "2027-01-02",
+    "journal": "Anesthesia & Analgesia",
+    "date": "2020-06",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31107260/",
+    "title_zh": "瑞芬太尼对BIS反馈贝叶斯丙泊酚闭环控制的影响",
+    "topic": "精准麻醉；闭环给药",
+    "study_type": "闭环系统临床性能研究",
+    "description": "BIS处于目标值上下10范围内的时间占比平均为82%；系统误差与瑞芬太尼效应室浓度的总体相关性较低。结果限于研究所用控制器和给药范围，不能据此忽略双药相互作用。",
+    "status": "摘要已核验·未精读",
+    "source_type": "独立检索",
+    "full_text_review_pending": true,
+    "sources": [
+      {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31107260/"
+      }
+    ],
+    "verification_scope": "PubMed题录及摘要，未精读",
+    "dateKind": "卷期或题录发表日期",
+    "site_catalog_id": "pubmed-31107260",
+    "verifiedOn": "2027-01-02",
+    "needs_review": false,
+    "doi": "10.1213/ANE.0000000000004208",
+    "pmid": "31107260"
   },
   {
     "id": "paper_d20bc100ab8a",
@@ -33130,117 +33495,5 @@
     "metadata_checked_on": "2026-10-29",
     "verifiedOn": null,
     "needs_review": true
-  },
-  {
-    "id": "pubmed-41701784",
-    "title": "Justifying model complexity: Evaluating transfer learning against classical models for intraoperative nociception monitoring under anesthesia",
-    "ingested_date": "2027-01-02",
-    "journal": "PLOS One",
-    "date": "2026-02-17",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41701784/",
-    "title_zh": "术中伤害性感受监测：迁移学习与传统模型的直接比较",
-    "topic": "精准麻醉；伤害性感受监测",
-    "study_type": "模型比较",
-    "description": "101例手术逐例留出验证，含用药特征的随机森林AUROC为0.716，迁移学习模型为0.649。样本较少且未验证模型指导镇痛能否改善结局。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41701784/"
-      }
-    ],
-    "verification_scope": "PubMed题录及摘要，未精读",
-    "dateKind": "卷期或题录发表日期",
-    "site_catalog_id": "pubmed-41701784",
-    "verifiedOn": "2027-01-02",
-    "needs_review": false,
-    "doi": "10.1371/journal.pone.0342688",
-    "pmid": "41701784"
-  },
-  {
-    "id": "pubmed-40006379",
-    "title": "A Multimodal Deep Learning Approach to Intraoperative Nociception Monitoring: Integrating Electroencephalogram, Photoplethysmography, and Electrocardiogram",
-    "ingested_date": "2027-01-02",
-    "journal": "Sensors",
-    "date": "2025-02-13",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40006379/",
-    "title_zh": "联合脑电、脉搏波和心电识别术中伤害性刺激",
-    "topic": "精准麻醉；伤害性感受监测",
-    "study_type": "两院信号分析",
-    "description": "多层感知机更能捕捉刺激后的快速变化，LSTM输出更平滑。信号响应不等同于临床镇痛需求。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/40006379/"
-      }
-    ],
-    "verification_scope": "PubMed题录及摘要，未精读",
-    "dateKind": "卷期或题录发表日期",
-    "site_catalog_id": "pubmed-40006379",
-    "verifiedOn": "2027-01-02",
-    "needs_review": false,
-    "doi": "10.3390/s25041150",
-    "pmid": "40006379"
-  },
-  {
-    "id": "pubmed-31107260",
-    "title": "Influence of Remifentanil on the Control Performance of the Bispectral Index Controlled Bayesian-Based Closed-Loop System for Propofol Administration",
-    "ingested_date": "2027-01-02",
-    "journal": "Anesthesia & Analgesia",
-    "date": "2020-06",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31107260/",
-    "title_zh": "瑞芬太尼对BIS反馈贝叶斯丙泊酚闭环控制的影响",
-    "topic": "精准麻醉；闭环给药",
-    "study_type": "闭环系统临床性能研究",
-    "description": "BIS处于目标值上下10范围内的时间占比平均为82%；系统误差与瑞芬太尼效应室浓度的总体相关性较低。结果限于研究所用控制器和给药范围，不能据此忽略双药相互作用。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/31107260/"
-      }
-    ],
-    "verification_scope": "PubMed题录及摘要，未精读",
-    "dateKind": "卷期或题录发表日期",
-    "site_catalog_id": "pubmed-31107260",
-    "verifiedOn": "2027-01-02",
-    "needs_review": false,
-    "doi": "10.1213/ANE.0000000000004208",
-    "pmid": "31107260"
-  },
-  {
-    "id": "pubmed-38558038",
-    "title": "Hypotension Prediction Index Is Equally Effective in Predicting Intraoperative Hypotension during Noncardiac Surgery Compared to a Mean Arterial Pressure Threshold: A Prospective Observational Study",
-    "ingested_date": "2027-01-02",
-    "journal": "Anesthesiology",
-    "date": "2024-09-01",
-    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38558038/",
-    "title_zh": "非心脏手术中HPI与MAP阈值的低血压预警比较",
-    "topic": "精准麻醉；低血压预警",
-    "study_type": "前瞻性观察研究",
-    "description": "100例患者中，MAP 73 mmHg阈值与默认HPI报警的一致率为97%。报警一致性不能证明两种干预对患者结局的影响相同。",
-    "status": "摘要已核验·未精读",
-    "source_type": "独立检索",
-    "full_text_review_pending": true,
-    "sources": [
-      {
-        "label": "PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/38558038/"
-      }
-    ],
-    "verification_scope": "PubMed题录及摘要，未精读",
-    "dateKind": "卷期或题录发表日期",
-    "site_catalog_id": "pubmed-38558038",
-    "verifiedOn": "2027-01-02",
-    "needs_review": false,
-    "doi": "10.1097/ALN.0000000000004990",
-    "pmid": "38558038"
   }
 ]
