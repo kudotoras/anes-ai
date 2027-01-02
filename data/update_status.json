@@ -1,9 +1,9 @@
 {
-  "last_success": "2027-01-02T00:05:42+00:00",
+  "last_success": "2027-01-02T04:03:35+00:00",
   "queries_ok": 19,
   "queries_total": 19,
   "queries_failed": 0,
-  "papers_added": 17,
+  "papers_added": 0,
   "ingested_date": "2027-01-02",
   "pubmed_records_checked": 84,
   "total_papers": 1667,
